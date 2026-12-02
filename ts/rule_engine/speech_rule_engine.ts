@@ -154,14 +154,11 @@ export class SpeechRuleEngine {
     }
     const timeIn = new Date().getTime();
     let result: AuditoryDescription[] = [];
-    this.evaluationDepth_++;
     try {
       result = this.evaluateNode_(node);
     } catch (err) {
       console.error('Something went wrong computing speech.');
       Debugger.getInstance().output(err);
-    } finally {
-      this.evaluationDepth_--;
     }
     const timeOut = new Date().getTime();
     Debugger.getInstance().output('Time:', timeOut - timeIn);
@@ -317,18 +314,27 @@ export class SpeechRuleEngine {
     if (!node) {
       return [];
     }
-    // Update the preferences of the dynamic constraint.
-    this.updateConstraint_();
-    let result = this.evaluateTree_(node);
-    const options = Engine.getInstance().options;
-    if (
-      this.evaluationDepth_ === 1 ||
-      options.modality !== 'braille' ||
-      options.locale !== 'ueb'
-    ) {
-      result = processAnnotations(result);
+    // Tracking the depth here (rather than in the public evaluateNode
+    // wrapper) means every call to this method is counted, so a future
+    // caller that reaches it other than through evaluateNode cannot end up
+    // with a stale depth of 0 and skip or duplicate annotation processing.
+    this.evaluationDepth_++;
+    try {
+      // Update the preferences of the dynamic constraint.
+      this.updateConstraint_();
+      let result = this.evaluateTree_(node);
+      const options = Engine.getInstance().options;
+      if (
+        this.evaluationDepth_ === 1 ||
+        options.modality !== 'braille' ||
+        options.locale !== 'ueb'
+      ) {
+        result = processAnnotations(result);
+      }
+      return result;
+    } finally {
+      this.evaluationDepth_--;
     }
-    return result;
   }
 
   /**
