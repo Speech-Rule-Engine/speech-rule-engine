@@ -280,7 +280,7 @@ function uebNumericString(str: string): string {
         result += 'N⠲';
         break;
       case ':':
-        result += '#1c⠒';
+        result += '1c⠒';
         break;
       default:
         result += 'N⠐';
@@ -302,12 +302,29 @@ function uebNumericString(str: string): string {
  * @returns The string with simple UEB indicators resolved.
  */
 export function cleanupUeb(text: string): string {
+  if (!UEB_RAW_MARKER.test(text)) {
+    // Nothing left to resolve: either the text was already cleaned by a
+    // previous call, or it never carried MathCAT markers to begin with. The
+    // mode-selection heuristics below key on final braille cell sequences
+    // (e.g. ⠘⠁), so re-running them on already-resolved text can wrap it in
+    // another, spurious mode change instead of leaving it untouched.
+    return text;
+  }
   const result = pickUebStartMode(normalizeUebRawText(text)).replace(
     /tW/g,
     'W'
   );
   return replaceUebIndicators(result).replace(/⠀⠀+/g, '⠀');
 }
+
+/**
+ * Matches every MathCAT marker character that `replaceUebIndicators`
+ * consumes or rewrites into something else. A string with none of these left
+ * has already been fully resolved, so `cleanupUeb` is idempotent: calling it
+ * again is a no-op. `-` is deliberately excluded, since it is the one marker
+ * that maps to itself and can legitimately remain in resolved text.
+ */
+const UEB_RAW_MARKER = /[LocbCGVBTIN1Wtswe,.—―𝐶𝑪𝒄𝟙𝐖#]/u;
 
 /**
  * Normalizes cross-node UEB marker patterns before mode selection.
