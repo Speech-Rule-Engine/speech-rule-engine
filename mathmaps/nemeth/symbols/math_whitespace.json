@@ -177,7 +177,7 @@
     "category": "Zl",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠀"
       }
     },
     "key": "2028"
@@ -186,7 +186,7 @@
     "category": "Zp",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠀"
       }
     },
     "key": "2029"
@@ -285,7 +285,7 @@
     "category": "Cf",
     "mappings": {
       "default": {
-        "default": "⠠"
+        "default": ""
       }
     },
     "key": "2063"
@@ -339,7 +339,7 @@
     "category": "Cf",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠀"
       }
     },
     "key": "FEFF"

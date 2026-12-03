@@ -529,7 +529,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": "⠫⠪⠪⠶⠶⠕"
+        "default": "⠫⠪⠶⠶⠕"
       }
     },
     "key": "21D4"
@@ -538,7 +538,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": "⠫⠣⠪⠪⠶⠶⠕"
+        "default": "⠫⠣⠪⠶⠶⠕"
       }
     },
     "key": "21D5"
@@ -574,7 +574,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": "⠫⠰⠪⠶⠶"
+        "default": "⠫⠰⠪⠪⠒⠒"
       }
     },
     "key": "21D9"
@@ -583,7 +583,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": "⠫⠪⠪⠪⠒⠒"
+        "default": "⠫⠪⠪⠶⠶"
       }
     },
     "key": "21DA"
@@ -592,7 +592,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": "⠫⠒⠒⠕⠕⠕"
+        "default": "⠫⠶⠶⠕⠕"
       }
     },
     "key": "21DB"
@@ -1456,7 +1456,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠢⠤⠔⠒⠢⠤⠔⠒⠢⠕"
       }
     },
     "key": "27FF"
@@ -1762,7 +1762,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠘⠪⠒⠒⠕"
       }
     },
     "key": "2921"
@@ -1771,7 +1771,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠰⠪⠒⠒⠕"
       }
     },
     "key": "2922"
@@ -2041,7 +2041,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠒⠒⠈⠕⠫⠈⠪⠒⠒"
       }
     },
     "key": "2942"
@@ -2050,7 +2050,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠈⠪⠒⠒⠫⠒⠠⠕"
       }
     },
     "key": "2943"
@@ -2059,7 +2059,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠒⠈⠕⠫⠠⠪⠒⠒"
       }
     },
     "key": "2944"
@@ -2446,7 +2446,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠨⠡⠈⠫⠪⠒⠒⠻"
       }
     },
     "key": "2B30"
@@ -2455,7 +2455,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠪⠒⠒⠫⠪⠒⠒⠫⠪⠒⠒"
       }
     },
     "key": "2B31"
@@ -2464,7 +2464,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠪⠒⠒⠈⠫⠉⠸⠫⠬⠻"
       }
     },
     "key": "2B32"
@@ -2738,5 +2738,23 @@
       }
     },
     "key": "FFEC"
+  },
+  {
+    "category": "Sm",
+    "mappings": {
+      "default": {
+        "default": "⠌⠫⠒⠒⠕"
+      }
+    },
+    "key": "1F8D6"
+  },
+  {
+    "category": "Sm",
+    "mappings": {
+      "default": {
+        "default": "⠌⠫⠒⠒⠕"
+      }
+    },
+    "key": "1F8D7"
   }
 ]

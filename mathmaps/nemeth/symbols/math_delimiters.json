@@ -447,7 +447,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠈⠷"
       }
     },
     "key": "23B4"
@@ -456,7 +456,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠈⠾"
       }
     },
     "key": "23B5"
@@ -915,7 +915,7 @@
     "category": "Ps",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠡⠈⠨⠨⠷⠻"
       }
     },
     "key": "2991"
@@ -924,7 +924,7 @@
     "category": "Pe",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠡⠈⠨⠨⠾⠻"
       }
     },
     "key": "2992"

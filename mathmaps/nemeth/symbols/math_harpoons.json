@@ -469,5 +469,59 @@
       }
     },
     "key": "297F"
+  },
+  {
+    "category": "So",
+    "mappings": {
+      "default": {
+        "default": "⠫⠒⠒⠈⠕⠫⠠⠪⠒⠒"
+      }
+    },
+    "key": "1F8D0"
+  },
+  {
+    "category": "So",
+    "mappings": {
+      "default": {
+        "default": "⠫⠒⠒⠈⠕⠫⠠⠪⠒⠒"
+      }
+    },
+    "key": "1F8D1"
+  },
+  {
+    "category": "So",
+    "mappings": {
+      "default": {
+        "default": "⠫⠒⠒⠈⠕⠫⠈⠪⠒⠒"
+      }
+    },
+    "key": "1F8D2"
+  },
+  {
+    "category": "So",
+    "mappings": {
+      "default": {
+        "default": "⠫⠒⠈⠕⠫⠠⠪⠒⠒"
+      }
+    },
+    "key": "1F8D3"
+  },
+  {
+    "category": "So",
+    "mappings": {
+      "default": {
+        "default": "⠫⠈⠪⠒⠒⠫⠒⠠⠕"
+      }
+    },
+    "key": "1F8D4"
+  },
+  {
+    "category": "So",
+    "mappings": {
+      "default": {
+        "default": "⠫⠈⠪⠒⠫⠒⠒⠠⠕"
+      }
+    },
+    "key": "1F8D5"
   }
 ]

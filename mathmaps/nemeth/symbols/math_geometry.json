@@ -2121,7 +2121,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠲⠸⠫⠳⠻"
       }
     },
     "key": "25EB"
@@ -2544,7 +2544,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠸⠑"
       }
     },
     "key": "2B2C"
@@ -2553,7 +2553,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": ""
+        "default": "⠫⠑"
       }
     },
     "key": "2B2D"
@@ -2665,5 +2665,14 @@
       }
     },
     "key": "2B59"
+  },
+  {
+    "category": "So",
+    "mappings": {
+      "default": {
+        "default": "⠫⠸⠦"
+      }
+    },
+    "key": "2BC3"
   }
 ]
