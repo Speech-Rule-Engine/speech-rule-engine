@@ -29,7 +29,7 @@ jobs:
         run: pnpm i; pnpm build; pnpm commonjs; pnpm postcommonjs
 
       - name: Upload build
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: sre-library
           path: |
@@ -58,7 +58,7 @@ jobs:
           install: false
 
       - name: Downloading the build
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v7
         with:
           name: sre-library
 
