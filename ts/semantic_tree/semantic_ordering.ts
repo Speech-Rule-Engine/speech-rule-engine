@@ -119,8 +119,22 @@ class SemanticComparator {
 }
 
 /**
- * Comparator expressing preference for simple function roles over others in a
- * semantic meaning.
+ * Function roles that identify a function head. Kept in sync with the
+ * roles CLASSIFY_FUNCTION_ in semantic_processor.ts maps to 'prefix' for
+ * identifier nodes.
+ */
+const FUNCTION_ROLES = [
+  SemanticRole.SIMPLEFUNC,
+  SemanticRole.PREFIXFUNC,
+  SemanticRole.LIMFUNC
+];
+
+/**
+ * Comparator expressing preference for function roles over others in a
+ * semantic meaning. This ensures a document-wide default can still be
+ * learned for a function name when some of its occurrences were
+ * reclassified from simple to prefix/limit function (e.g., by the
+ * Braille-only simple2prefix heuristic).
  *
  * @param meaning1 The first meaning.
  * @param meaning2 The second meaning.
@@ -130,10 +144,10 @@ function simpleFunction(
   meaning1: SemanticMeaning,
   meaning2: SemanticMeaning
 ): number {
-  if (meaning1.role === SemanticRole.SIMPLEFUNC) {
+  if (FUNCTION_ROLES.includes(meaning1.role)) {
     return 1;
   }
-  if (meaning2.role === SemanticRole.SIMPLEFUNC) {
+  if (FUNCTION_ROLES.includes(meaning2.role)) {
     return -1;
   }
   return 0;
