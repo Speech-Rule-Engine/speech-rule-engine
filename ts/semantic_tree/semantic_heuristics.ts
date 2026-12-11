@@ -193,30 +193,26 @@ SemanticHeuristics.add(
 
 /**
  * Rewrites a simple function to a prefix function if it consists of multiple
- * letters. (Currently restricted to Braille!)
+ * letters.
  */
 SemanticHeuristics.add(
   new SemanticTreeHeuristic(
     'simple2prefix',
     (node: SemanticNode) => {
-      if (
-        node.textContent.length > 1 &&
-        // TODO: Discuss this line!
-        !node.textContent[0].match(/[A-Z]/)
-      ) {
-        node.role = SemanticRole.PREFIXFUNC;
-      }
+      node.role = SemanticRole.PREFIXFUNC;
       return node;
     },
     (node: SemanticNode) =>
-      SemanticHeuristics.options.modality === 'braille' &&
-      node.type === SemanticType.IDENTIFIER
+      node.type === SemanticType.IDENTIFIER && 
+      node.role === SemanticRole.SIMPLEFUNC &&
+      node.textContent.length > 1 &&
+      // TODO: Discuss this line!
+      !node.textContent[0].match(/[A-Z]/)
   )
 );
 
 /**
  *  Rewrites space separated lists of numbers into cycles.
- *  (Currently only used in Nemeth.)
  */
 SemanticHeuristics.add(
   new SemanticTreeHeuristic(

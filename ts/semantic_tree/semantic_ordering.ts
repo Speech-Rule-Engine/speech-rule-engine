@@ -130,11 +130,10 @@ const FUNCTION_ROLES = [
 ];
 
 /**
- * Comparator expressing preference for function roles over others in a
- * semantic meaning. This ensures a document-wide default can still be
- * learned for a function name when some of its occurrences were
- * reclassified from simple to prefix/limit function (e.g., by the
- * Braille-only simple2prefix heuristic).
+ * Comparator expressing preference for function roles over others in a semantic
+ * meaning. This ensures a document-wide default can still be learned for a
+ * function name when some of its occurrences were reclassified from simple to
+ * prefix/limit function (e.g., simple2prefix heuristic).
  *
  * @param meaning1 The first meaning.
  * @param meaning2 The second meaning.
