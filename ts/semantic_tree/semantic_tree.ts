@@ -184,6 +184,7 @@ export class SemanticTree {
       this.parser = new SemanticMathml(options);
       this.parser.getFactory().defaultMap = newDefault;
       this.root = this.parser.parse(mathml);
+      this.root = SemanticProcessor.rewriteTrivialTable(this.root);
     }
     unitVisitor.visit(this.root, {});
 
