@@ -132,27 +132,27 @@
     [
       "Action",
       "continued-fraction-outer",
-      "[t] \"Kædebrøk\"; [n] children/*[1]; [t] \"Over\"; [n] children/*[2]"
+      "[t] \"kædebrøk\"; [n] children/*[1]; [t] \"divideret med\"; [n] children/*[2]"
     ],
     [
       "Action",
       "continued-fraction-outer-brief",
-      "[t] \"Kædebrøk\"; [n] children/*[1]; [t] \"Over\"; [n] children/*[2]"
+      "[t] \"kædebrøk\"; [n] children/*[1]; [t] \"divideret med\"; [n] children/*[2]"
     ],
     [
       "Action",
       "continued-fraction-inner",
-      "[t] \"StartBrøk\"; [n] children/*[1]; [t] \"Over\"; [n] children/*[2]"
+      "[n] children/*[1]; [t] \"divideret med\"; [n] children/*[2]"
     ],
     [
       "Action",
       "continued-fraction-inner-brief",
-      "[t] \"StartBrøk\"; [n] children/*[1]; [t] \"Over\"; [n] children/*[2]"
+      "[n] children/*[1]; [t] \"divideret med\"; [n] children/*[2]"
     ],
     [
       "Action",
       "continued-fraction-inner-sbrief",
-      "[t] \"Brøk\"; [n] children/*[1]; [t] \"Over\"; [n] children/*[2]"
+      "[n] children/*[1]; [t] \"divideret med\"; [n] children/*[2]"
     ],
     [
       "Action",
@@ -433,6 +433,66 @@
       "Action",
       "empty-axiom",
       "[t] \"tom aksiom\""
+    ],
+    [
+      "Action",
+      "fraction",
+      "[t] \"parentes\"; [n] children/*[1]; [t] \"parentes slut\"; [t] \"divideret med\"; [t] \"parentes\"; [n] children/*[2]; [t] \"parentes slut\""
+    ],
+    [
+      "Action",
+      "fraction-brief",
+      "[t] \"parentes\"; [n] children/*[1]; [t] \"parentes slut\"; [t] \"divideret med\"; [t] \"parentes\"; [n] children/*[2]; [t] \"parentes slut\""
+    ],
+    [
+      "Action",
+      "fraction-sbrief",
+      "[t] \"parentes\"; [n] children/*[1]; [t] \"parentes slut\"; [t] \"divideret med\"; [t] \"parentes\"; [n] children/*[2]; [t] \"parentes slut\""
+    ],
+    [
+      "Action",
+      "fraction-simple",
+      "[n] children/*[1]; [t] \"divideret med\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "fraction-simple-brief",
+      "[n] children/*[1]; [t] \"divideret med\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "fraction-simple-sbrief",
+      "[n] children/*[1]; [t] \"divideret med\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "fraction-wrap-numerator",
+      "[t] \"parentes\"; [n] children/*[1]; [t] \"parentes slut\"; [t] \"divideret med\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "fraction-wrap-numerator-brief",
+      "[t] \"parentes\"; [n] children/*[1]; [t] \"parentes slut\"; [t] \"divideret med\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "fraction-wrap-numerator-sbrief",
+      "[t] \"parentes\"; [n] children/*[1]; [t] \"parentes slut\"; [t] \"divideret med\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "fraction-wrap-denominator",
+      "[n] children/*[1]; [t] \"divideret med\"; [t] \"parentes\"; [n] children/*[2]; [t] \"parentes slut\""
+    ],
+    [
+      "Action",
+      "fraction-wrap-denominator-brief",
+      "[n] children/*[1]; [t] \"divideret med\"; [t] \"parentes\"; [n] children/*[2]; [t] \"parentes slut\""
+    ],
+    [
+      "Action",
+      "fraction-wrap-denominator-sbrief",
+      "[n] children/*[1]; [t] \"divideret med\"; [t] \"parentes\"; [n] children/*[2]; [t] \"parentes slut\""
     ]
   ]
 }

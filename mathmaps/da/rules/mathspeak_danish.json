@@ -3,5 +3,69 @@
   "locale": "da",
   "modality": "speech",
   "inherits": "base",
-  "rules": [ ]
+  "rules": [
+    [
+      "Precondition",
+      "fraction-simple",
+      "default",
+      "self::fraction",
+      "children/*[1][self::number or self::identifier or self::fenced] and children/*[2][self::number or self::identifier or self::fenced]"
+    ],
+    [
+      "Precondition",
+      "fraction-wrap-numerator",
+      "default",
+      "self::fraction",
+      "not(children/*[1][self::number or self::identifier or self::fenced]) and children/*[2][self::number or self::identifier or self::fenced]"
+    ],
+    [
+      "Precondition",
+      "fraction-wrap-denominator",
+      "default",
+      "self::fraction",
+      "children/*[1][self::number or self::identifier or self::fenced] and not(children/*[2][self::number or self::identifier or self::fenced])"
+    ],
+    [
+      "Precondition",
+      "fraction-simple-brief",
+      "brief",
+      "self::fraction",
+      "children/*[1][self::number or self::identifier or self::fenced] and children/*[2][self::number or self::identifier or self::fenced]"
+    ],
+    [
+      "Precondition",
+      "fraction-wrap-numerator-brief",
+      "brief",
+      "self::fraction",
+      "not(children/*[1][self::number or self::identifier or self::fenced]) and children/*[2][self::number or self::identifier or self::fenced]"
+    ],
+    [
+      "Precondition",
+      "fraction-wrap-denominator-brief",
+      "brief",
+      "self::fraction",
+      "children/*[1][self::number or self::identifier or self::fenced] and not(children/*[2][self::number or self::identifier or self::fenced])"
+    ],
+    [
+      "Precondition",
+      "fraction-simple-sbrief",
+      "sbrief",
+      "self::fraction",
+      "children/*[1][self::number or self::identifier or self::fenced] and children/*[2][self::number or self::identifier or self::fenced]"
+    ],
+    [
+      "Precondition",
+      "fraction-wrap-numerator-sbrief",
+      "sbrief",
+      "self::fraction",
+      "not(children/*[1][self::number or self::identifier or self::fenced]) and children/*[2][self::number or self::identifier or self::fenced]"
+    ],
+    [
+      "Precondition",
+      "fraction-wrap-denominator-sbrief",
+      "sbrief",
+      "self::fraction",
+      "children/*[1][self::number or self::identifier or self::fenced] and not(children/*[2][self::number or self::identifier or self::fenced])"
+    ]
+  ]
 }
