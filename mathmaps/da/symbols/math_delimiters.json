@@ -6,7 +6,7 @@
     "key": "0028",
     "mappings": {
       "default": {
-        "default": "venstre parantes"
+        "default": "venstre parentes"
       }
     }
   },
@@ -14,7 +14,7 @@
     "key": "0029",
     "mappings": {
       "default": {
-        "default": "højre parantes"
+        "default": "højre parentes"
       }
     }
   },
@@ -38,7 +38,7 @@
     "key": "007B",
     "mappings": {
       "default": {
-        "default": "venstre tuborg parantes"
+        "default": "venstre tuborg parentes"
       }
     }
   },
@@ -46,7 +46,7 @@
     "key": "007D",
     "mappings": {
       "default": {
-        "default": "højre tuborg parantes"
+        "default": "højre tuborg parentes"
       }
     }
   },
@@ -182,7 +182,7 @@
     "key": "2329",
     "mappings": {
       "default": {
-        "default": "venstre vinkel parantes"
+        "default": "venstre vinkel parentes"
       }
     }
   },
@@ -190,7 +190,7 @@
     "key": "232A",
     "mappings": {
       "default": {
-        "default": "højre vinkel parantes"
+        "default": "højre vinkel parentes"
       }
     }
   },
@@ -398,7 +398,7 @@
     "key": "23B4",
     "mappings": {
       "default": {
-        "default": "over kantet parantes"
+        "default": "over kantet parentes"
       }
     }
   },
@@ -406,7 +406,7 @@
     "key": "23B5",
     "mappings": {
       "default": {
-        "default": "under kantet parantes"
+        "default": "under kantet parentes"
       }
     }
   },
@@ -446,7 +446,7 @@
     "key": "23DC",
     "mappings": {
       "default": {
-        "default": "top parantes"
+        "default": "top parentes"
       }
     }
   },
@@ -454,7 +454,7 @@
     "key": "23DD",
     "mappings": {
       "default": {
-        "default": "bund parantes"
+        "default": "bund parentes"
       }
     }
   },
@@ -462,7 +462,7 @@
     "key": "23DE",
     "mappings": {
       "default": {
-        "default": "top tuborg parantes"
+        "default": "top tuborg parentes"
       }
     }
   },
@@ -470,7 +470,7 @@
     "key": "23DF",
     "mappings": {
       "default": {
-        "default": "bund tuborg parantes"
+        "default": "bund tuborg parentes"
       }
     }
   },
@@ -478,7 +478,7 @@
     "key": "23E0",
     "mappings": {
       "default": {
-        "default": "top skåleformet parantes"
+        "default": "top skåleformet parentes"
       }
     }
   },
@@ -486,7 +486,7 @@
     "key": "23E1",
     "mappings": {
       "default": {
-        "default": "nedre skåleformet parantes"
+        "default": "nedre skåleformet parentes"
       }
     }
   },
@@ -622,7 +622,7 @@
     "key": "27E6",
     "mappings": {
       "default": {
-        "default": "venstre hvid firkantet parantes"
+        "default": "venstre hvid firkantet parentes"
       }
     }
   },
@@ -630,7 +630,7 @@
     "key": "27E7",
     "mappings": {
       "default": {
-        "default": "højre hvid firkantet parantes"
+        "default": "højre hvid firkantet parentes"
       }
     }
   },
@@ -638,7 +638,7 @@
     "key": "27E8",
     "mappings": {
       "default": {
-        "default": "venstre vinkel parantes"
+        "default": "venstre vinkel parentes"
       }
     }
   },
@@ -646,7 +646,7 @@
     "key": "27E9",
     "mappings": {
       "default": {
-        "default": "højre vinkel parantes"
+        "default": "højre vinkel parentes"
       }
     }
   },
@@ -654,7 +654,7 @@
     "key": "27EA",
     "mappings": {
       "default": {
-        "default": "venstre dobbelt vinkel parantes"
+        "default": "venstre dobbelt vinkel parentes"
       }
     }
   },
@@ -662,7 +662,7 @@
     "key": "27EB",
     "mappings": {
       "default": {
-        "default": "højre dobbelt vinkel parantes"
+        "default": "højre dobbelt vinkel parentes"
       }
     }
   },
@@ -670,7 +670,7 @@
     "key": "27EC",
     "mappings": {
       "default": {
-        "default": "venstre hvid skål parantes"
+        "default": "venstre hvid skål parentes"
       }
     }
   },
@@ -678,7 +678,7 @@
     "key": "27ED",
     "mappings": {
       "default": {
-        "default": "højre hvid skål parantes"
+        "default": "højre hvid skål parentes"
       }
     }
   },
@@ -686,7 +686,7 @@
     "key": "27EE",
     "mappings": {
       "default": {
-        "default": "venstre udfladet parantes"
+        "default": "venstre udfladet parentes"
       }
     }
   },
@@ -694,7 +694,7 @@
     "key": "27EF",
     "mappings": {
       "default": {
-        "default": "højre udfladet parantes"
+        "default": "højre udfladet parentes"
       }
     }
   },
@@ -718,7 +718,7 @@
     "key": "2985",
     "mappings": {
       "default": {
-        "default": "venstre hvid parantes"
+        "default": "venstre hvid parentes"
       }
     }
   },
@@ -726,7 +726,7 @@
     "key": "2986",
     "mappings": {
       "default": {
-        "default": "højre hvis parantes"
+        "default": "højre hvid parentes"
       }
     }
   },
@@ -766,7 +766,7 @@
     "key": "298B",
     "mappings": {
       "default": {
-        "default": "venstre katat parantes med understregning"
+        "default": "venstre kantet parentes med understregning"
       }
     }
   },
@@ -774,7 +774,7 @@
     "key": "298C",
     "mappings": {
       "default": {
-        "default": "højre kantet parantes med understregning"
+        "default": "højre kantet parentes med understregning"
       }
     }
   },
@@ -782,7 +782,7 @@
     "key": "298D",
     "mappings": {
       "default": {
-        "default": "venstre kantet parantes med lille tip i øvre hjørne"
+        "default": "venstre kantet parentes med lille tip i øvre hjørne"
       }
     }
   },
@@ -790,7 +790,7 @@
     "key": "298E",
     "mappings": {
       "default": {
-        "default": "højre kantet parantes ed lille tip i nedre hjørne"
+        "default": "højre kantet parentes med lille tip i nedre hjørne"
       }
     }
   },
@@ -798,7 +798,7 @@
     "key": "298F",
     "mappings": {
       "default": {
-        "default": "venstre kantet parantes med lille tip i nedre hjørne"
+        "default": "venstre kantet parentes med lille tip i nedre hjørne"
       }
     }
   },
@@ -806,7 +806,7 @@
     "key": "2990",
     "mappings": {
       "default": {
-        "default": "højre kantet parantes med lille tip i øvre hjørne"
+        "default": "højre kantet parentes med lille tip i øvre hjørne"
       }
     }
   },
@@ -814,7 +814,7 @@
     "key": "2991",
     "mappings": {
       "default": {
-        "default": "venstre vinkel parantes med en prik"
+        "default": "venstre vinkel parentes med en prik"
       }
     }
   },
@@ -830,7 +830,7 @@
     "key": "2993",
     "mappings": {
       "default": {
-        "default": "venstre bue mindre end parantes"
+        "default": "venstre bue mindre end parentes"
       }
     }
   },
@@ -838,7 +838,7 @@
     "key": "2994",
     "mappings": {
       "default": {
-        "default": "højre bue større end parantes"
+        "default": "højre bue større end parentes"
       }
     }
   },
@@ -846,7 +846,7 @@
     "key": "2995",
     "mappings": {
       "default": {
-        "default": "dobbelt venstre bue større end parantes"
+        "default": "dobbelt venstre bue større end parentes"
       }
     }
   },
@@ -854,7 +854,7 @@
     "key": "2996",
     "mappings": {
       "default": {
-        "default": "dobbelt højre bue mindre end parantes"
+        "default": "dobbelt højre bue mindre end parentes"
       }
     }
   },
@@ -1006,7 +1006,7 @@
     "key": "300A",
     "mappings": {
       "default": {
-        "default": "venstre dobbel vinkel parantes"
+        "default": "venstre dobbel vinkel parentes"
       }
     }
   },
@@ -1014,7 +1014,7 @@
     "key": "300B",
     "mappings": {
       "default": {
-        "default": "højre dobbel vinkel parantes"
+        "default": "højre dobbel vinkel parentes"
       }
     }
   },
@@ -1070,7 +1070,7 @@
     "key": "3014",
     "mappings": {
       "default": {
-        "default": "venstre skåleformet parantes"
+        "default": "venstre skåleformet parentes"
       }
     }
   },
@@ -1078,7 +1078,7 @@
     "key": "3015",
     "mappings": {
       "default": {
-        "default": "højre skåleformet parantes"
+        "default": "højre skåleformet parentes"
       }
     }
   },
@@ -1118,7 +1118,7 @@
     "key": "301A",
     "mappings": {
       "default": {
-        "default": "venstre hvid kantet parantes"
+        "default": "venstre hvid kantet parentes"
       }
     }
   },
@@ -1126,7 +1126,7 @@
     "key": "301B",
     "mappings": {
       "default": {
-        "default": "højre hvid kantet parantes"
+        "default": "højre hvid kantet parentes"
       }
     }
   },
@@ -1206,7 +1206,7 @@
     "key": "FE37",
     "mappings": {
       "default": {
-        "default": "øvre tuborg parantes"
+        "default": "øvre tuborg parentes"
       }
     }
   },
@@ -1214,7 +1214,7 @@
     "key": "FE38",
     "mappings": {
       "default": {
-        "default": "nedre tuborg parantes"
+        "default": "nedre tuborg parentes"
       }
     }
   },
@@ -1270,7 +1270,7 @@
     "key": "FE3F",
     "mappings": {
       "default": {
-        "default": "øvre vinkel parantes"
+        "default": "øvre vinkel parentes"
       }
     }
   },
@@ -1278,7 +1278,7 @@
     "key": "FE40",
     "mappings": {
       "default": {
-        "default": "nedre vinkel parantes"
+        "default": "nedre vinkel parentes"
       }
     }
   },
