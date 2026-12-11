@@ -43,6 +43,18 @@ function create(): Locale {
   const loc = createLocale();
   loc.NUMBERS = NUMBERS;
   loc.FUNCTIONS.radicalNestDepth = nestingToString;
+  // Named roots are compounds: kvadratroden af ... kvadratrod slut.
+  loc.FUNCTIONS.combineRootIndex = (postfix: string, index: string) => {
+    const ms = loc.MESSAGES.MS;
+    if (postfix === ms.STARTROOT || postfix === ms.ROOT) {
+      return index + postfix;
+    }
+    return postfix === ms.ENDROOT
+      ? postfix.replace(ms.ROOT, index + ms.ROOT)
+      : postfix;
+  };
+  // Natural Danish reading does not announce the nesting depth.
+  loc.FUNCTIONS.combineNestedRadical = (_a: string, _b: string, c: string) => c;
   loc.FUNCTIONS.fontRegexp = (font) => {
     return font === loc.ALPHABETS.capPrefix['default']
       ? RegExp('^' + font + ' ')

@@ -433,6 +433,51 @@
       "Action",
       "empty-axiom",
       "[t] \"tom aksiom\""
+    ],
+    [
+      "Action",
+      "sqrt-simple",
+      "[t] CSFopenRadicalVerbose; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "sqrt-simple-brief",
+      "[t] CSFopenRadicalBrief; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "sqrt-simple-sbrief",
+      "[t] CSFopenRadicalSbrief; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "root-small-simple",
+      "[t] CSFopenRadicalVerbose; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "root-small-simple-brief",
+      "[t] CSFopenRadicalBrief; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "root-small-simple-sbrief",
+      "[t] CSFopenRadicalSbrief; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "root-simple",
+      "[t] CSFindexRadicalVerbose; [n] children/*[1]; [t] CSFopenRadicalVerbose; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "root-simple-brief",
+      "[t] CSFindexRadicalBrief; [n] children/*[1]; [t] CSFopenRadicalBrief; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "root-simple-sbrief",
+      "[t] CSFindexRadicalSbrief; [n] children/*[1]; [t] CSFopenRadicalSbrief; [n] children/*[2]"
     ]
   ]
 }

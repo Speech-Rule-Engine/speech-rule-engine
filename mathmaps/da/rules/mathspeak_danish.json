@@ -3,5 +3,72 @@
   "locale": "da",
   "modality": "speech",
   "inherits": "base",
-  "rules": [ ]
+  "rules": [
+    [
+      "Precondition",
+      "sqrt-simple",
+      "default",
+      "self::sqrt",
+      "children/*[1][self::number or self::identifier]"
+    ],
+    [
+      "Precondition",
+      "sqrt-simple-brief",
+      "brief",
+      "self::sqrt",
+      "children/*[1][self::number or self::identifier]"
+    ],
+    [
+      "Precondition",
+      "sqrt-simple-sbrief",
+      "sbrief",
+      "self::sqrt",
+      "children/*[1][self::number or self::identifier]"
+    ],
+    [
+      "Precondition",
+      "root-small-simple",
+      "default",
+      "self::root",
+      "CQFisSmallRoot",
+      "children/*[2][self::number or self::identifier]"
+    ],
+    [
+      "Precondition",
+      "root-small-simple-brief",
+      "brief",
+      "self::root",
+      "CQFisSmallRoot",
+      "children/*[2][self::number or self::identifier]"
+    ],
+    [
+      "Precondition",
+      "root-small-simple-sbrief",
+      "sbrief",
+      "self::root",
+      "CQFisSmallRoot",
+      "children/*[2][self::number or self::identifier]"
+    ],
+    [
+      "Precondition",
+      "root-simple",
+      "default",
+      "self::root",
+      "children/*[2][self::number or self::identifier]"
+    ],
+    [
+      "Precondition",
+      "root-simple-brief",
+      "brief",
+      "self::root",
+      "children/*[2][self::number or self::identifier]"
+    ],
+    [
+      "Precondition",
+      "root-simple-sbrief",
+      "sbrief",
+      "self::root",
+      "children/*[2][self::number or self::identifier]"
+    ]
+  ]
 }
