@@ -3534,6 +3534,15 @@ export class SemanticProcessor {
           rest.unshift(funcNode);
           return rest;
         }
+        if (
+          rest[0] &&
+          SemanticPred.isOperator(rest[0]) &&
+          SemanticPred.isRole(rest[0], SemanticRole.DIVISION)
+        ) {
+          // A division sign cannot start a function argument, e.g., F/d.
+          rest.unshift(func);
+          return rest;
+        }
         partition = SemanticUtil.sliceNodes(
           rest,
           SemanticPred.isPrefixFunctionBoundary

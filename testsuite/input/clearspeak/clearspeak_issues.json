@@ -124,6 +124,12 @@
     "Issue_689_4": {
       "preference": "Matrix_EndMatrix",
       "input": "<math><mrow><mo>(</mo><mtable columnspacing=\"1em\" rowspacing=\"4pt\"><mtr><mtd><mi>a</mi></mtd><mtd><mi>b</mi></mtd></mtr><mtr><mtd><mrow><mo>(</mo><mtable columnspacing=\"1em\" rowspacing=\"4pt\"><mtr><mtd><msub><mi>c</mi><mn>1</mn></msub></mtd><mtd><msub><mi>c</mi><mn>2</mn></msub></mtd></mtr><mtr><mtd><msub><mi>c</mi><mn>3</mn></msub><mo>+</mo><mi>a</mi><mo>+</mo><mi>b</mi></mtd><mtd><msub><mi>c</mi><mn>4</mn></msub></mtd></mtr></mtable><mo>)</mo></mrow></mtd><mtd><mi>d</mi></mtd></mtr></mtable><mo>)</mo></mrow></math>"
+    },
+    "Issue_922_F": {
+      "input": "<math><mi>F</mi><mo>/</mo><mi>d</mi></math>"
+    },
+    "Issue_922_g": {
+      "input": "<math><mi>g</mi><mo>/</mo><mi>d</mi></math>"
     }
   }
 }
