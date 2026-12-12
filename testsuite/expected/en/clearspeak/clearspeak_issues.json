@@ -92,6 +92,12 @@
     },
     "Issue_689_4": {
       "expected": "the 2 by 2 matrix. Row 1: Column 1, a; Column 2, b. Row 2: Column 1, the 2 by 2 matrix. Row 1: Column 1,, c sub 1; Column 2,, c sub 2. Row 2: Column 1,, c sub 3, plus a plus b; Column 2,, c sub 4. end matrix; Column 2, d. end matrix"
+    },
+    "Issue_922_F": {
+      "expected": "F divided by d"
+    },
+    "Issue_922_g": {
+      "expected": "g divided by d"
     }
   }
 }
