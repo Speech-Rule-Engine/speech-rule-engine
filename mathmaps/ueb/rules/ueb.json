@@ -12,7 +12,30 @@
       "self::*[@ext-speech]",
       "priority=Infinity"
     ],
-    ["Rule", "row", "default", "[m] children/*", "self::row"],
+    [
+      "Rule",
+      "table",
+      "default",
+      "[m] children/* (separator:\"⠸W\")",
+      "self::*[self::table or self::multiline or self::matrix or self::vector[@role!=\"binomial\"]]"
+    ],
+    [
+      "Rule",
+      "row",
+      "default",
+      "[m] children/* (separator:\"⠀\")",
+      "self::*[self::row or self::line]"
+    ],
+    [
+      "Rule",
+      "fenced-row",
+      "default",
+      "[t] \"⠠\"; [n] ../../content/*[1]; [m] children/* (separator:\"⠀\"); [t] \"⠠\"; [n] ../../content/*[2]",
+      "self::*[self::row or self::line]",
+      "../../self::matrix[content/*[2]] or ../../self::vector[content/*[2] and @role!=\"binomial\"]"
+    ],
+    ["Rule", "cell", "default", "[m] children/*", "self::cell"],
+    ["Rule", "empty", "default", "[t] \"\"", "self::empty"],
     [
       "Rule",
       "omission-space-start",
@@ -251,13 +274,6 @@
     ],
     [
       "Rule",
-      "fraktur-identifier",
-      "default",
-      "[t] \"⠈⠆1\"; [n] text()",
-      "self::identifier[@font=\"fraktur\"]"
-    ],
-    [
-      "Rule",
       "single-letter-unit",
       "default",
       "[t] \"⠰\"; [n] text()",
@@ -279,10 +295,26 @@
     ],
     [
       "Rule",
+      "punctuated-start-quote",
+      "default",
+      "[m] children/*",
+      "self::punctuated[@role=\"startpunct\" and children/*[1][@role=\"quotes\"]]"
+    ],
+    [
+      "Rule",
       "punctuated-end",
       "default",
       "[m] children/*",
       "self::punctuated[@role=\"endpunct\"]"
+    ],
+    [
+      "Rule",
+      "spaced-logic-symbol",
+      "default",
+      "[t] \"W\"; [n] text(); [t] \"W\"",
+      "self::*[text()=\"∴\" or text()=\"∵\" or text()=\"∎\"]",
+      "preceding-sibling::* and following-sibling::*",
+      "not(ancestor::subscript or ancestor::superscript or ancestor::limboth or ancestor::limlower or ancestor::limupper)"
     ],
     [
       "Rule",
@@ -366,7 +398,6 @@
       "[n] content/*[1]; [m] children/*; [n] content/*[2]",
       "self::fenced"
     ],
-    ["Rule", "line", "default", "[m] children/*", "self::line"],
     [
       "Rule",
       "binomial-vector",
@@ -511,7 +542,7 @@
       "Rule",
       "fraction",
       "default",
-      "[t] \"1⠷\"; [n] children/*[1]; [t] \"1⠨⠌\"; [n] children/*[2]; [t] \"1⠾\"",
+      "[t] \"1⠷\"; [n] children/*[1]; [t] \"⠨⠌\"; [n] children/*[2]; [t] \"1⠾\"",
       "self::fraction"
     ],
     [
@@ -595,6 +626,14 @@
       "[n] children/*[1]; [t] \"1⠢1⠣\"; [n] children/*[2]; [t] \"1⠜#\"",
       "self::subscript",
       "children/*[2][self::prefixop or self::subscript or self::superscript or self::infixop or self::relseq or self::multirel]"
+    ],
+    [
+      "Rule",
+      "superscript-with-encoded-script",
+      "default",
+      "[n] children/*[1]; [t] \"1⠔1⠣\"; [n] children/*[2]; [t] \"1⠜\"",
+      "self::superscript",
+      "children/*[2][string-length(text())=1 and contains(\"⁰¹²³⁴⁵⁶⁷⁸⁹ⁱⁿ⁺⁻⁼⁽⁾\", text())]"
     ],
     [
       "Rule",

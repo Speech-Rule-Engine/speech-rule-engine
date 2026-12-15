@@ -824,8 +824,7 @@ SemanticHeuristics.add(
       return (
         (nodes[0].type === SemanticType.OPERATOR ||
           (nodes[0].type === SemanticType.IDENTIFIER &&
-            nodes[0].attributes['texclass'] === 'OP'
-          )) &&
+            nodes[0].attributes['texclass'] === 'OP')) &&
         nodes
           .slice(1)
           .some(
@@ -904,18 +903,16 @@ SemanticHeuristics.add(
       const leftFence = nodes[0];
       const rightFence = nodes[1];
       const content = nodes.slice(2);
-      if (
-        !(
-          leftFence &&
-          rightFence &&
-          ((isCloseBrack(leftFence.textContent) &&
-            (isOpenBrack(rightFence.textContent) ||
-              isCloseBrack(rightFence.textContent))) ||
-            (isOpenBrack(rightFence.textContent) &&
-              (isOpenBrack(leftFence.textContent) ||
-                isCloseBrack(leftFence.textContent))))
-        )
-      ) {
+      if (!(
+        leftFence &&
+        rightFence &&
+        ((isCloseBrack(leftFence.textContent) &&
+          (isOpenBrack(rightFence.textContent) ||
+            isCloseBrack(rightFence.textContent))) ||
+          (isOpenBrack(rightFence.textContent) &&
+            (isOpenBrack(leftFence.textContent) ||
+              isCloseBrack(leftFence.textContent))))
+      )) {
         return false;
       }
       if (
@@ -1139,8 +1136,7 @@ function isVisibleOperator(node: SemanticNode): boolean {
  * @returns True if the node is not marked as an ordinal group.
  */
 function isNotOrdGroup(node: SemanticNode): boolean {
-  return !SemanticHeuristics.flags.ord
-    || node.attributes['texclass'] !== 'ORD';
+  return !SemanticHeuristics.flags.ord || node.attributes['texclass'] !== 'ORD';
 }
 
 /**
@@ -1390,18 +1386,19 @@ function insertIntoInfix(
 
 /**
  * Merges an element into the left boundary of a prefix, postfix or infix
- * operation:
- * * For a prefix operation, that operation is turned into an infix operation
+ * operation.
+ *
+ * - For a prefix operation, that operation is turned into an infix operation
  *   using the prefix operator, with the element becoming its new left
  *   operand.
- * * For a postfix operation, the element is merged into its left boundary
+ * - For a postfix operation, the element is merged into its left boundary
  *   (recursively), and the postfix operator is then re-attached over just
  *   the rightmost operand of the result, so its scope does not silently
  *   widen to cover the merged-in element as well.
- * * For an infix operation, the element is merged into the left boundary of
+ * - For an infix operation, the element is merged into the left boundary of
  *   its first child (recursively), which is then spliced back in, flattening
  *   if that produces a matching, adjoining operator.
- * * Otherwise (a plain element), the two are simply combined via implicit
+ * - Otherwise (a plain element), the two are simply combined via implicit
  *   multiplication.
  *
  * @param left The preceding element.

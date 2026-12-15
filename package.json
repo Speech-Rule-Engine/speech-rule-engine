@@ -29,7 +29,8 @@
     "cleanAll": "make clean; make clean_min",
     "prepublish": "pnpm cleanAll; pnpm buildAll; rimraf js/**/*.js.map cjs/**/*.js.map",
     "build": "make -j 12 all; pnpm module; pnpm webpack; pnpm require",
-    "buildAll": "make -j 12 all; pnpm commonjs; pnpm module; pnpm webpack; pnpm require; pnpm postcommonjs; pnpm postmodule"
+    "buildAll": "make -j 12 all; pnpm commonjs; pnpm module; pnpm webpack; pnpm require; pnpm postcommonjs; pnpm postmodule",
+    "mathcat:ueb": "node tools/mathcat-ueb-unicode-to-sre.mjs"
   },
   "maintainers": [
     "Volker Sorge <Volker.Sorge@gmail.com> (http://www.cs.bham.ac.uk/~vxs)"
@@ -75,7 +76,8 @@
     "typedoc": "^0.28.20",
     "typescript": "5.9.3",
     "webpack": "5.104.1",
-    "webpack-cli": "^6.0.1"
+    "webpack-cli": "^6.0.1",
+    "yaml": "2.9.1"
   },
   "files": [
     "index.js",

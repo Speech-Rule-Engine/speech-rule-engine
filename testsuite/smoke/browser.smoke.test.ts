@@ -86,6 +86,10 @@ function startServer(): Promise<{ server: http.Server; port: number }> {
           return;
         }
         res.setHeader('Content-Type', contentTypeFor(filePath));
+        res.setHeader(
+          'Content-Security-Policy',
+          "default-src 'self'; script-src 'self'; connect-src 'self'"
+        );
         res.end(data);
       });
     });
@@ -128,26 +132,38 @@ describeOrSkip('browser smoke test (Playwright)', () => {
     }
   });
 
-  test('SRE produces speech for mathspeak and clearspeak in a real browser', async () => {
+  test('SRE produces speech and UEB braille under a strict browser policy', async () => {
     const page = await browser.newPage();
-    await page.goto(`http://127.0.0.1:${port}/`);
-    await page.waitForFunction(
-      () => document.getElementById('status')?.textContent !== 'pending',
-      { timeout: 30000 }
-    );
-    const status = await page.evaluate(
-      () => document.getElementById('status')?.textContent
-    );
-    if (status === 'error') {
-      const err = await page.evaluate(() => (window as any).__smokeError);
-      throw new Error(`Browser smoke test failed: ${err}`);
+    try {
+      await page.goto(`http://127.0.0.1:${port}/`);
+      const results = await page.evaluate(async () => {
+        const sre = (window as any).SRE;
+        const mathspeakOptions = {
+          locale: 'en',
+          modality: 'speech',
+          domain: 'mathspeak',
+          style: 'default'
+        };
+        const fraction = '<math><mfrac><mi>x</mi><mi>y</mi></mfrac></math>';
+        await sre.setupEngine(mathspeakOptions);
+        const mathspeak = sre.toSpeech(fraction);
+        await sre.setupEngine({ ...mathspeakOptions, domain: 'clearspeak' });
+        const clearspeak = sre.toSpeech(fraction);
+        const enriched = sre.toEnriched(
+          '<math><maction actiontype="toggle" selection="2"><mi>x</mi><mn>7</mn></maction></math>'
+        );
+        const result = await sre.worker.speech(enriched.toString(), {
+          ...mathspeakOptions,
+          braille: 'ueb'
+        });
+        return { mathspeak, clearspeak, result };
+      });
+      expect(results.mathspeak).toMatch(/fraction/i);
+      expect(results.clearspeak).toMatch(/over/i);
+      expect(results.result.label).toBe('7');
+      expect(results.result.braillelabel).toBe('⠼⠛');
+    } finally {
+      await page.close();
     }
-    const results: any = await page.evaluate(
-      () => (window as any).__smokeResults
-    );
-    await page.close();
-    expect(results.mathspeak.length).toBeGreaterThan(20);
-    expect(results.clearspeak.length).toBeGreaterThan(20);
-    expect(results.mathspeak).not.toContain('<math');
-  });
+  }, 30000);
 });

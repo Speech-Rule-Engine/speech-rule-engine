@@ -310,10 +310,11 @@ export function cleanupUeb(text: string): string {
     // another, spurious mode change instead of leaving it untouched.
     return text;
   }
-  const result = pickUebStartMode(normalizeUebRawText(text)).replace(
-    /tW/g,
-    'W'
-  );
+  const result = pickUebStartMode(
+    normalizeUebRawText(
+      uebTypeformModes(text.replace(/P/g, '').replace(/⠀/g, 'W'))
+    )
+  ).replace(/tW/g, 'W');
   return replaceUebIndicators(result).replace(/⠀⠀+/g, '⠀');
 }
 
@@ -324,7 +325,50 @@ export function cleanupUeb(text: string): string {
  * again is a no-op. `-` is deliberately excluded, since it is the one marker
  * that maps to itself and can legitimately remain in resolved text.
  */
-const UEB_RAW_MARKER = /[LocbCGVBTIN1Wtswe,.—―𝐶𝑪𝒄𝟙𝐖#]/u;
+const UEB_RAW_MARKER = /[ALocbCGVBTISDPN1Wtswe,.—―𝔹𝐶𝑪𝒄𝟙𝐖#]/u;
+
+/**
+ * Selects single-symbol or word indicators for typeforms from the Unicode map.
+ * Explicit indicators from structural rules already include their duration.
+ *
+ * @param text The raw UEB string.
+ * @returns The UEB string with typeform durations.
+ */
+function uebTypeformModes(text: string): string {
+  const wordModes = new Set<string>();
+  const styled = /([BI𝔹STD]+)([C𝐶GV]*(?:A[⠀-⣿]+)?[LN][⠀-⣿]|(?=[⠀-⣿]|$))/gu;
+  const nextForms = /[BI𝔹STD]*/uy;
+  return text.replace(
+    styled,
+    (match, forms: string, symbol: string, offset: number) => {
+      const end = offset + match.length;
+      nextForms.lastIndex = end;
+      const next = nextForms.exec(text)[0];
+      let prefix = '';
+      let suffix = '';
+      for (const form of forms) {
+        const continues = next.includes(form);
+        if (wordModes.has(form)) {
+          if (!continues) {
+            wordModes.delete(form);
+            if (
+              end < text.length &&
+              !'W𝐖⠀'.includes(String.fromCodePoint(text.codePointAt(end)))
+            ) {
+              suffix += form + 'e';
+            }
+          }
+        } else {
+          prefix += form + (continues ? 'w' : 's');
+          if (continues) {
+            wordModes.add(form);
+          }
+        }
+      }
+      return prefix + symbol + suffix;
+    }
+  );
+}
 
 /**
  * Normalizes cross-node UEB marker patterns before mode selection.
@@ -479,6 +523,7 @@ function replaceUebIndicators(text: string): string {
   for (let i = 0; i < chars.length; i++) {
     const char = chars[i];
     switch (char) {
+      case 'A':
       case 'L':
       case 'o':
       case 'c':
@@ -511,6 +556,11 @@ function replaceUebIndicators(text: string): string {
       case 'B':
         result += '⠘';
         break;
+      case 'S':
+        result += '⠈⠼';
+        break;
+      case 'D':
+      case '𝔹':
       case 'T':
         result += '⠈';
         break;
@@ -738,7 +788,7 @@ function removeUnneededUebModeChanges(
   let duration = startDuration;
   let result = '';
   const chars = Array.from(text);
-  for (let i = 0; i < chars.length; ) {
+  for (let i = 0; i < chars.length;) {
     const char = chars[i];
     switch (mode) {
       case 'numeric':
@@ -853,18 +903,34 @@ function removeUnneededUebModeChanges(
             i += right.length;
             break;
           }
+          case 'A':
           case 'C': {
-            const isGreek = chars[i + 1] === 'G';
-            const offset = isGreek ? i + 2 : i + 1;
-            if (chars[offset] === 'L') {
-              const [alone, right, letters] = uebStandsAlone(chars, offset);
-              if (alone && letters === 1) {
+            let letter = char === 'C' ? i + 1 : i;
+            if (chars[letter] === 'G') {
+              letter++;
+            }
+            const accented = chars[letter] === 'A';
+            if (accented) {
+              letter++;
+              while (/^[⠀-⣿]$/u.test(chars[letter] || '')) {
+                letter++;
+              }
+            }
+            if (chars[letter] === 'L') {
+              const [alone, right, letters] = uebStandsAlone(
+                chars,
+                letter,
+                accented ? i : letter
+              );
+              if (
+                alone &&
+                (letters === 1 || (char === 'A' && isUebGrade1Shortform(right)))
+              ) {
                 result += '1';
                 mode = 'grade1';
               }
-              result += isGreek ? 'CG' : 'C';
-              result += right.join('');
-              i = offset + right.length;
+              result += chars.slice(i, letter).join('') + right.join('');
+              i = letter + right.length;
             } else {
               result += char;
               i++;
@@ -1066,7 +1132,7 @@ function isForcedUebGrade1(chars: string[], i: number): boolean {
 function isUebSingleLetterOnRight(chars: string[], i: number): boolean {
   const skip = new Set(['B', 'I', '𝔹', 'S', 'T', 'D', 'C', '𝐶', 's', 'w']);
   let count = 0;
-  for (let j = i + 1; j < chars.length; ) {
+  for (let j = i + 1; j < chars.length;) {
     const char = chars[j];
     if (!skip.has(char)) {
       if (char === 'L') {
@@ -1100,16 +1166,18 @@ function isUebGrade1Shortform(chars: string[]): boolean {
  *
  * @param chars The marker characters.
  * @param i The index of the letter marker.
+ * @param prefix The start of the capital or accent indicators.
  * @returns Whether it stands alone, matched characters, and letter count.
  */
 function uebStandsAlone(
   chars: string[],
-  i: number
+  i: number,
+  prefix = i
 ): [boolean, string[], number] {
   if (chars[i] !== 'L') {
     return [false, [chars[i]], 0];
   }
-  if (!uebLeftStandsAlone(chars.slice(0, i))) {
+  if (!uebLeftStandsAlone(chars.slice(0, prefix))) {
     return [false, chars.slice(i, i + 2), 0];
   }
   let [alone, letters, matched] = uebRightStandsAlone(chars.slice(i + 2));
