@@ -20,10 +20,10 @@
       "expected": "⠈⠠⠻"
     },
     "01_07_000_x_00_005": {
-      "expected": "§"
+      "expected": "⠘⠎"
     },
     "01_07_000_x_00_007": {
-      "expected": "§§"
+      "expected": "⠘⠎⠘⠎"
     },
     "01_07_000_x_00_008": {
       "expected": "☆"
@@ -194,19 +194,19 @@
       "expected": "⠠⠏⠗⠕⠃⠁⠃⠊⠇⠊⠞⠽⠀⠐⠤⠐⠤⠐⠤⠼⠚"
     },
     "02_02_009_b_00_003": {
-      "expected": "⠠⠶⠠⠶⠲⠼⠑"
+      "expected": "⠠⠶⠼⠲⠑"
     },
     "02_02_009_b_00_004": {
-      "expected": "⠠⠶⠠⠶⠐⠤⠐⠤⠼⠙"
+      "expected": "⠠⠶⠐⠤⠼⠙"
     },
     "02_02_009_c_00_001": {
-      "expected": "⠸⠳⠸⠳⠼⠁⠃⠐⠤⠐⠤⠼⠉⠐⠤⠐⠤⠼⠙"
+      "expected": "⠠⠸⠳⠼⠁⠀⠼⠃⠠⠸⠳⠸⠀⠠⠸⠳⠐⠤⠼⠉⠀⠐⠤⠼⠙⠠⠸⠳"
     },
     "02_02_009_c_00_002": {
-      "expected": "⠸⠳⠸⠳⠼⠁⠁⠃⠁⠃⠁⠙⠗"
+      "expected": "⠠⠸⠳⠼⠁⠀⠼⠁⠌⠃⠠⠸⠳⠸⠀⠠⠸⠳⠼⠁⠌⠃⠀⠰⠷⠼⠁⠨⠌⠼⠙⠗⠾⠠⠸⠳"
     },
     "02_02_009_d_00_001": {
-      "expected": "⠼⠉§⠼⠙"
+      "expected": "⠼⠉⠘⠎⠼⠙"
     },
     "02_02_009_d_00_002": {
       "expected": "⠼⠉⠸⠹⠼⠙"
@@ -314,16 +314,16 @@
       "expected": "⠐⠤⠼⠲⠉"
     },
     "number_para_9_b_0": {
-      "expected": "⠘⠦⠘⠦⠼⠉ ⠙⠕⠛⠎⠘⠴"
+      "expected": "⠘⠦⠼⠉⠀⠙⠕⠛⠎⠘⠴"
     },
     "number_para_9_b_1": {
       "expected": "⠠⠏⠗⠕⠃⠁⠃⠊⠇⠊⠞⠽⠐⠤⠐⠤⠼⠚"
     },
     "number_para_9_b_2": {
-      "expected": "⠘⠦⠘⠦⠲⠼⠑"
+      "expected": "⠘⠦⠼⠲⠑"
     },
     "number_para_9_b_3": {
-      "expected": "⠘⠦⠘⠦⠐⠤⠐⠤⠼⠙"
+      "expected": "⠘⠦⠐⠤⠼⠙"
     },
     "para_62_a_0": {
       "expected": "⠼⠁⠌⠉"
@@ -456,6 +456,45 @@
     },
     "nueb_12.6.3_3": {
       "expected": "⠐⠖⠐⠖⠗⠎⠈⠔"
+    },
+    "mathcat_en_dash": {
+      "expected": "⠠⠤"
+    },
+    "mathcat_em_dash": {
+      "expected": "⠠⠤"
+    },
+    "mathcat_accent": {
+      "expected": "⠠⠘⠫⠁"
+    },
+    "mathcat_blackboard": {
+      "expected": "⠈⠆⠠⠁"
+    },
+    "mathcat_vulgar_fraction": {
+      "expected": "⠼⠚⠌⠉"
+    },
+    "mathcat_therefore": {
+      "expected": "⠠⠁⠀⠰⠠⠡⠀⠰⠠⠃"
+    },
+    "mathcat_generic_fraction": {
+      "expected": "⠰⠰⠷⠭⠨⠌⠽⠾"
+    },
+    "mathcat_script_inside_script": {
+      "expected": "⠰⠰⠭⠔⠣⠔⠼⠃⠜"
+    },
+    "mathcat_unicode_superscript": {
+      "expected": "⠭⠰⠔⠼⠃"
+    },
+    "mathcat_unicode_subscript": {
+      "expected": "⠭⠰⠢⠼⠁"
+    },
+    "mathcat_matrix": {
+      "expected": "⠠⠐⠣⠼⠁⠀⠼⠃⠠⠐⠜⠸⠀⠠⠐⠣⠼⠉⠀⠼⠙⠠⠐⠜"
+    },
+    "mathcat_aligned_equations": {
+      "expected": "⠁⠀⠐⠶⠀⠼⠁⠸⠀⠰⠃⠀⠐⠶⠀⠼⠃"
+    },
+    "mathml_action_toggle": {
+      "expected": "⠼⠛"
     }
   }
 }

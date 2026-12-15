@@ -592,16 +592,15 @@ export abstract class BaseRuleStore
    * @returns The prepared constraint string.
    */
   private preParseCstr(cstr: string): string {
-    const match = cstr.match('\(.+\)\\.\(.+\)');
-    return this.locale +
+    const match = cstr.match(/(.+)\.(.+)/u);
+    return (
+      this.locale +
       '.' +
       this.modality +
       '.' +
-      (match ? cstr :
-        ((this.domain ? this.domain : '') +
-          '.' + cstr))
+      (match ? cstr : (this.domain ? this.domain : '') + '.' + cstr)
+    );
   }
-
 }
 
 // Conditions are clusters of preconditions that are used to define rules via

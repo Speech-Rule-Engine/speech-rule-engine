@@ -1,20 +1,28 @@
 # UEB Braille Maps
 
-The UEB character mappings are generated from the UEB braille Unicode rules in
-MathCAT 0.7.5. The UEB rules and post-processing logic are also derived from
-that version of MathCAT. Everything needed at runtime is checked in, so neither
-SRE nor MathJax needs MathCAT as a dependency.
+SRE evaluates UEB rules over its semantic tree. The checked-in character map is
+generated from the stock MathCAT crate pinned in [mathcat.json](mathcat.json).
+SRE builds and runs with its usual JavaScript toolchain.
 
-To regenerate the character map from a MathCAT 0.7.5 checkout or crate source:
+To update to a published stable MathCAT version:
 
 ```sh
-node tools/mathcat-ueb-unicode-to-sre.mjs \
-  path/to/Rules/Braille/UEB/unicode.yaml \
-  path/to/Rules/Braille/UEB/unicode-full.yaml
+pnpm mathcat:ueb --update <version>
+pnpm mathcat:ueb --check
+pnpm build
+pnpm test tests/actions/ueb.test.ts
 ```
 
-The converter intentionally rejects newer MathCAT rule schemas. Update and
-verify the converter before changing the pinned MathCAT version.
+The maintenance command uses curl and tar to read the official crate. It verifies
+the archive against the crates.io checksum, records the version and regenerates
+the Unicode map. Review the map diff and verify changed braille output against
+native MathCAT for that release. The importer uses the fallback of contextual
+character rules because SRE handles context in its own rule engine.
 
-MathCAT is distributed under the MIT license. See the repository `NOTICE` file
-for attribution and license text.
+The command flags changes to MathCAT's UEB structural rules and definitions.
+Review those YAML changes against [SRE's UEB rules](rules/ueb.json) and its UEB
+post-processing in [braille_store.ts](../../ts/rule_engine/braille_store.ts).
+Port applicable changes and add regression cases in the existing UEB fixtures.
+
+MathCAT is distributed under the MIT licence. See [NOTICE](../../NOTICE) for
+attribution and licence text.

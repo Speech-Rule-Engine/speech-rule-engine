@@ -536,6 +536,45 @@
     },
     "nueb_12.6.3_3": {
       "input": "<mover><mrow><mi>r</mi><mo>+</mo><mi>s</mi></mrow><mo>&#x007e;</mo></mover>"
+    },
+    "mathcat_en_dash": {
+      "input": "<mo>–</mo>"
+    },
+    "mathcat_em_dash": {
+      "input": "<mo>—</mo>"
+    },
+    "mathcat_accent": {
+      "input": "<mi>Å</mi>"
+    },
+    "mathcat_blackboard": {
+      "input": "<mi>𝔸</mi>"
+    },
+    "mathcat_vulgar_fraction": {
+      "input": "<mn>↉</mn>"
+    },
+    "mathcat_therefore": {
+      "input": "<mi>A</mi><mo>∴</mo><mi>B</mi>"
+    },
+    "mathcat_generic_fraction": {
+      "input": "<mfrac><mi>x</mi><mi>y</mi></mfrac>"
+    },
+    "mathcat_script_inside_script": {
+      "input": "<msup><mi>x</mi><mn>²</mn></msup>"
+    },
+    "mathcat_unicode_superscript": {
+      "input": "<mi>x</mi><mo>²</mo>"
+    },
+    "mathcat_unicode_subscript": {
+      "input": "<mi>x</mi><mo>₁</mo>"
+    },
+    "mathcat_matrix": {
+      "input": "<mrow><mo>(</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>2</mn></mtd></mtr><mtr><mtd><mn>3</mn></mtd><mtd><mn>4</mn></mtd></mtr></mtable><mo>)</mo></mrow>"
+    },
+    "mathcat_aligned_equations": {
+      "input": "<mtable><mtr><mtd><mi>a</mi></mtd><mtd><mo>=</mo><mn>1</mn></mtd></mtr><mtr><mtd><mi>b</mi></mtd><mtd><mo>=</mo><mn>2</mn></mtd></mtr></mtable>"
+    },
+    "mathml_action_toggle": {
+      "input": "<maction actiontype=\"toggle\" selection=\"2\"><mi>x</mi><mn>7</mn></maction>"
     }
   }
 }
