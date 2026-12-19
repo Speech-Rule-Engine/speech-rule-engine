@@ -22,6 +22,7 @@ import { DynamicCstr } from '../rule_engine/dynamic_cstr.js';
 import * as StoreUtil from '../rule_engine/store_util.js';
 import * as MathspeakFrenchUtil from './mathspeak_french_util.js';
 import * as MathspeakKoreanUtil from './mathspeak_korean_util.js';
+import * as MathspeakChineseUtil from './mathspeak_chinese_util.js';
 import * as MathspeakUtil from './mathspeak_util.js';
 import * as NumbersUtil from './numbers_util.js';
 import * as SpeechRules from './speech_rules.js';
@@ -147,6 +148,32 @@ export function MathspeakRules() {
       CSFopenRadicalBrief: MathspeakKoreanUtil.openingRadicalBrief,
       CSFcloseRadicalBrief: MathspeakKoreanUtil.closingRadicalBrief,
       CSFopenRadicalSbrief: MathspeakKoreanUtil.openingRadicalSbrief
+    }
+  );
+
+  // Chinese
+  SpeechRules.addStore(
+    'zh.speech.mathspeak',
+    DynamicCstr.BASE_LOCALE + '.speech.mathspeak',
+    {
+      CSFopenFracVerbose: MathspeakChineseUtil.openingFractionVerbose,
+      CSFcloseFracVerbose: MathspeakChineseUtil.closingFractionVerbose,
+      CSFopenFracBrief: MathspeakChineseUtil.openingFractionBrief,
+      CSFcloseFracBrief: MathspeakChineseUtil.closingFractionBrief,
+      CSFopenFracSbrief: MathspeakChineseUtil.openingFractionSbrief,
+      CSFoverFracSbrief: MathspeakChineseUtil.overFractionSbrief,
+      CSFcloseFracSbrief: MathspeakChineseUtil.closingFractionSbrief,
+
+      CQFisSimpleIndex: MathspeakChineseUtil.isSimpleIndex,
+      CSFindexRadicalVerbose: MathspeakChineseUtil.indexRadicalVerbose,
+      CSFindexRadicalBrief: MathspeakChineseUtil.indexRadicalBrief,
+      CSFindexRadicalSbrief: MathspeakChineseUtil.indexRadicalSbrief,
+
+      CSFopenRadicalVerbose: MathspeakChineseUtil.openingRadicalVerbose,
+      CSFcloseRadicalVerbose: MathspeakChineseUtil.closingRadicalVerbose,
+      CSFopenRadicalBrief: MathspeakChineseUtil.openingRadicalBrief,
+      CSFcloseRadicalBrief: MathspeakChineseUtil.closingRadicalBrief,
+      CSFopenRadicalSbrief: MathspeakChineseUtil.openingRadicalSbrief
     }
   );
 }
