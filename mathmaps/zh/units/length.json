@@ -1,0 +1,156 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "length",
+    "mappings": {
+      "default": {
+        "default": "英尺",
+        "plural": "英尺"
+      }
+    },
+    "key": "ft",
+    "names": [
+      "ft",
+      "ft.",
+      "foot",
+      "feet"
+    ]
+  },
+  {
+    "category": "length",
+    "mappings": {
+      "default": {
+        "default": "英寸",
+        "plural": "英寸"
+      }
+    },
+    "key": "in",
+    "names": [
+      "in",
+      "in.",
+      "inch",
+      "inches"
+    ]
+  },
+  {
+    "category": "length",
+    "mappings": {
+      "default": {
+        "default": "英里"
+      }
+    },
+    "key": "mi",
+    "names": [
+      "mi",
+      "mi.",
+      "mile",
+      "miles"
+    ]
+  },
+  {
+    "category": "length",
+    "mappings": {
+      "default": {
+        "default": "码"
+      }
+    },
+    "key": "yd",
+    "names": [
+      "yd",
+      "yd.",
+      "yard",
+      "yards"
+    ]
+  },
+  {
+    "category": "length",
+    "mappings": {
+      "default": {
+        "default": "链节"
+      }
+    },
+    "key": "link",
+    "names": [
+      "li",
+      "li.",
+      "link",
+      "links"
+    ]
+  },
+  {
+    "category": "length",
+    "mappings": {
+      "default": {
+        "default": "杆"
+      }
+    },
+    "key": "rod",
+    "names": [
+      "rd",
+      "rd.",
+      "rod",
+      "rods"
+    ]
+  },
+  {
+    "category": "length",
+    "mappings": {
+      "default": {
+        "default": "链"
+      }
+    },
+    "key": "chain",
+    "names": [
+      "ch",
+      "ch.",
+      "chain",
+      "chains"
+    ]
+  },
+  {
+    "category": "length",
+    "mappings": {
+      "default": {
+        "default": "弗隆"
+      }
+    },
+    "key": "furlong",
+    "names": [
+      "fur",
+      "fur.",
+      "furlong",
+      "furlongs"
+    ]
+  },
+  {
+    "category": "length",
+    "mappings": {
+      "default": {
+        "default": "海里"
+      }
+    },
+    "key": "n.m.",
+    "names": [
+      "n.m.",
+      "nautical mile",
+      "nautical miles"
+    ]
+  },
+  {
+    "category": "length",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "米"
+      }
+    },
+    "key": "m",
+    "names": [
+      "m",
+      "meter",
+      "meters"
+    ]
+  }
+]

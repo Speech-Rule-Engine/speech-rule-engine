@@ -1,0 +1,3209 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左箭头"
+      }
+    },
+    "key": "2190"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "上箭头"
+      }
+    },
+    "key": "2191"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "右箭头"
+      }
+    },
+    "key": "2192"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "下箭头"
+      }
+    },
+    "key": "2193"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左右双向箭头"
+      }
+    },
+    "key": "2194"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上下双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "上下双向箭头"
+      }
+    },
+    "key": "2195"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左上箭头"
+      }
+    },
+    "key": "2196"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "右上箭头"
+      }
+    },
+    "key": "2197"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "右下箭头"
+      }
+    },
+    "key": "2198"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左下箭头"
+      }
+    },
+    "key": "2199"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带划线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带划线左箭头"
+      }
+    },
+    "key": "219A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带划线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带划线右箭头"
+      }
+    },
+    "key": "219B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "波浪左箭头"
+      }
+    },
+    "key": "219C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "波浪右箭头"
+      }
+    },
+    "key": "219D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双头左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双头左箭头"
+      }
+    },
+    "key": "219E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双头上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双头上箭头"
+      }
+    },
+    "key": "219F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双头右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双头右箭头"
+      }
+    },
+    "key": "21A0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双头下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双头下箭头"
+      }
+    },
+    "key": "21A1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带尾左箭头"
+      }
+    },
+    "key": "21A2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带尾右箭头"
+      }
+    },
+    "key": "21A3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线左箭头"
+      }
+    },
+    "key": "21A4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线上箭头"
+      }
+    },
+    "key": "21A5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线右箭头"
+      }
+    },
+    "key": "21A6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线下箭头"
+      }
+    },
+    "key": "21A7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带基座的上下双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带基座的上下双向箭头"
+      }
+    },
+    "key": "21A8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带钩左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带钩左箭头"
+      }
+    },
+    "key": "21A9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带钩右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带钩右箭头"
+      }
+    },
+    "key": "21AA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带环左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带环左箭头"
+      }
+    },
+    "key": "21AB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带环右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带环右箭头"
+      }
+    },
+    "key": "21AC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "波浪左右双向箭头"
+      }
+    },
+    "key": "21AD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带划线左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带划线左右双向箭头"
+      }
+    },
+    "key": "21AE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "之字形下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "之字形下箭头"
+      }
+    },
+    "key": "21AF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左尖上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左尖上箭头"
+      }
+    },
+    "key": "21B0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右尖上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "右尖上箭头"
+      }
+    },
+    "key": "21B1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左尖下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左尖下箭头"
+      }
+    },
+    "key": "21B2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右尖下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "右尖下箭头"
+      }
+    },
+    "key": "21B3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下拐右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "下拐右箭头"
+      }
+    },
+    "key": "21B4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左拐下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左拐下箭头"
+      }
+    },
+    "key": "21B5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逆时针顶部半圆箭头"
+      }
+    },
+    "key": "21B6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "顺时针顶部半圆箭头"
+      }
+    },
+    "key": "21B7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "至长竖线左上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "至长竖线左上箭头"
+      }
+    },
+    "key": "21B8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "至竖线左箭头在至竖线右箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "至竖线左箭头在至竖线右箭头上方"
+      }
+    },
+    "key": "21B9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逆时针开口圆圈箭头"
+      }
+    },
+    "key": "21BA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "顺时针开口圆圈箭头"
+      }
+    },
+    "key": "21BB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右箭头在左箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "右箭头在左箭头上方"
+      }
+    },
+    "key": "21C4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上箭头在下箭头左侧"
+      },
+      "mathspeak": {
+        "sbrief": "上箭头在下箭头左侧"
+      }
+    },
+    "key": "21C5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左箭头在右箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "左箭头在右箭头上方"
+      }
+    },
+    "key": "21C6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左成对箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左成对箭头"
+      }
+    },
+    "key": "21C7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上成对箭头"
+      },
+      "mathspeak": {
+        "sbrief": "上成对箭头"
+      }
+    },
+    "key": "21C8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右成对箭头"
+      },
+      "mathspeak": {
+        "sbrief": "右成对箭头"
+      }
+    },
+    "key": "21C9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下成对箭头"
+      },
+      "mathspeak": {
+        "sbrief": "下成对箭头"
+      }
+    },
+    "key": "21CA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带划线双线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带划线双线左箭头"
+      }
+    },
+    "key": "21CD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带划线双线左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带划线双线左右双向箭头"
+      }
+    },
+    "key": "21CE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带划线双线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带划线双线右箭头"
+      }
+    },
+    "key": "21CF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双线左箭头"
+      }
+    },
+    "key": "21D0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双线上箭头"
+      }
+    },
+    "key": "21D1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线右箭头"
+      },
+      "clearspeak": {
+        "sbrief": "充分条件"
+      }
+    },
+    "key": "21D2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线下箭头"
+      },
+      "clearspeak": {
+        "sbrief": "必要条件"
+      }
+    },
+    "key": "21D3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线左右双向箭头"
+      },
+      "clearspeak": {
+        "sbrief": "充要条件"
+      }
+    },
+    "key": "21D4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线上下双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双线上下双向箭头"
+      }
+    },
+    "key": "21D5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线左上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双线左上箭头"
+      }
+    },
+    "key": "21D6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线右上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双线右上箭头"
+      }
+    },
+    "key": "21D7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线右下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双线右下箭头"
+      }
+    },
+    "key": "21D8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线左下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双线左下箭头"
+      }
+    },
+    "key": "21D9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "三线左箭头"
+      }
+    },
+    "key": "21DA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "三线右箭头"
+      }
+    },
+    "key": "21DB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "曲线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "曲线左箭头"
+      }
+    },
+    "key": "21DC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "曲线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "曲线右箭头"
+      }
+    },
+    "key": "21DD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带双划线上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带双划线上箭头"
+      }
+    },
+    "key": "21DE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带双划线下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带双划线下箭头"
+      }
+    },
+    "key": "21DF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "虚线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "虚线左箭头"
+      }
+    },
+    "key": "21E0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "虚线上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "虚线上箭头"
+      }
+    },
+    "key": "21E1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "虚线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "虚线右箭头"
+      }
+    },
+    "key": "21E2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "虚线下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "虚线下箭头"
+      }
+    },
+    "key": "21E3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "至竖线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "至竖线左箭头"
+      }
+    },
+    "key": "21E4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "至竖线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "至竖线右箭头"
+      }
+    },
+    "key": "21E5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "白色左箭头"
+      }
+    },
+    "key": "21E6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "白色上箭头"
+      }
+    },
+    "key": "21E7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "白色右箭头"
+      }
+    },
+    "key": "21E8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "白色下箭头"
+      }
+    },
+    "key": "21E9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线白色上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线白色上箭头"
+      }
+    },
+    "key": "21EA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "基座白色上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "基座白色上箭头"
+      }
+    },
+    "key": "21EB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "基座带横条白色上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "基座带横条白色上箭头"
+      }
+    },
+    "key": "21EC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "基座带竖条白色上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "基座带竖条白色上箭头"
+      }
+    },
+    "key": "21ED"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色双线上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "白色双线上箭头"
+      }
+    },
+    "key": "21EE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "基座白色双线上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "基座白色双线上箭头"
+      }
+    },
+    "key": "21EF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自墙白色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自墙白色右箭头"
+      }
+    },
+    "key": "21F0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "至拐角西北箭头"
+      }
+    },
+    "key": "21F1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "至拐角东南箭头"
+      }
+    },
+    "key": "21F2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色上下双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "白色上下双向箭头"
+      }
+    },
+    "key": "21F3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带小圈右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带小圈右箭头"
+      }
+    },
+    "key": "21F4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下箭头在上箭头左侧"
+      },
+      "mathspeak": {
+        "sbrief": "下箭头在上箭头左侧"
+      }
+    },
+    "key": "21F5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三个右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "三个右箭头"
+      }
+    },
+    "key": "21F6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带竖线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带竖线左箭头"
+      }
+    },
+    "key": "21F7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带竖线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带竖线右箭头"
+      }
+    },
+    "key": "21F8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带竖线左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带竖线左右双向箭头"
+      }
+    },
+    "key": "21F9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带双竖线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带双竖线左箭头"
+      }
+    },
+    "key": "21FA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带双竖线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带双竖线右箭头"
+      }
+    },
+    "key": "21FB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带双竖线左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带双竖线左右双向箭头"
+      }
+    },
+    "key": "21FC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口头左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "开口头左箭头"
+      }
+    },
+    "key": "21FD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口头右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "开口头右箭头"
+      }
+    },
+    "key": "21FE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口头左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "开口头左右双向箭头"
+      }
+    },
+    "key": "21FF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "闪电箭头"
+      }
+    },
+    "key": "2301"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上箭头头"
+      },
+      "mathspeak": {
+        "sbrief": "上箭头头"
+      }
+    },
+    "key": "2303"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下箭头头"
+      },
+      "mathspeak": {
+        "sbrief": "下箭头头"
+      }
+    },
+    "key": "2304"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "两横线间上箭头头",
+        "alternative": "回车键"
+      },
+      "mathspeak": {
+        "sbrief": "两横线间上箭头头"
+      }
+    },
+    "key": "2324"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带西北箭头断圈"
+      }
+    },
+    "key": "238B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗宽头右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗宽头右箭头"
+      }
+    },
+    "key": "2794"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗右下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗右下箭头"
+      }
+    },
+    "key": "2798"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗右箭头"
+      }
+    },
+    "key": "2799"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗右上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗右上箭头"
+      }
+    },
+    "key": "279A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制图点右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "制图点右箭头"
+      }
+    },
+    "key": "279B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗圆头右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗圆头右箭头"
+      }
+    },
+    "key": "279C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三角头右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "三角头右箭头"
+      }
+    },
+    "key": "279D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗三角头右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗三角头右箭头"
+      }
+    },
+    "key": "279E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "虚线三角头右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "虚线三角头右箭头"
+      }
+    },
+    "key": "279F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗虚线三角头右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗虚线三角头右箭头"
+      }
+    },
+    "key": "27A0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "黑色右箭头"
+      }
+    },
+    "key": "27A1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三维顶部发光右箭头头"
+      },
+      "mathspeak": {
+        "sbrief": "三维顶部发光右箭头头"
+      }
+    },
+    "key": "27A2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三维底部发光右箭头头"
+      },
+      "mathspeak": {
+        "sbrief": "三维底部发光右箭头头"
+      }
+    },
+    "key": "27A3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色右箭头头"
+      },
+      "mathspeak": {
+        "sbrief": "黑色右箭头头"
+      }
+    },
+    "key": "27A4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗黑色下右弯曲箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗黑色下右弯曲箭头"
+      }
+    },
+    "key": "27A5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗黑色上右弯曲箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗黑色上右弯曲箭头"
+      }
+    },
+    "key": "27A6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "矮胖黑色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "矮胖黑色右箭头"
+      }
+    },
+    "key": "27A7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗凹尖黑色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗凹尖黑色右箭头"
+      }
+    },
+    "key": "27A8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右阴影白色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "右阴影白色右箭头"
+      }
+    },
+    "key": "27A9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左阴影白色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左阴影白色右箭头"
+      }
+    },
+    "key": "27AA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后倾阴影白色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "后倾阴影白色右箭头"
+      }
+    },
+    "key": "27AB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前倾阴影白色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "前倾阴影白色右箭头"
+      }
+    },
+    "key": "27AC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗右下阴影白色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗右下阴影白色右箭头"
+      }
+    },
+    "key": "27AD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗右上阴影白色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗右上阴影白色右箭头"
+      }
+    },
+    "key": "27AE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "缺口右下阴影白色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "缺口右下阴影白色右箭头"
+      }
+    },
+    "key": "27AF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "缺口右上阴影白色右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "缺口右上阴影白色右箭头"
+      }
+    },
+    "key": "27B1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈粗白右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带圈粗白右箭头"
+      }
+    },
+    "key": "27B2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色羽状右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "白色羽状右箭头"
+      }
+    },
+    "key": "27B3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色羽状右下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "黑色羽状右下箭头"
+      }
+    },
+    "key": "27B4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色羽状右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "黑色羽状右箭头"
+      }
+    },
+    "key": "27B5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色羽状右上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "黑色羽状右上箭头"
+      }
+    },
+    "key": "27B6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗黑色羽状右下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗黑色羽状右下箭头"
+      }
+    },
+    "key": "27B7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗黑色羽状右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗黑色羽状右箭头"
+      }
+    },
+    "key": "27B8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗黑色羽状右上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗黑色羽状右上箭头"
+      }
+    },
+    "key": "27B9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "泪滴倒钩右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "泪滴倒钩右箭头"
+      }
+    },
+    "key": "27BA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗泪滴柄右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗泪滴柄右箭头"
+      }
+    },
+    "key": "27BB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "楔尾右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "楔尾右箭头"
+      }
+    },
+    "key": "27BC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗楔尾右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "粗楔尾右箭头"
+      }
+    },
+    "key": "27BD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口轮廓右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "开口轮廓右箭头"
+      }
+    },
+    "key": "27BE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四线上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "四线上箭头"
+      }
+    },
+    "key": "27F0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四线下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "下四划箭头"
+      }
+    },
+    "key": "27F1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逆时针缺口圆圈箭头"
+      }
+    },
+    "key": "27F2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "顺时针缺口圆圈箭头"
+      }
+    },
+    "key": "27F3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈加右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带圈加右箭头"
+      }
+    },
+    "key": "27F4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "长左箭头"
+      }
+    },
+    "key": "27F5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "长右箭头"
+      }
+    },
+    "key": "27F6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "长左右双向箭头"
+      }
+    },
+    "key": "27F7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长双线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "长双线左箭头"
+      }
+    },
+    "key": "27F8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长双线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "长双线右箭头"
+      }
+    },
+    "key": "27F9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长双线左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "长双线左右双向箭头"
+      }
+    },
+    "key": "27FA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线长左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线长左箭头"
+      }
+    },
+    "key": "27FB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线长右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线长右箭头"
+      }
+    },
+    "key": "27FC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线长双线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线长双线左箭头"
+      }
+    },
+    "key": "27FD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线长双线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线长双线右箭头"
+      }
+    },
+    "key": "27FE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长曲线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "长曲线右箭头"
+      }
+    },
+    "key": "27FF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双头右箭头带竖线"
+      },
+      "mathspeak": {
+        "sbrief": "双头右箭头带竖线"
+      }
+    },
+    "key": "2900"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双头右箭头带双竖线"
+      },
+      "mathspeak": {
+        "sbrief": "双头右箭头带双竖线"
+      }
+    },
+    "key": "2901"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带竖线双线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带竖线双线左箭头"
+      }
+    },
+    "key": "2902"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带竖线双线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带竖线双线右箭头"
+      }
+    },
+    "key": "2903"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带竖线双线左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带竖线双线左右双向箭头"
+      }
+    },
+    "key": "2904"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线双头右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线双头右箭头"
+      }
+    },
+    "key": "2905"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线双线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线双线左箭头"
+      }
+    },
+    "key": "2906"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线双线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线双线右箭头"
+      }
+    },
+    "key": "2907"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带横划线箭头朝下"
+      }
+    },
+    "key": "2908"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带横划线上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带横划线上箭头"
+      }
+    },
+    "key": "2909"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三线上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "三线上箭头"
+      }
+    },
+    "key": "290A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三线下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "三线下箭头"
+      }
+    },
+    "key": "290B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双划左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双划左箭头"
+      }
+    },
+    "key": "290C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双划右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "双划右箭头"
+      }
+    },
+    "key": "290D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三划左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "三划左箭头"
+      }
+    },
+    "key": "290E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三划右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "三划右箭头"
+      }
+    },
+    "key": "290F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双头右箭头三划"
+      },
+      "mathspeak": {
+        "sbrief": "双头右箭头三划"
+      }
+    },
+    "key": "2910"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带点线杆右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带点线杆右箭头"
+      }
+    },
+    "key": "2911"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "至竖线上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "至竖线上箭头"
+      }
+    },
+    "key": "2912"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "至竖线下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "至竖线下箭头"
+      }
+    },
+    "key": "2913"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾右箭头带竖线"
+      },
+      "mathspeak": {
+        "sbrief": "带尾右箭头带竖线"
+      }
+    },
+    "key": "2914"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾右箭头带双竖线"
+      },
+      "mathspeak": {
+        "sbrief": "带尾右箭头带双竖线"
+      }
+    },
+    "key": "2915"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾双头右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带尾双头右箭头"
+      }
+    },
+    "key": "2916"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾双头右箭头带竖线"
+      },
+      "mathspeak": {
+        "sbrief": "带尾双头右箭头带竖线"
+      }
+    },
+    "key": "2917"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾双头右箭头带双竖线"
+      },
+      "mathspeak": {
+        "sbrief": "带尾双头右箭头带双竖线"
+      }
+    },
+    "key": "2918"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左箭头尾"
+      },
+      "mathspeak": {
+        "sbrief": "左箭头尾"
+      }
+    },
+    "key": "2919"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右箭头尾"
+      },
+      "mathspeak": {
+        "sbrief": "右箭头尾"
+      }
+    },
+    "key": "291A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线左箭头尾"
+      },
+      "mathspeak": {
+        "sbrief": "双线左箭头尾"
+      }
+    },
+    "key": "291B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线右箭头尾"
+      },
+      "mathspeak": {
+        "sbrief": "双线右箭头尾"
+      }
+    },
+    "key": "291C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "至黑色菱形的左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "至黑色菱形的左箭头"
+      }
+    },
+    "key": "291D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "至黑色菱形的右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "至黑色菱形的右箭头"
+      }
+    },
+    "key": "291E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线至黑色菱形的左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线至黑色菱形的左箭头"
+      }
+    },
+    "key": "291F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线至黑色菱形的右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线至黑色菱形的右箭头"
+      }
+    },
+    "key": "2920"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "西北和东南箭头"
+      }
+    },
+    "key": "2921"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "东北和西南箭头"
+      }
+    },
+    "key": "2922"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带钩西北箭头"
+      }
+    },
+    "key": "2923"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带钩东北箭头"
+      }
+    },
+    "key": "2924"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带钩东南箭头"
+      }
+    },
+    "key": "2925"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带钩西南箭头"
+      }
+    },
+    "key": "2926"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "西北箭头和东北箭头"
+      }
+    },
+    "key": "2927"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "东北箭头和东南箭头"
+      }
+    },
+    "key": "2928"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "东南箭头和西南箭头"
+      }
+    },
+    "key": "2929"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "西南箭头和西北箭头"
+      }
+    },
+    "key": "292A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "东南箭头与东北箭头交叉"
+      }
+    },
+    "key": "292D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "东北箭头与东南箭头交叉"
+      }
+    },
+    "key": "292E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下斜线穿过东北箭头"
+      }
+    },
+    "key": "292F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上斜线穿过东南箭头"
+      }
+    },
+    "key": "2930"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "东北箭头与西北箭头交叉"
+      }
+    },
+    "key": "2931"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "西北箭头与东北箭头交叉"
+      }
+    },
+    "key": "2932"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "指向正右波浪箭头"
+      }
+    },
+    "key": "2933"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "先右后上弯曲箭头"
+      }
+    },
+    "key": "2934"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "先右后下弯曲箭头"
+      }
+    },
+    "key": "2935"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "先下后左弯曲箭头"
+      }
+    },
+    "key": "2936"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "先下后右弯曲箭头"
+      }
+    },
+    "key": "2937"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右侧弧顺时针箭头"
+      },
+      "mathspeak": {
+        "sbrief": "右侧弧顺时针箭头"
+      }
+    },
+    "key": "2938"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左侧弧逆时针箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左侧弧逆时针箭头"
+      }
+    },
+    "key": "2939"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "顶部弧逆时针箭头"
+      }
+    },
+    "key": "293A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "底部弧逆时针箭头"
+      }
+    },
+    "key": "293B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带减号顶部弧顺时针箭头"
+      }
+    },
+    "key": "293C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带加号顶部弧逆时针箭头"
+      }
+    },
+    "key": "293D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右下半圆顺时针箭头"
+      },
+      "mathspeak": {
+        "sbrief": "右下半圆顺时针箭头"
+      }
+    },
+    "key": "293E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左下半圆逆时针箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左下半圆逆时针箭头"
+      }
+    },
+    "key": "293F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逆时针封闭圆圈箭头"
+      }
+    },
+    "key": "2940"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "顺时针封闭圆圈箭头"
+      }
+    },
+    "key": "2941"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右箭头在短左箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "右箭头在短左箭头上方"
+      }
+    },
+    "key": "2942"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左箭头在短右箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "左箭头在短右箭头上方"
+      }
+    },
+    "key": "2943"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "短右箭头在左箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "短右箭头在左箭头上方"
+      }
+    },
+    "key": "2944"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下方带加号的右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "下方带加号的右箭头"
+      }
+    },
+    "key": "2945"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下方带加号的左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "下方带加号的左箭头"
+      }
+    },
+    "key": "2946"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "穿过x的右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "穿过x的右箭头"
+      }
+    },
+    "key": "2947"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "穿过小圈的左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "穿过小圈的左右双向箭头"
+      }
+    },
+    "key": "2948"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自小圈双头上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自小圈双头上箭头"
+      }
+    },
+    "key": "2949"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圆头双线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带圆头双线右箭头"
+      }
+    },
+    "key": "2970"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等号在右箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "等号在右箭头上方"
+      }
+    },
+    "key": "2971"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪算子在右箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "波浪算子在右箭头上方"
+      }
+    },
+    "key": "2972"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左箭头在波浪算子上方"
+      },
+      "mathspeak": {
+        "sbrief": "左箭头在波浪算子上方"
+      }
+    },
+    "key": "2973"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右箭头在波浪算子上方"
+      },
+      "mathspeak": {
+        "sbrief": "右箭头在波浪算子上方"
+      }
+    },
+    "key": "2974"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右箭头在近似等号上方"
+      },
+      "mathspeak": {
+        "sbrief": "右箭头在近似等号上方"
+      }
+    },
+    "key": "2975"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于号在左箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "小于号在左箭头上方"
+      }
+    },
+    "key": "2976"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "穿过小于号的左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "穿过小于号的左箭头"
+      }
+    },
+    "key": "2977"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于号在右箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "大于号在右箭头上方"
+      }
+    },
+    "key": "2978"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "子集在右箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "子集在右箭头上方"
+      }
+    },
+    "key": "2979"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "穿过子集的左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "穿过子集的左箭头"
+      }
+    },
+    "key": "297A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "超集在左箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "超集在左箭头上方"
+      }
+    },
+    "key": "297B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带右箭头的空集"
+      },
+      "mathspeak": {
+        "sbrief": "带右箭头的空集"
+      }
+    },
+    "key": "29B3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带左箭头的空集"
+      },
+      "mathspeak": {
+        "sbrief": "带左箭头的空集"
+      }
+    },
+    "key": "29B4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "穿过圆圈的上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "穿过圆圈的上箭头"
+      }
+    },
+    "key": "29BD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带下箭头的黑色菱形"
+      },
+      "mathspeak": {
+        "sbrief": "带下箭头的黑色菱形"
+      }
+    },
+    "key": "29EA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带下箭头的白色圆圈"
+      },
+      "mathspeak": {
+        "sbrief": "带下箭头的白色圆圈"
+      }
+    },
+    "key": "29EC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带下箭头的黑色圆圈"
+      },
+      "mathspeak": {
+        "sbrief": "带下箭头的黑色圆圈"
+      }
+    },
+    "key": "29ED"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带钩左箭头的积分号"
+      },
+      "mathspeak": {
+        "sbrief": "带钩左箭头的积分号"
+      }
+    },
+    "key": "2A17"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色东北箭头"
+      }
+    },
+    "key": "2B00"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色西北箭头"
+      }
+    },
+    "key": "2B01"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色东南箭头"
+      }
+    },
+    "key": "2B02"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色西南箭头"
+      }
+    },
+    "key": "2B03"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "白色左右双向箭头"
+      }
+    },
+    "key": "2B04"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "黑色左箭头"
+      }
+    },
+    "key": "2B05"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "黑色上箭头"
+      }
+    },
+    "key": "2B06"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "黑色下箭头"
+      }
+    },
+    "key": "2B07"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色东北箭头"
+      }
+    },
+    "key": "2B08"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色西北箭头"
+      }
+    },
+    "key": "2B09"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色东南箭头"
+      }
+    },
+    "key": "2B0A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色西南箭头"
+      }
+    },
+    "key": "2B0B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色左右双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "黑色左右双向箭头"
+      }
+    },
+    "key": "2B0C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑色上下双向箭头"
+      },
+      "mathspeak": {
+        "sbrief": "黑色上下双向箭头"
+      }
+    },
+    "key": "2B0D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下尖右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "下尖右箭头"
+      }
+    },
+    "key": "2B0E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上尖右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "上尖右箭头"
+      }
+    },
+    "key": "2B0F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下尖左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "下尖左箭头"
+      }
+    },
+    "key": "2B10"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上尖左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "上尖左箭头"
+      }
+    },
+    "key": "2B11"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带小圈左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带小圈左箭头"
+      }
+    },
+    "key": "2B30"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三个左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "三个左箭头"
+      }
+    },
+    "key": "2B31"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈加左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带圈加左箭头"
+      }
+    },
+    "key": "2B32"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长曲线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "长曲线左箭头"
+      }
+    },
+    "key": "2B33"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双头左箭头带竖线"
+      },
+      "mathspeak": {
+        "sbrief": "双头左箭头带竖线"
+      }
+    },
+    "key": "2B34"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双头左箭头带双竖线"
+      },
+      "mathspeak": {
+        "sbrief": "双头左箭头带双竖线"
+      }
+    },
+    "key": "2B35"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "自竖线双头左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "自竖线双头左箭头"
+      }
+    },
+    "key": "2B36"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双头左箭头三划"
+      },
+      "mathspeak": {
+        "sbrief": "双头左箭头三划"
+      }
+    },
+    "key": "2B37"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带点线杆左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带点线杆左箭头"
+      }
+    },
+    "key": "2B38"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾左箭头带竖线"
+      },
+      "mathspeak": {
+        "sbrief": "带尾左箭头带竖线"
+      }
+    },
+    "key": "2B39"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾左箭头带双竖线"
+      },
+      "mathspeak": {
+        "sbrief": "带尾左箭头带双竖线"
+      }
+    },
+    "key": "2B3A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾双头左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "带尾双头左箭头"
+      }
+    },
+    "key": "2B3B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾双头左箭头带竖线"
+      },
+      "mathspeak": {
+        "sbrief": "带尾双头左箭头带竖线"
+      }
+    },
+    "key": "2B3C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带尾双头左箭头带双竖线"
+      },
+      "mathspeak": {
+        "sbrief": "带尾双头左箭头带双竖线"
+      }
+    },
+    "key": "2B3D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "穿过x的左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "穿过x的左箭头"
+      }
+    },
+    "key": "2B3E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "指向正左波浪箭头"
+      }
+    },
+    "key": "2B3F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等号在左箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "等号在左箭头上方"
+      }
+    },
+    "key": "2B40"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反向波浪算子在左箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "反向波浪算子在左箭头上方"
+      }
+    },
+    "key": "2B41"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左箭头在反向近似等号上方"
+      },
+      "mathspeak": {
+        "sbrief": "左箭头在反向近似等号上方"
+      }
+    },
+    "key": "2B42"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "穿过大于号的右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "穿过大于号的右箭头"
+      }
+    },
+    "key": "2B43"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "穿过超集的右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "穿过超集的右箭头"
+      }
+    },
+    "key": "2B44"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四线左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "左四划箭头"
+      }
+    },
+    "key": "2B45"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四线右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "右四划箭头"
+      }
+    },
+    "key": "2B46"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反向波浪算子在右箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "反向波浪算子在右箭头上方"
+      }
+    },
+    "key": "2B47"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右箭头在反向近似等号上方"
+      },
+      "mathspeak": {
+        "sbrief": "右箭头在反向近似等号上方"
+      }
+    },
+    "key": "2B48"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪算子在左箭头上方"
+      },
+      "mathspeak": {
+        "sbrief": "波浪算子在左箭头上方"
+      }
+    },
+    "key": "2B49"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左箭头在近似等号上方"
+      },
+      "mathspeak": {
+        "sbrief": "左箭头在近似等号上方"
+      }
+    },
+    "key": "2B4A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左箭头在反向波浪算子上方"
+      },
+      "mathspeak": {
+        "sbrief": "左箭头在反向波浪算子上方"
+      }
+    },
+    "key": "2B4B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右箭头在反向波浪算子上方"
+      },
+      "mathspeak": {
+        "sbrief": "右箭头在反向波浪算子上方"
+      }
+    },
+    "key": "2B4C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半宽左箭头"
+      },
+      "mathspeak": {
+        "sbrief": "半宽左箭头"
+      }
+    },
+    "key": "FFE9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半宽上箭头"
+      },
+      "mathspeak": {
+        "sbrief": "半宽上箭头"
+      }
+    },
+    "key": "FFEA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半宽右箭头"
+      },
+      "mathspeak": {
+        "sbrief": "半宽右箭头"
+      }
+    },
+    "key": "FFEB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半宽下箭头"
+      },
+      "mathspeak": {
+        "sbrief": "半宽下箭头"
+      }
+    },
+    "key": "FFEC"
+  }
+]

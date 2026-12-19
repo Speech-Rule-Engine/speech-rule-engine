@@ -1,0 +1,341 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "Logarithm",
+    "mappings": {
+      "default": {
+        "default": "对数"
+      }
+    },
+    "key": "log",
+    "names": [
+      "log"
+    ]
+  },
+  {
+    "category": "Logarithm",
+    "mappings": {
+      "default": {
+        "default": "自然对数"
+      },
+      "mathspeak": {
+        "default": "自然对数"
+      },
+      "clearspeak": {
+        "default": "ln",
+        "Log_LnAsNaturalLog": "自然对数"
+      }
+    },
+    "key": "ln",
+    "names": [
+      "ln"
+    ]
+  },
+  {
+    "category": "Logarithm",
+    "mappings": {
+      "default": {
+        "default": "常用对数"
+      }
+    },
+    "key": "lg",
+    "names": [
+      "lg"
+    ]
+  },
+  {
+    "category": "Elementary",
+    "mappings": {
+      "default": {
+        "default": "指数"
+      },
+      "mathspeak": {
+        "default": "指数"
+      },
+      "clearspeak": {
+        "default": "指数"
+      }
+    },
+    "key": "exp",
+    "names": [
+      "exp",
+      "expt"
+    ]
+  },
+  {
+    "category": "Elementary",
+    "mappings": {
+      "default": {
+        "default": "最大公约数"
+      },
+      "mathspeak": {
+        "default": "最大公约数"
+      },
+      "clearspeak": {
+        "default": "最大公约数"
+      }
+    },
+    "key": "gcd",
+    "names": [
+      "gcd"
+    ]
+  },
+  {
+    "category": "Elementary",
+    "mappings": {
+      "default": {
+        "default": "最小公倍数"
+      },
+      "mathspeak": {
+        "default": "最小公倍数"
+      },
+      "clearspeak": {
+        "default": "最小公倍数"
+      }
+    },
+    "key": "lcm",
+    "names": [
+      "lcm"
+    ]
+  },
+  {
+    "category": "Complex",
+    "mappings": {
+      "default": {
+        "default": "辐角"
+      },
+      "mathspeak": {
+        "default": "辐角"
+      },
+      "clearspeak": {
+        "default": "辐角"
+      }
+    },
+    "key": "arg",
+    "names": [
+      "arg"
+    ]
+  },
+  {
+    "category": "Complex",
+    "mappings": {
+      "default": {
+        "default": "虚部"
+      },
+      "mathspeak": {
+        "default": "虚部"
+      },
+      "clearspeak": {
+        "default": "虚部"
+      }
+    },
+    "key": "im",
+    "names": [
+      "im"
+    ]
+  },
+  {
+    "category": "Complex",
+    "mappings": {
+      "default": {
+        "default": "实部"
+      },
+      "mathspeak": {
+        "default": "实部"
+      },
+      "clearspeak": {
+        "default": "实部"
+      }
+    },
+    "key": "re",
+    "names": [
+      "re"
+    ]
+  },
+  {
+    "category": "Limits",
+    "mappings": {
+      "default": {
+        "default": "下确界"
+      },
+      "mathspeak": {
+        "default": "下确界"
+      },
+      "clearspeak": {
+        "default": "下确界"
+      }
+    },
+    "key": "inf",
+    "names": [
+      "inf"
+    ]
+  },
+  {
+    "category": "Limits",
+    "mappings": {
+      "default": {
+        "default": "极限"
+      },
+      "mathspeak": {
+        "default": "极限"
+      },
+      "clearspeak": {
+        "default": "极限"
+      }
+    },
+    "key": "lim",
+    "names": [
+      "lim"
+    ]
+  },
+  {
+    "category": "Limits",
+    "mappings": {
+      "default": {
+        "default": "下极限"
+      },
+      "mathspeak": {
+        "default": "下极限"
+      },
+      "clearspeak": {
+        "default": "下极限"
+      }
+    },
+    "key": "liminf",
+    "names": [
+      "lim inf",
+      "liminf"
+    ]
+  },
+  {
+    "category": "Limits",
+    "mappings": {
+      "default": {
+        "default": "上极限"
+      },
+      "mathspeak": {
+        "default": "上极限"
+      },
+      "clearspeak": {
+        "default": "上极限"
+      }
+    },
+    "key": "limsup",
+    "names": [
+      "lim sup",
+      "limsup"
+    ]
+  },
+  {
+    "category": "Limits",
+    "mappings": {
+      "default": {
+        "default": "最大值"
+      },
+      "mathspeak": {
+        "default": "最大值"
+      },
+      "clearspeak": {
+        "default": "最大值"
+      }
+    },
+    "key": "max",
+    "names": [
+      "max"
+    ]
+  },
+  {
+    "category": "Limits",
+    "mappings": {
+      "default": {
+        "default": "最小值"
+      },
+      "mathspeak": {
+        "default": "最小值"
+      },
+      "clearspeak": {
+        "default": "最小值"
+      }
+    },
+    "key": "min",
+    "names": [
+      "min"
+    ]
+  },
+  {
+    "category": "Limits",
+    "mappings": {
+      "default": {
+        "default": "上确界"
+      },
+      "mathspeak": {
+        "default": "上确界"
+      },
+      "clearspeak": {
+        "default": "上确界"
+      }
+    },
+    "key": "sup",
+    "names": [
+      "sup"
+    ]
+  },
+  {
+    "category": "Limits",
+    "mappings": {
+      "default": {
+        "default": "余极限"
+      }
+    },
+    "key": "injlim",
+    "names": [
+      "injlim",
+      "inj lim"
+    ]
+  },
+  {
+    "category": "Limits",
+    "mappings": {
+      "default": {
+        "default": "射影极限"
+      }
+    },
+    "key": "projlim",
+    "names": [
+      "projlim",
+      "proj lim"
+    ]
+  },
+  {
+    "category": "Elementary",
+    "mappings": {
+      "default": {
+        "default": "模"
+      },
+      "mathspeak": {
+        "default": "模"
+      },
+      "clearspeak": {
+        "default": "模"
+      }
+    },
+    "key": "mod",
+    "names": [
+      "mod"
+    ]
+  },
+  {
+    "category": "Probability",
+    "mappings": {
+      "default": {
+        "default": "概率"
+      }
+    },
+    "key": "Pr",
+    "names": [
+      "Pr"
+    ]
+  }
+]

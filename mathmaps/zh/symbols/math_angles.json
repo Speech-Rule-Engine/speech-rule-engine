@@ -1,0 +1,197 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带弧直角"
+      }
+    },
+    "key": "22BE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带下之字形箭头直角"
+      }
+    },
+    "key": "237C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三维角"
+      }
+    },
+    "key": "27C0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左开口测量角"
+      }
+    },
+    "key": "299B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带方块直角变体"
+      }
+    },
+    "key": "299C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带点测量直角"
+      }
+    },
+    "key": "299D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "角内含s"
+      }
+    },
+    "key": "299E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "锐角"
+      }
+    },
+    "key": "299F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左开口球面角"
+      }
+    },
+    "key": "29A0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上开口球面角"
+      }
+    },
+    "key": "29A1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "转向角"
+      }
+    },
+    "key": "29A2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反向角"
+      }
+    },
+    "key": "29A3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带底线角"
+      }
+    },
+    "key": "29A4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带底线反向角"
+      }
+    },
+    "key": "29A5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上开口斜角"
+      }
+    },
+    "key": "29A6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下开口斜角"
+      }
+    },
+    "key": "29A7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口臂末端为上右箭头的测量角"
+      }
+    },
+    "key": "29A8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口臂末端为上左箭头的测量角"
+      }
+    },
+    "key": "29A9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口臂末端为下右箭头的测量角"
+      }
+    },
+    "key": "29AA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口臂末端为下左箭头的测量角"
+      }
+    },
+    "key": "29AB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口臂末端为右上箭头的测量角"
+      }
+    },
+    "key": "29AC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口臂末端为左上箭头的测量角"
+      }
+    },
+    "key": "29AD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口臂末端为右下箭头的测量角"
+      }
+    },
+    "key": "29AE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开口臂末端为左下箭头的测量角"
+      }
+    },
+    "key": "29AF"
+  }
+]

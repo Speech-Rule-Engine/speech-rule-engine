@@ -1,0 +1,1685 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "key": "00F8",
+    "mappings": {
+      "default": {
+        "default": "带划线o"
+      }
+    }
+  },
+  {
+    "key": "0111",
+    "mappings": {
+      "default": {
+        "default": "带划线d"
+      }
+    }
+  },
+  {
+    "key": "0127",
+    "mappings": {
+      "default": {
+        "default": "带划线h"
+      }
+    }
+  },
+  {
+    "key": "0142",
+    "mappings": {
+      "default": {
+        "default": "带划线l"
+      }
+    }
+  },
+  {
+    "key": "0167",
+    "mappings": {
+      "default": {
+        "default": "带划线t"
+      }
+    }
+  },
+  {
+    "key": "0180",
+    "mappings": {
+      "default": {
+        "default": "带划线b"
+      }
+    }
+  },
+  {
+    "key": "019B",
+    "mappings": {
+      "default": {
+        "default": "带划线拉姆达"
+      }
+    }
+  },
+  {
+    "key": "01B6",
+    "mappings": {
+      "default": {
+        "default": "带划线z"
+      }
+    }
+  },
+  {
+    "key": "01BE",
+    "mappings": {
+      "default": {
+        "default": "带划线倒声门塞音"
+      }
+    }
+  },
+  {
+    "key": "01E5",
+    "mappings": {
+      "default": {
+        "default": "带划线g"
+      }
+    }
+  },
+  {
+    "key": "01FF",
+    "mappings": {
+      "default": {
+        "default": "带划线带尖音符o"
+      }
+    }
+  },
+  {
+    "key": "023C",
+    "mappings": {
+      "default": {
+        "default": "带划线c"
+      }
+    }
+  },
+  {
+    "key": "0247",
+    "mappings": {
+      "default": {
+        "default": "带划线e"
+      }
+    }
+  },
+  {
+    "key": "0249",
+    "mappings": {
+      "default": {
+        "default": "带划线j"
+      }
+    }
+  },
+  {
+    "key": "024D",
+    "mappings": {
+      "default": {
+        "default": "带划线r"
+      }
+    }
+  },
+  {
+    "key": "024F",
+    "mappings": {
+      "default": {
+        "default": "带划线y"
+      }
+    }
+  },
+  {
+    "key": "025F",
+    "mappings": {
+      "default": {
+        "default": "带划线无点j"
+      }
+    }
+  },
+  {
+    "key": "0268",
+    "mappings": {
+      "default": {
+        "default": "带划线i"
+      }
+    }
+  },
+  {
+    "key": "0284",
+    "mappings": {
+      "default": {
+        "default": "带划线带钩无点j"
+      }
+    }
+  },
+  {
+    "key": "02A1",
+    "mappings": {
+      "default": {
+        "default": "带划线声门塞音"
+      }
+    }
+  },
+  {
+    "key": "02A2",
+    "mappings": {
+      "default": {
+        "default": "带划线反转声门塞音"
+      }
+    }
+  },
+  {
+    "key": "1D13",
+    "mappings": {
+      "default": {
+        "default": "带划线侧向o"
+      }
+    }
+  },
+  {
+    "key": "1D7C",
+    "mappings": {
+      "default": {
+        "default": "带划线约塔"
+      }
+    }
+  },
+  {
+    "key": "1D7D",
+    "mappings": {
+      "default": {
+        "default": "带划线p"
+      }
+    }
+  },
+  {
+    "key": "1D7F",
+    "mappings": {
+      "default": {
+        "default": "带划线宇普西隆"
+      }
+    }
+  },
+  {
+    "key": "1E9C",
+    "mappings": {
+      "default": {
+        "default": "带斜划线长s"
+      }
+    }
+  },
+  {
+    "key": "1E9D",
+    "mappings": {
+      "default": {
+        "default": "带高划线长s"
+      }
+    }
+  },
+  {
+    "key": "018D",
+    "mappings": {
+      "default": {
+        "default": "翻转德尔塔"
+      }
+    }
+  },
+  {
+    "key": "1E9B",
+    "mappings": {
+      "default": {
+        "default": "带上点长s"
+      }
+    }
+  },
+  {
+    "key": "1E9F",
+    "mappings": {
+      "default": {
+        "default": "德尔塔"
+      }
+    }
+  },
+  {
+    "key": "0138",
+    "mappings": {
+      "default": {
+        "default": "克拉"
+      }
+    }
+  },
+  {
+    "key": "017F",
+    "mappings": {
+      "default": {
+        "default": "长s"
+      }
+    }
+  },
+  {
+    "key": "0183",
+    "mappings": {
+      "default": {
+        "default": "带顶线b"
+      }
+    }
+  },
+  {
+    "key": "0185",
+    "mappings": {
+      "default": {
+        "default": "六声"
+      }
+    }
+  },
+  {
+    "key": "0188",
+    "mappings": {
+      "default": {
+        "default": "带钩c"
+      }
+    }
+  },
+  {
+    "key": "018C",
+    "mappings": {
+      "default": {
+        "default": "带顶线d"
+      }
+    }
+  },
+  {
+    "key": "0192",
+    "mappings": {
+      "default": {
+        "default": "带钩f"
+      }
+    }
+  },
+  {
+    "key": "0195",
+    "mappings": {
+      "default": {
+        "default": "hv"
+      }
+    }
+  },
+  {
+    "key": "0199",
+    "mappings": {
+      "default": {
+        "default": "带钩k"
+      }
+    }
+  },
+  {
+    "key": "019A",
+    "mappings": {
+      "default": {
+        "default": "带横线l"
+      }
+    }
+  },
+  {
+    "key": "019E",
+    "mappings": {
+      "default": {
+        "default": "带长右腿n"
+      }
+    }
+  },
+  {
+    "key": "01A1",
+    "mappings": {
+      "default": {
+        "default": "带角o"
+      }
+    }
+  },
+  {
+    "key": "01A3",
+    "mappings": {
+      "default": {
+        "default": "oi"
+      }
+    }
+  },
+  {
+    "key": "01A5",
+    "mappings": {
+      "default": {
+        "default": "带钩p"
+      }
+    }
+  },
+  {
+    "key": "01A8",
+    "mappings": {
+      "default": {
+        "default": "二声"
+      }
+    }
+  },
+  {
+    "key": "01AA",
+    "mappings": {
+      "default": {
+        "default": "反转埃什环"
+      }
+    }
+  },
+  {
+    "key": "01AB",
+    "mappings": {
+      "default": {
+        "default": "带腭钩t"
+      }
+    }
+  },
+  {
+    "key": "01AD",
+    "mappings": {
+      "default": {
+        "default": "带钩t"
+      }
+    }
+  },
+  {
+    "key": "01B0",
+    "mappings": {
+      "default": {
+        "default": "带角u"
+      }
+    }
+  },
+  {
+    "key": "01B4",
+    "mappings": {
+      "default": {
+        "default": "带钩y"
+      }
+    }
+  },
+  {
+    "key": "01B9",
+    "mappings": {
+      "default": {
+        "default": "反转埃兹"
+      }
+    }
+  },
+  {
+    "key": "01BA",
+    "mappings": {
+      "default": {
+        "default": "带尾埃兹"
+      }
+    }
+  },
+  {
+    "key": "01BD",
+    "mappings": {
+      "default": {
+        "default": "五声"
+      }
+    }
+  },
+  {
+    "key": "01BF",
+    "mappings": {
+      "default": {
+        "default": "温"
+      }
+    }
+  },
+  {
+    "key": "01C6",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符dz"
+      }
+    }
+  },
+  {
+    "key": "01C9",
+    "mappings": {
+      "default": {
+        "default": "lj"
+      }
+    }
+  },
+  {
+    "key": "01CC",
+    "mappings": {
+      "default": {
+        "default": "nj"
+      }
+    }
+  },
+  {
+    "key": "01E3",
+    "mappings": {
+      "default": {
+        "default": "带长音符ae"
+      }
+    }
+  },
+  {
+    "key": "01EF",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符埃兹"
+      }
+    }
+  },
+  {
+    "key": "01F3",
+    "mappings": {
+      "default": {
+        "default": "dz"
+      }
+    }
+  },
+  {
+    "key": "021D",
+    "mappings": {
+      "default": {
+        "default": "约格"
+      }
+    }
+  },
+  {
+    "key": "026E",
+    "mappings": {
+      "default": {
+        "default": "莱埃兹"
+      }
+    }
+  },
+  {
+    "key": "0292",
+    "mappings": {
+      "default": {
+        "default": "埃兹"
+      }
+    }
+  },
+  {
+    "key": "0293",
+    "mappings": {
+      "default": {
+        "default": "带卷曲埃兹"
+      }
+    }
+  },
+  {
+    "key": "02A4",
+    "mappings": {
+      "default": {
+        "default": "德埃兹二合字母"
+      }
+    }
+  },
+  {
+    "key": "01DD",
+    "mappings": {
+      "default": {
+        "default": "翻转e"
+      }
+    }
+  },
+  {
+    "key": "01FD",
+    "mappings": {
+      "default": {
+        "default": "带尖音符ae"
+      }
+    }
+  },
+  {
+    "key": "0221",
+    "mappings": {
+      "default": {
+        "default": "带卷曲d"
+      }
+    }
+  },
+  {
+    "key": "0223",
+    "mappings": {
+      "default": {
+        "default": "ou"
+      }
+    }
+  },
+  {
+    "key": "0225",
+    "mappings": {
+      "default": {
+        "default": "带钩z"
+      }
+    }
+  },
+  {
+    "key": "0234",
+    "mappings": {
+      "default": {
+        "default": "带卷曲l"
+      }
+    }
+  },
+  {
+    "key": "0235",
+    "mappings": {
+      "default": {
+        "default": "带卷曲n"
+      }
+    }
+  },
+  {
+    "key": "0236",
+    "mappings": {
+      "default": {
+        "default": "带卷曲t"
+      }
+    }
+  },
+  {
+    "key": "0238",
+    "mappings": {
+      "default": {
+        "default": "db二合字母"
+      }
+    }
+  },
+  {
+    "key": "0239",
+    "mappings": {
+      "default": {
+        "default": "qp二合字母"
+      }
+    }
+  },
+  {
+    "key": "023F",
+    "mappings": {
+      "default": {
+        "default": "带花尾s"
+      }
+    }
+  },
+  {
+    "key": "0240",
+    "mappings": {
+      "default": {
+        "default": "带花尾z"
+      }
+    }
+  },
+  {
+    "key": "0242",
+    "mappings": {
+      "default": {
+        "default": "声门塞音"
+      }
+    }
+  },
+  {
+    "key": "024B",
+    "mappings": {
+      "default": {
+        "default": "带钩尾q"
+      }
+    }
+  },
+  {
+    "key": "0250",
+    "mappings": {
+      "default": {
+        "default": "翻转a"
+      }
+    }
+  },
+  {
+    "key": "0251",
+    "mappings": {
+      "default": {
+        "default": "阿尔法"
+      }
+    }
+  },
+  {
+    "key": "0252",
+    "mappings": {
+      "default": {
+        "default": "翻转阿尔法"
+      }
+    }
+  },
+  {
+    "key": "0253",
+    "mappings": {
+      "default": {
+        "default": "带钩b"
+      }
+    }
+  },
+  {
+    "key": "0254",
+    "mappings": {
+      "default": {
+        "default": "开放o"
+      }
+    }
+  },
+  {
+    "key": "0255",
+    "mappings": {
+      "default": {
+        "default": "带卷曲c"
+      }
+    }
+  },
+  {
+    "key": "0256",
+    "mappings": {
+      "default": {
+        "default": "带尾d"
+      }
+    }
+  },
+  {
+    "key": "0257",
+    "mappings": {
+      "default": {
+        "default": "带钩d"
+      }
+    }
+  },
+  {
+    "key": "0258",
+    "mappings": {
+      "default": {
+        "default": "反转e"
+      }
+    }
+  },
+  {
+    "key": "0259",
+    "mappings": {
+      "default": {
+        "default": "央元音"
+      }
+    }
+  },
+  {
+    "key": "025A",
+    "mappings": {
+      "default": {
+        "default": "带钩央元音"
+      }
+    }
+  },
+  {
+    "key": "025B",
+    "mappings": {
+      "default": {
+        "default": "开放e"
+      }
+    }
+  },
+  {
+    "key": "025C",
+    "mappings": {
+      "default": {
+        "default": "反转开放e"
+      }
+    }
+  },
+  {
+    "key": "025D",
+    "mappings": {
+      "default": {
+        "default": "带钩反转开放e"
+      }
+    }
+  },
+  {
+    "key": "025E",
+    "mappings": {
+      "default": {
+        "default": "闭合反转开放e"
+      }
+    }
+  },
+  {
+    "key": "0260",
+    "mappings": {
+      "default": {
+        "default": "带钩g"
+      }
+    }
+  },
+  {
+    "key": "0261",
+    "mappings": {
+      "default": {
+        "default": "花体g"
+      }
+    }
+  },
+  {
+    "key": "0263",
+    "mappings": {
+      "default": {
+        "default": "伽马"
+      }
+    }
+  },
+  {
+    "key": "0264",
+    "mappings": {
+      "default": {
+        "default": "公羊角"
+      }
+    }
+  },
+  {
+    "key": "0265",
+    "mappings": {
+      "default": {
+        "default": "翻转h"
+      }
+    }
+  },
+  {
+    "key": "0266",
+    "mappings": {
+      "default": {
+        "default": "带钩h"
+      }
+    }
+  },
+  {
+    "key": "0267",
+    "mappings": {
+      "default": {
+        "default": "带钩heng"
+      }
+    }
+  },
+  {
+    "key": "0269",
+    "mappings": {
+      "default": {
+        "default": "约塔"
+      }
+    }
+  },
+  {
+    "key": "026B",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线l"
+      }
+    }
+  },
+  {
+    "key": "026C",
+    "mappings": {
+      "default": {
+        "default": "带腰带l"
+      }
+    }
+  },
+  {
+    "key": "026D",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩l"
+      }
+    }
+  },
+  {
+    "key": "026F",
+    "mappings": {
+      "default": {
+        "default": "翻转m"
+      }
+    }
+  },
+  {
+    "key": "0270",
+    "mappings": {
+      "default": {
+        "default": "带长腿翻转m"
+      }
+    }
+  },
+  {
+    "key": "0271",
+    "mappings": {
+      "default": {
+        "default": "带钩m"
+      }
+    }
+  },
+  {
+    "key": "0272",
+    "mappings": {
+      "default": {
+        "default": "带左钩n"
+      }
+    }
+  },
+  {
+    "key": "0273",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩n"
+      }
+    }
+  },
+  {
+    "key": "0275",
+    "mappings": {
+      "default": {
+        "default": "带横线o"
+      }
+    }
+  },
+  {
+    "key": "0277",
+    "mappings": {
+      "default": {
+        "default": "闭合欧米伽"
+      }
+    }
+  },
+  {
+    "key": "0278",
+    "mappings": {
+      "default": {
+        "default": "斐"
+      }
+    }
+  },
+  {
+    "key": "0279",
+    "mappings": {
+      "default": {
+        "default": "翻转r"
+      }
+    }
+  },
+  {
+    "key": "027A",
+    "mappings": {
+      "default": {
+        "default": "带长腿翻转r"
+      }
+    }
+  },
+  {
+    "key": "027B",
+    "mappings": {
+      "default": {
+        "default": "带钩翻转r"
+      }
+    }
+  },
+  {
+    "key": "027C",
+    "mappings": {
+      "default": {
+        "default": "带长腿r"
+      }
+    }
+  },
+  {
+    "key": "027D",
+    "mappings": {
+      "default": {
+        "default": "带尾r"
+      }
+    }
+  },
+  {
+    "key": "027E",
+    "mappings": {
+      "default": {
+        "default": "带鱼钩r"
+      }
+    }
+  },
+  {
+    "key": "027F",
+    "mappings": {
+      "default": {
+        "default": "带鱼钩反转r"
+      }
+    }
+  },
+  {
+    "key": "0282",
+    "mappings": {
+      "default": {
+        "default": "带钩s"
+      }
+    }
+  },
+  {
+    "key": "0283",
+    "mappings": {
+      "default": {
+        "default": "埃什"
+      }
+    }
+  },
+  {
+    "key": "0285",
+    "mappings": {
+      "default": {
+        "default": "矮反转埃什"
+      }
+    }
+  },
+  {
+    "key": "0286",
+    "mappings": {
+      "default": {
+        "default": "带卷曲埃什"
+      }
+    }
+  },
+  {
+    "key": "0287",
+    "mappings": {
+      "default": {
+        "default": "翻转t"
+      }
+    }
+  },
+  {
+    "key": "0288",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩t"
+      }
+    }
+  },
+  {
+    "key": "0289",
+    "mappings": {
+      "default": {
+        "default": "带竖线u"
+      }
+    }
+  },
+  {
+    "key": "028A",
+    "mappings": {
+      "default": {
+        "default": "宇普西隆"
+      }
+    }
+  },
+  {
+    "key": "028B",
+    "mappings": {
+      "default": {
+        "default": "带钩v"
+      }
+    }
+  },
+  {
+    "key": "028C",
+    "mappings": {
+      "default": {
+        "default": "翻转v"
+      }
+    }
+  },
+  {
+    "key": "028D",
+    "mappings": {
+      "default": {
+        "default": "翻转w"
+      }
+    }
+  },
+  {
+    "key": "028E",
+    "mappings": {
+      "default": {
+        "default": "翻转y"
+      }
+    }
+  },
+  {
+    "key": "0290",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩z"
+      }
+    }
+  },
+  {
+    "key": "0291",
+    "mappings": {
+      "default": {
+        "default": "带卷曲z"
+      }
+    }
+  },
+  {
+    "key": "0295",
+    "mappings": {
+      "default": {
+        "default": "咽浊擦音字母"
+      }
+    }
+  },
+  {
+    "key": "0296",
+    "mappings": {
+      "default": {
+        "default": "倒声门塞音"
+      }
+    }
+  },
+  {
+    "key": "0297",
+    "mappings": {
+      "default": {
+        "default": "拉伸c"
+      }
+    }
+  },
+  {
+    "key": "0298",
+    "mappings": {
+      "default": {
+        "default": "双唇搭嘴音"
+      }
+    }
+  },
+  {
+    "key": "029A",
+    "mappings": {
+      "default": {
+        "default": "闭合开放e"
+      }
+    }
+  },
+  {
+    "key": "029E",
+    "mappings": {
+      "default": {
+        "default": "翻转k"
+      }
+    }
+  },
+  {
+    "key": "02A0",
+    "mappings": {
+      "default": {
+        "default": "带钩q"
+      }
+    }
+  },
+  {
+    "key": "02A3",
+    "mappings": {
+      "default": {
+        "default": "dz二合字母"
+      }
+    }
+  },
+  {
+    "key": "02A5",
+    "mappings": {
+      "default": {
+        "default": "带卷曲dz二合字母"
+      }
+    }
+  },
+  {
+    "key": "02A6",
+    "mappings": {
+      "default": {
+        "default": "ts二合字母"
+      }
+    }
+  },
+  {
+    "key": "02A7",
+    "mappings": {
+      "default": {
+        "default": "特埃什二合字母"
+      }
+    }
+  },
+  {
+    "key": "02A8",
+    "mappings": {
+      "default": {
+        "default": "带卷曲tc二合字母"
+      }
+    }
+  },
+  {
+    "key": "02A9",
+    "mappings": {
+      "default": {
+        "default": "feng二合字母"
+      }
+    }
+  },
+  {
+    "key": "02AA",
+    "mappings": {
+      "default": {
+        "default": "ls二合字母"
+      }
+    }
+  },
+  {
+    "key": "02AB",
+    "mappings": {
+      "default": {
+        "default": "lz二合字母"
+      }
+    }
+  },
+  {
+    "key": "02AC",
+    "mappings": {
+      "default": {
+        "default": "双唇敲击音"
+      }
+    }
+  },
+  {
+    "key": "02AD",
+    "mappings": {
+      "default": {
+        "default": "双齿敲击音"
+      }
+    }
+  },
+  {
+    "key": "02AE",
+    "mappings": {
+      "default": {
+        "default": "带鱼钩翻转h"
+      }
+    }
+  },
+  {
+    "key": "02AF",
+    "mappings": {
+      "default": {
+        "default": "带鱼钩带尾翻转h"
+      }
+    }
+  },
+  {
+    "key": "1D02",
+    "mappings": {
+      "default": {
+        "default": "翻转ae"
+      }
+    }
+  },
+  {
+    "key": "1D08",
+    "mappings": {
+      "default": {
+        "default": "翻转开放e"
+      }
+    }
+  },
+  {
+    "key": "1D09",
+    "mappings": {
+      "default": {
+        "default": "翻转i"
+      }
+    }
+  },
+  {
+    "key": "1D11",
+    "mappings": {
+      "default": {
+        "default": "侧向o"
+      }
+    }
+  },
+  {
+    "key": "1D12",
+    "mappings": {
+      "default": {
+        "default": "侧向开放o"
+      }
+    }
+  },
+  {
+    "key": "1D14",
+    "mappings": {
+      "default": {
+        "default": "翻转oe"
+      }
+    }
+  },
+  {
+    "key": "1D16",
+    "mappings": {
+      "default": {
+        "default": "上半o"
+      }
+    }
+  },
+  {
+    "key": "1D17",
+    "mappings": {
+      "default": {
+        "default": "下半o"
+      }
+    }
+  },
+  {
+    "key": "1D1D",
+    "mappings": {
+      "default": {
+        "default": "侧向u"
+      }
+    }
+  },
+  {
+    "key": "1D1E",
+    "mappings": {
+      "default": {
+        "default": "侧向带分音符u"
+      }
+    }
+  },
+  {
+    "key": "1D1F",
+    "mappings": {
+      "default": {
+        "default": "侧向翻转m"
+      }
+    }
+  },
+  {
+    "key": "1D24",
+    "mappings": {
+      "default": {
+        "default": "浊喉擦音字母"
+      }
+    }
+  },
+  {
+    "key": "1D25",
+    "mappings": {
+      "default": {
+        "default": "艾因字母"
+      }
+    }
+  },
+  {
+    "key": "1D6B",
+    "mappings": {
+      "default": {
+        "default": "ue"
+      }
+    }
+  },
+  {
+    "key": "1D6C",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线b"
+      }
+    }
+  },
+  {
+    "key": "1D6D",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线d"
+      }
+    }
+  },
+  {
+    "key": "1D6E",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线f"
+      }
+    }
+  },
+  {
+    "key": "1D6F",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线m"
+      }
+    }
+  },
+  {
+    "key": "1D70",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线n"
+      }
+    }
+  },
+  {
+    "key": "1D71",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线p"
+      }
+    }
+  },
+  {
+    "key": "1D72",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线r"
+      }
+    }
+  },
+  {
+    "key": "1D73",
+    "mappings": {
+      "default": {
+        "default": "带鱼钩带中部波浪线r"
+      }
+    }
+  },
+  {
+    "key": "1D74",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线s"
+      }
+    }
+  },
+  {
+    "key": "1D75",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线t"
+      }
+    }
+  },
+  {
+    "key": "1D76",
+    "mappings": {
+      "default": {
+        "default": "带中部波浪线z"
+      }
+    }
+  },
+  {
+    "key": "1D77",
+    "mappings": {
+      "default": {
+        "default": "翻转g"
+      }
+    }
+  },
+  {
+    "key": "1D79",
+    "mappings": {
+      "default": {
+        "default": "岛式g"
+      }
+    }
+  },
+  {
+    "key": "1D7A",
+    "mappings": {
+      "default": {
+        "default": "带删除线th"
+      }
+    }
+  },
+  {
+    "key": "1D80",
+    "mappings": {
+      "default": {
+        "default": "带腭钩b"
+      }
+    }
+  },
+  {
+    "key": "1D81",
+    "mappings": {
+      "default": {
+        "default": "带腭钩d"
+      }
+    }
+  },
+  {
+    "key": "1D82",
+    "mappings": {
+      "default": {
+        "default": "带腭钩f"
+      }
+    }
+  },
+  {
+    "key": "1D83",
+    "mappings": {
+      "default": {
+        "default": "带腭钩g"
+      }
+    }
+  },
+  {
+    "key": "1D84",
+    "mappings": {
+      "default": {
+        "default": "带腭钩k"
+      }
+    }
+  },
+  {
+    "key": "1D85",
+    "mappings": {
+      "default": {
+        "default": "带腭钩l"
+      }
+    }
+  },
+  {
+    "key": "1D86",
+    "mappings": {
+      "default": {
+        "default": "带腭钩m"
+      }
+    }
+  },
+  {
+    "key": "1D87",
+    "mappings": {
+      "default": {
+        "default": "带腭钩n"
+      }
+    }
+  },
+  {
+    "key": "1D88",
+    "mappings": {
+      "default": {
+        "default": "带腭钩p"
+      }
+    }
+  },
+  {
+    "key": "1D89",
+    "mappings": {
+      "default": {
+        "default": "带腭钩r"
+      }
+    }
+  },
+  {
+    "key": "1D8A",
+    "mappings": {
+      "default": {
+        "default": "带腭钩s"
+      }
+    }
+  },
+  {
+    "key": "1D8B",
+    "mappings": {
+      "default": {
+        "default": "带腭钩埃什"
+      }
+    }
+  },
+  {
+    "key": "1D8C",
+    "mappings": {
+      "default": {
+        "default": "带腭钩v"
+      }
+    }
+  },
+  {
+    "key": "1D8D",
+    "mappings": {
+      "default": {
+        "default": "带腭钩x"
+      }
+    }
+  },
+  {
+    "key": "1D8E",
+    "mappings": {
+      "default": {
+        "default": "带腭钩z"
+      }
+    }
+  },
+  {
+    "key": "1D8F",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩a"
+      }
+    }
+  },
+  {
+    "key": "1D90",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩阿尔法"
+      }
+    }
+  },
+  {
+    "key": "1D91",
+    "mappings": {
+      "default": {
+        "default": "带钩带尾d"
+      }
+    }
+  },
+  {
+    "key": "1D92",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩e"
+      }
+    }
+  },
+  {
+    "key": "1D93",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩开放e"
+      }
+    }
+  },
+  {
+    "key": "1D94",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩反转开放e"
+      }
+    }
+  },
+  {
+    "key": "1D95",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩央元音"
+      }
+    }
+  },
+  {
+    "key": "1D96",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩i"
+      }
+    }
+  },
+  {
+    "key": "1D97",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩开放o"
+      }
+    }
+  },
+  {
+    "key": "1D98",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩埃什"
+      }
+    }
+  },
+  {
+    "key": "1D99",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩u"
+      }
+    }
+  },
+  {
+    "key": "1D9A",
+    "mappings": {
+      "default": {
+        "default": "带卷舌钩埃兹"
+      }
+    }
+  },
+  {
+    "key": "0149",
+    "mappings": {
+      "default": {
+        "default": "带前撇号n"
+      }
+    }
+  },
+  {
+    "key": "014B",
+    "mappings": {
+      "default": {
+        "default": "恩格"
+      }
+    }
+  }
+]

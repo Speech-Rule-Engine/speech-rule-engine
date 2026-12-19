@@ -1,0 +1,2397 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "key": "00C0",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的大写A"
+      },
+      "mathspeak": {
+        "default": "带抑音符的大写A",
+        "brief": "带抑音符的大写A",
+        "sbrief": "带抑音符的大写A"
+      }
+    }
+  },
+  {
+    "key": "00C1",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写A"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写A",
+        "brief": "带扬音符的大写A",
+        "sbrief": "带扬音符的大写A"
+      }
+    }
+  },
+  {
+    "key": "00C2",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写A"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写A",
+        "brief": "带扬抑符的大写A",
+        "sbrief": "带扬抑符的大写A"
+      }
+    }
+  },
+  {
+    "key": "00C3",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的大写A"
+      },
+      "mathspeak": {
+        "default": "带波浪号的大写A",
+        "brief": "带波浪号的大写A",
+        "sbrief": "带波浪号的大写A"
+      }
+    }
+  },
+  {
+    "key": "00C4",
+    "mappings": {
+      "default": {
+        "default": "带分音符的大写A"
+      },
+      "mathspeak": {
+        "default": "带分音符的大写A",
+        "brief": "带分音符的大写A",
+        "sbrief": "带分音符的大写A"
+      }
+    }
+  },
+  {
+    "key": "00C5",
+    "mappings": {
+      "default": {
+        "default": "带圆圈符的大写A"
+      },
+      "mathspeak": {
+        "default": "带圆圈符的大写A",
+        "brief": "带圆圈符的大写A",
+        "sbrief": "带圆圈符的大写A"
+      }
+    }
+  },
+  {
+    "key": "00C7",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写C"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写C",
+        "brief": "带软音符的大写C",
+        "sbrief": "带软音符的大写C"
+      }
+    }
+  },
+  {
+    "key": "00C8",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的大写E"
+      },
+      "mathspeak": {
+        "default": "带抑音符的大写E",
+        "brief": "带抑音符的大写E",
+        "sbrief": "带抑音符的大写E"
+      }
+    }
+  },
+  {
+    "key": "00C9",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写E"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写E",
+        "brief": "带扬音符的大写E",
+        "sbrief": "带扬音符的大写E"
+      }
+    }
+  },
+  {
+    "key": "00CA",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写E"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写E",
+        "brief": "带扬抑符的大写E",
+        "sbrief": "带扬抑符的大写E"
+      }
+    }
+  },
+  {
+    "key": "00CB",
+    "mappings": {
+      "default": {
+        "default": "带分音符的大写E"
+      },
+      "mathspeak": {
+        "default": "带分音符的大写E",
+        "brief": "带分音符的大写E",
+        "sbrief": "带分音符的大写E"
+      }
+    }
+  },
+  {
+    "key": "00CC",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的大写I"
+      },
+      "mathspeak": {
+        "default": "带抑音符的大写I",
+        "brief": "带抑音符的大写I",
+        "sbrief": "带抑音符的大写I"
+      }
+    }
+  },
+  {
+    "key": "00CD",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写I"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写I",
+        "brief": "带扬音符的大写I",
+        "sbrief": "带扬音符的大写I"
+      }
+    }
+  },
+  {
+    "key": "00CE",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写I"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写I",
+        "brief": "带扬抑符的大写I",
+        "sbrief": "带扬抑符的大写I"
+      }
+    }
+  },
+  {
+    "key": "00CF",
+    "mappings": {
+      "default": {
+        "default": "带分音符的大写I"
+      },
+      "mathspeak": {
+        "default": "带分音符的大写I",
+        "brief": "带分音符的大写I",
+        "sbrief": "带分音符的大写I"
+      }
+    }
+  },
+  {
+    "key": "00D1",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的大写N"
+      },
+      "mathspeak": {
+        "default": "带波浪号的大写N",
+        "brief": "带波浪号的大写N",
+        "sbrief": "带波浪号的大写N"
+      }
+    }
+  },
+  {
+    "key": "00D2",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的大写O"
+      },
+      "mathspeak": {
+        "default": "带抑音符的大写O",
+        "brief": "带抑音符的大写O",
+        "sbrief": "带抑音符的大写O"
+      }
+    }
+  },
+  {
+    "key": "00D3",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写O"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写O",
+        "brief": "带扬音符的大写O",
+        "sbrief": "带扬音符的大写O"
+      }
+    }
+  },
+  {
+    "key": "00D4",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写O"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写O",
+        "brief": "带扬抑符的大写O",
+        "sbrief": "带扬抑符的大写O"
+      }
+    }
+  },
+  {
+    "key": "00D5",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的大写O"
+      },
+      "mathspeak": {
+        "default": "带波浪号的大写O",
+        "brief": "带波浪号的大写O",
+        "sbrief": "带波浪号的大写O"
+      }
+    }
+  },
+  {
+    "key": "00D6",
+    "mappings": {
+      "default": {
+        "default": "带分音符的大写O"
+      },
+      "mathspeak": {
+        "default": "带分音符的大写O",
+        "brief": "带分音符的大写O",
+        "sbrief": "带分音符的大写O"
+      }
+    }
+  },
+  {
+    "key": "00D9",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的大写U"
+      },
+      "mathspeak": {
+        "default": "带抑音符的大写U",
+        "brief": "带抑音符的大写U",
+        "sbrief": "带抑音符的大写U"
+      }
+    }
+  },
+  {
+    "key": "00DA",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写U"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写U",
+        "brief": "带扬音符的大写U",
+        "sbrief": "带扬音符的大写U"
+      }
+    }
+  },
+  {
+    "key": "00DB",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写U"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写U",
+        "brief": "带扬抑符的大写U",
+        "sbrief": "带扬抑符的大写U"
+      }
+    }
+  },
+  {
+    "key": "00DC",
+    "mappings": {
+      "default": {
+        "default": "带分音符的大写U"
+      },
+      "mathspeak": {
+        "default": "带分音符的大写U",
+        "brief": "带分音符的大写U",
+        "sbrief": "带分音符的大写U"
+      }
+    }
+  },
+  {
+    "key": "00DD",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写Y"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写Y",
+        "brief": "带扬音符的大写Y",
+        "sbrief": "带扬音符的大写Y"
+      }
+    }
+  },
+  {
+    "key": "0100",
+    "mappings": {
+      "default": {
+        "default": "带横线的大写A"
+      },
+      "mathspeak": {
+        "default": "带横线的大写A",
+        "brief": "带横线的大写A",
+        "sbrief": "带横线的大写A"
+      }
+    }
+  },
+  {
+    "key": "0102",
+    "mappings": {
+      "default": {
+        "default": "带短音符的大写A"
+      },
+      "mathspeak": {
+        "default": "带短音符的大写A",
+        "brief": "带短音符的大写A",
+        "sbrief": "带短音符的大写A"
+      }
+    }
+  },
+  {
+    "key": "0104",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符的大写A"
+      },
+      "mathspeak": {
+        "default": "带鼻音符的大写A",
+        "brief": "带鼻音符的大写A",
+        "sbrief": "带鼻音符的大写A"
+      }
+    }
+  },
+  {
+    "key": "0106",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写C"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写C",
+        "brief": "带扬音符的大写C",
+        "sbrief": "带扬音符的大写C"
+      }
+    }
+  },
+  {
+    "key": "0108",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写C"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写C",
+        "brief": "带扬抑符的大写C",
+        "sbrief": "带扬抑符的大写C"
+      }
+    }
+  },
+  {
+    "key": "010A",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写C"
+      },
+      "mathspeak": {
+        "default": "带上点的大写C",
+        "brief": "带上点的大写C",
+        "sbrief": "带上点的大写C"
+      }
+    }
+  },
+  {
+    "key": "010C",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写C"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写C",
+        "brief": "带抑扬符的大写C",
+        "sbrief": "带抑扬符的大写C"
+      }
+    }
+  },
+  {
+    "key": "010E",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写D"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写D",
+        "brief": "带抑扬符的大写D",
+        "sbrief": "带抑扬符的大写D"
+      }
+    }
+  },
+  {
+    "key": "0112",
+    "mappings": {
+      "default": {
+        "default": "带横线的大写E"
+      },
+      "mathspeak": {
+        "default": "带横线的大写E",
+        "brief": "带横线的大写E",
+        "sbrief": "带横线的大写E"
+      }
+    }
+  },
+  {
+    "key": "0114",
+    "mappings": {
+      "default": {
+        "default": "带短音符的大写E"
+      },
+      "mathspeak": {
+        "default": "带短音符的大写E",
+        "brief": "带短音符的大写E",
+        "sbrief": "带短音符的大写E"
+      }
+    }
+  },
+  {
+    "key": "0116",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写E"
+      },
+      "mathspeak": {
+        "default": "带上点的大写E",
+        "brief": "带上点的大写E",
+        "sbrief": "带上点的大写E"
+      }
+    }
+  },
+  {
+    "key": "0118",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符的大写E"
+      },
+      "mathspeak": {
+        "default": "带鼻音符的大写E",
+        "brief": "带鼻音符的大写E",
+        "sbrief": "带鼻音符的大写E"
+      }
+    }
+  },
+  {
+    "key": "011A",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写E"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写E",
+        "brief": "带抑扬符的大写E",
+        "sbrief": "带抑扬符的大写E"
+      }
+    }
+  },
+  {
+    "key": "011C",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写G"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写G",
+        "brief": "带扬抑符的大写G",
+        "sbrief": "带扬抑符的大写G"
+      }
+    }
+  },
+  {
+    "key": "011E",
+    "mappings": {
+      "default": {
+        "default": "带短音符的大写G"
+      },
+      "mathspeak": {
+        "default": "带短音符的大写G",
+        "brief": "带短音符的大写G",
+        "sbrief": "带短音符的大写G"
+      }
+    }
+  },
+  {
+    "key": "0120",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写G"
+      },
+      "mathspeak": {
+        "default": "带上点的大写G",
+        "brief": "带上点的大写G",
+        "sbrief": "带上点的大写G"
+      }
+    }
+  },
+  {
+    "key": "0122",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写G"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写G",
+        "brief": "带软音符的大写G",
+        "sbrief": "带软音符的大写G"
+      }
+    }
+  },
+  {
+    "key": "0124",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写H"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写H",
+        "brief": "带扬抑符的大写H",
+        "sbrief": "带扬抑符的大写H"
+      }
+    }
+  },
+  {
+    "key": "0128",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的大写I"
+      },
+      "mathspeak": {
+        "default": "带波浪号的大写I",
+        "brief": "带波浪号的大写I",
+        "sbrief": "带波浪号的大写I"
+      }
+    }
+  },
+  {
+    "key": "012A",
+    "mappings": {
+      "default": {
+        "default": "带横线的大写I"
+      },
+      "mathspeak": {
+        "default": "带横线的大写I",
+        "brief": "带横线的大写I",
+        "sbrief": "带横线的大写I"
+      }
+    }
+  },
+  {
+    "key": "012C",
+    "mappings": {
+      "default": {
+        "default": "带短音符的大写I"
+      },
+      "mathspeak": {
+        "default": "带短音符的大写I",
+        "brief": "带短音符的大写I",
+        "sbrief": "带短音符的大写I"
+      }
+    }
+  },
+  {
+    "key": "012E",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符的大写I"
+      },
+      "mathspeak": {
+        "default": "带鼻音符的大写I",
+        "brief": "带鼻音符的大写I",
+        "sbrief": "带鼻音符的大写I"
+      }
+    }
+  },
+  {
+    "key": "0130",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写I"
+      },
+      "mathspeak": {
+        "default": "带上点的大写I",
+        "brief": "带上点的大写I",
+        "sbrief": "带上点的大写I"
+      }
+    }
+  },
+  {
+    "key": "0134",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写J"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写J",
+        "brief": "带扬抑符的大写J",
+        "sbrief": "带扬抑符的大写J"
+      }
+    }
+  },
+  {
+    "key": "0136",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写K"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写K",
+        "brief": "带软音符的大写K",
+        "sbrief": "带软音符的大写K"
+      }
+    }
+  },
+  {
+    "key": "0139",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写L"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写L",
+        "brief": "带扬音符的大写L",
+        "sbrief": "带扬音符的大写L"
+      }
+    }
+  },
+  {
+    "key": "013B",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写L"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写L",
+        "brief": "带软音符的大写L",
+        "sbrief": "带软音符的大写L"
+      }
+    }
+  },
+  {
+    "key": "013D",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写L"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写L",
+        "brief": "带抑扬符的大写L",
+        "sbrief": "带抑扬符的大写L"
+      }
+    }
+  },
+  {
+    "key": "013F",
+    "mappings": {
+      "default": {
+        "default": "带中点的大写L"
+      },
+      "mathspeak": {
+        "default": "带中点的大写L",
+        "brief": "带中点的大写L",
+        "sbrief": "带中点的大写L"
+      }
+    }
+  },
+  {
+    "key": "0143",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写N"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写N",
+        "brief": "带扬音符的大写N",
+        "sbrief": "带扬音符的大写N"
+      }
+    }
+  },
+  {
+    "key": "0145",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写N"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写N",
+        "brief": "带软音符的大写N",
+        "sbrief": "带软音符的大写N"
+      }
+    }
+  },
+  {
+    "key": "0147",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写N"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写N",
+        "brief": "带抑扬符的大写N",
+        "sbrief": "带抑扬符的大写N"
+      }
+    }
+  },
+  {
+    "key": "014C",
+    "mappings": {
+      "default": {
+        "default": "带横线的大写O"
+      },
+      "mathspeak": {
+        "default": "带横线的大写O",
+        "brief": "带横线的大写O",
+        "sbrief": "带横线的大写O"
+      }
+    }
+  },
+  {
+    "key": "014E",
+    "mappings": {
+      "default": {
+        "default": "带短音符的大写O"
+      },
+      "mathspeak": {
+        "default": "带短音符的大写O",
+        "brief": "带短音符的大写O",
+        "sbrief": "带短音符的大写O"
+      }
+    }
+  },
+  {
+    "key": "0150",
+    "mappings": {
+      "default": {
+        "default": "带双扬音符的大写O"
+      },
+      "mathspeak": {
+        "default": "带双扬音符的大写O",
+        "brief": "带双扬音符的大写O",
+        "sbrief": "带双扬音符的大写O"
+      }
+    }
+  },
+  {
+    "key": "0154",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写R"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写R",
+        "brief": "带扬音符的大写R",
+        "sbrief": "带扬音符的大写R"
+      }
+    }
+  },
+  {
+    "key": "0156",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写R"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写R",
+        "brief": "带软音符的大写R",
+        "sbrief": "带软音符的大写R"
+      }
+    }
+  },
+  {
+    "key": "0158",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写R"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写R",
+        "brief": "带抑扬符的大写R",
+        "sbrief": "带抑扬符的大写R"
+      }
+    }
+  },
+  {
+    "key": "015A",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写S"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写S",
+        "brief": "带扬音符的大写S",
+        "sbrief": "带扬音符的大写S"
+      }
+    }
+  },
+  {
+    "key": "015C",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写S"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写S",
+        "brief": "带扬抑符的大写S",
+        "sbrief": "带扬抑符的大写S"
+      }
+    }
+  },
+  {
+    "key": "015E",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写S"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写S",
+        "brief": "带软音符的大写S",
+        "sbrief": "带软音符的大写S"
+      }
+    }
+  },
+  {
+    "key": "0160",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写S"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写S",
+        "brief": "带抑扬符的大写S",
+        "sbrief": "带抑扬符的大写S"
+      }
+    }
+  },
+  {
+    "key": "0162",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写T"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写T",
+        "brief": "带软音符的大写T",
+        "sbrief": "带软音符的大写T"
+      }
+    }
+  },
+  {
+    "key": "0164",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写T"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写T",
+        "brief": "带抑扬符的大写T",
+        "sbrief": "带抑扬符的大写T"
+      }
+    }
+  },
+  {
+    "key": "0168",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的大写U"
+      },
+      "mathspeak": {
+        "default": "带波浪号的大写U",
+        "brief": "带波浪号的大写U",
+        "sbrief": "带波浪号的大写U"
+      }
+    }
+  },
+  {
+    "key": "016A",
+    "mappings": {
+      "default": {
+        "default": "带横线的大写U"
+      },
+      "mathspeak": {
+        "default": "带横线的大写U",
+        "brief": "带横线的大写U",
+        "sbrief": "带横线的大写U"
+      }
+    }
+  },
+  {
+    "key": "016C",
+    "mappings": {
+      "default": {
+        "default": "带短音符的大写U"
+      },
+      "mathspeak": {
+        "default": "带短音符的大写U",
+        "brief": "带短音符的大写U",
+        "sbrief": "带短音符的大写U"
+      }
+    }
+  },
+  {
+    "key": "016E",
+    "mappings": {
+      "default": {
+        "default": "带圆圈符的大写U"
+      },
+      "mathspeak": {
+        "default": "带圆圈符的大写U",
+        "brief": "带圆圈符的大写U",
+        "sbrief": "带圆圈符的大写U"
+      }
+    }
+  },
+  {
+    "key": "0170",
+    "mappings": {
+      "default": {
+        "default": "带双扬音符的大写U"
+      },
+      "mathspeak": {
+        "default": "带双扬音符的大写U",
+        "brief": "带双扬音符的大写U",
+        "sbrief": "带双扬音符的大写U"
+      }
+    }
+  },
+  {
+    "key": "0172",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符的大写U"
+      },
+      "mathspeak": {
+        "default": "带鼻音符的大写U",
+        "brief": "带鼻音符的大写U",
+        "sbrief": "带鼻音符的大写U"
+      }
+    }
+  },
+  {
+    "key": "0174",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写W"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写W",
+        "brief": "带扬抑符的大写W",
+        "sbrief": "带扬抑符的大写W"
+      }
+    }
+  },
+  {
+    "key": "0176",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写Y"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写Y",
+        "brief": "带扬抑符的大写Y",
+        "sbrief": "带扬抑符的大写Y"
+      }
+    }
+  },
+  {
+    "key": "0178",
+    "mappings": {
+      "default": {
+        "default": "带分音符的大写Y"
+      },
+      "mathspeak": {
+        "default": "带分音符的大写Y",
+        "brief": "带分音符的大写Y",
+        "sbrief": "带分音符的大写Y"
+      }
+    }
+  },
+  {
+    "key": "0179",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写Z"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写Z",
+        "brief": "带扬音符的大写Z",
+        "sbrief": "带扬音符的大写Z"
+      }
+    }
+  },
+  {
+    "key": "017B",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写Z"
+      },
+      "mathspeak": {
+        "default": "带上点的大写Z",
+        "brief": "带上点的大写Z",
+        "sbrief": "带上点的大写Z"
+      }
+    }
+  },
+  {
+    "key": "017D",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写Z"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写Z",
+        "brief": "带抑扬符的大写Z",
+        "sbrief": "带抑扬符的大写Z"
+      }
+    }
+  },
+  {
+    "key": "01CD",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写A"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写A",
+        "brief": "带抑扬符的大写A",
+        "sbrief": "带抑扬符的大写A"
+      }
+    }
+  },
+  {
+    "key": "01CF",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写I"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写I",
+        "brief": "带抑扬符的大写I",
+        "sbrief": "带抑扬符的大写I"
+      }
+    }
+  },
+  {
+    "key": "01D1",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写O"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写O",
+        "brief": "带抑扬符的大写O",
+        "sbrief": "带抑扬符的大写O"
+      }
+    }
+  },
+  {
+    "key": "01D3",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写U"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写U",
+        "brief": "带抑扬符的大写U",
+        "sbrief": "带抑扬符的大写U"
+      }
+    }
+  },
+  {
+    "key": "01E6",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写G"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写G",
+        "brief": "带抑扬符的大写G",
+        "sbrief": "带抑扬符的大写G"
+      }
+    }
+  },
+  {
+    "key": "01E8",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写K"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写K",
+        "brief": "带抑扬符的大写K",
+        "sbrief": "带抑扬符的大写K"
+      }
+    }
+  },
+  {
+    "key": "01EA",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符的大写O"
+      },
+      "mathspeak": {
+        "default": "带鼻音符的大写O",
+        "brief": "带鼻音符的大写O",
+        "sbrief": "带鼻音符的大写O"
+      }
+    }
+  },
+  {
+    "key": "01F4",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写G"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写G",
+        "brief": "带扬音符的大写G",
+        "sbrief": "带扬音符的大写G"
+      }
+    }
+  },
+  {
+    "key": "01F8",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的大写N"
+      },
+      "mathspeak": {
+        "default": "带抑音符的大写N",
+        "brief": "带抑音符的大写N",
+        "sbrief": "带抑音符的大写N"
+      }
+    }
+  },
+  {
+    "key": "0200",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的大写A"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的大写A",
+        "brief": "带双抑音符的大写A",
+        "sbrief": "带双抑音符的大写A"
+      }
+    }
+  },
+  {
+    "key": "0202",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的大写A"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的大写A",
+        "brief": "带倒短音符的大写A",
+        "sbrief": "带倒短音符的大写A"
+      }
+    }
+  },
+  {
+    "key": "0204",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的大写E"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的大写E",
+        "brief": "带双抑音符的大写E",
+        "sbrief": "带双抑音符的大写E"
+      }
+    }
+  },
+  {
+    "key": "0206",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的大写E"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的大写E",
+        "brief": "带倒短音符的大写E",
+        "sbrief": "带倒短音符的大写E"
+      }
+    }
+  },
+  {
+    "key": "0208",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的大写I"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的大写I",
+        "brief": "带双抑音符的大写I",
+        "sbrief": "带双抑音符的大写I"
+      }
+    }
+  },
+  {
+    "key": "020A",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的大写I"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的大写I",
+        "brief": "带倒短音符的大写I",
+        "sbrief": "带倒短音符的大写I"
+      }
+    }
+  },
+  {
+    "key": "020C",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的大写O"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的大写O",
+        "brief": "带双抑音符的大写O",
+        "sbrief": "带双抑音符的大写O"
+      }
+    }
+  },
+  {
+    "key": "020E",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的大写O"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的大写O",
+        "brief": "带倒短音符的大写O",
+        "sbrief": "带倒短音符的大写O"
+      }
+    }
+  },
+  {
+    "key": "0210",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的大写R"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的大写R",
+        "brief": "带双抑音符的大写R",
+        "sbrief": "带双抑音符的大写R"
+      }
+    }
+  },
+  {
+    "key": "0212",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的大写R"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的大写R",
+        "brief": "带倒短音符的大写R",
+        "sbrief": "带倒短音符的大写R"
+      }
+    }
+  },
+  {
+    "key": "0214",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的大写U"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的大写U",
+        "brief": "带双抑音符的大写U",
+        "sbrief": "带双抑音符的大写U"
+      }
+    }
+  },
+  {
+    "key": "0216",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的大写U"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的大写U",
+        "brief": "带倒短音符的大写U",
+        "sbrief": "带倒短音符的大写U"
+      }
+    }
+  },
+  {
+    "key": "0218",
+    "mappings": {
+      "default": {
+        "default": "带下逗号的大写S"
+      },
+      "mathspeak": {
+        "default": "带下逗号的大写S",
+        "brief": "带下逗号的大写S",
+        "sbrief": "带下逗号的大写S"
+      }
+    }
+  },
+  {
+    "key": "021A",
+    "mappings": {
+      "default": {
+        "default": "带下逗号的大写T"
+      },
+      "mathspeak": {
+        "default": "带下逗号的大写T",
+        "brief": "带下逗号的大写T",
+        "sbrief": "带下逗号的大写T"
+      }
+    }
+  },
+  {
+    "key": "021E",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的大写H"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的大写H",
+        "brief": "带抑扬符的大写H",
+        "sbrief": "带抑扬符的大写H"
+      }
+    }
+  },
+  {
+    "key": "0226",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写A"
+      },
+      "mathspeak": {
+        "default": "带上点的大写A",
+        "brief": "带上点的大写A",
+        "sbrief": "带上点的大写A"
+      }
+    }
+  },
+  {
+    "key": "0228",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写E"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写E",
+        "brief": "带软音符的大写E",
+        "sbrief": "带软音符的大写E"
+      }
+    }
+  },
+  {
+    "key": "022E",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写O"
+      },
+      "mathspeak": {
+        "default": "带上点的大写O",
+        "brief": "带上点的大写O",
+        "sbrief": "带上点的大写O"
+      }
+    }
+  },
+  {
+    "key": "0232",
+    "mappings": {
+      "default": {
+        "default": "带横线的大写Y"
+      },
+      "mathspeak": {
+        "default": "带横线的大写Y",
+        "brief": "带横线的大写Y",
+        "sbrief": "带横线的大写Y"
+      }
+    }
+  },
+  {
+    "key": "1E00",
+    "mappings": {
+      "default": {
+        "default": "带下圆圈符的大写A"
+      },
+      "mathspeak": {
+        "default": "带下圆圈符的大写A",
+        "brief": "带下圆圈符的大写A",
+        "sbrief": "带下圆圈符的大写A"
+      }
+    }
+  },
+  {
+    "key": "1E02",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写B"
+      },
+      "mathspeak": {
+        "default": "带上点的大写B",
+        "brief": "带上点的大写B",
+        "sbrief": "带上点的大写B"
+      }
+    }
+  },
+  {
+    "key": "1E04",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写B"
+      },
+      "mathspeak": {
+        "default": "带下点的大写B",
+        "brief": "带下点的大写B",
+        "sbrief": "带下点的大写B"
+      }
+    }
+  },
+  {
+    "key": "1E06",
+    "mappings": {
+      "default": {
+        "default": "带下横线的大写B"
+      },
+      "mathspeak": {
+        "default": "带下横线的大写B",
+        "brief": "带下横线的大写B",
+        "sbrief": "带下横线的大写B"
+      }
+    }
+  },
+  {
+    "key": "1E0A",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写D"
+      },
+      "mathspeak": {
+        "default": "带上点的大写D",
+        "brief": "带上点的大写D",
+        "sbrief": "带上点的大写D"
+      }
+    }
+  },
+  {
+    "key": "1E0C",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写D"
+      },
+      "mathspeak": {
+        "default": "带下点的大写D",
+        "brief": "带下点的大写D",
+        "sbrief": "带下点的大写D"
+      }
+    }
+  },
+  {
+    "key": "1E0E",
+    "mappings": {
+      "default": {
+        "default": "带下横线的大写D"
+      },
+      "mathspeak": {
+        "default": "带下横线的大写D",
+        "brief": "带下横线的大写D",
+        "sbrief": "带下横线的大写D"
+      }
+    }
+  },
+  {
+    "key": "1E10",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写D"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写D",
+        "brief": "带软音符的大写D",
+        "sbrief": "带软音符的大写D"
+      }
+    }
+  },
+  {
+    "key": "1E12",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的大写D"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的大写D",
+        "brief": "带下扬抑符的大写D",
+        "sbrief": "带下扬抑符的大写D"
+      }
+    }
+  },
+  {
+    "key": "1E18",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的大写E"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的大写E",
+        "brief": "带下扬抑符的大写E",
+        "sbrief": "带下扬抑符的大写E"
+      }
+    }
+  },
+  {
+    "key": "1E1A",
+    "mappings": {
+      "default": {
+        "default": "带下波浪号的大写E"
+      },
+      "mathspeak": {
+        "default": "带下波浪号的大写E",
+        "brief": "带下波浪号的大写E",
+        "sbrief": "带下波浪号的大写E"
+      }
+    }
+  },
+  {
+    "key": "1E1E",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写F"
+      },
+      "mathspeak": {
+        "default": "带上点的大写F",
+        "brief": "带上点的大写F",
+        "sbrief": "带上点的大写F"
+      }
+    }
+  },
+  {
+    "key": "1E20",
+    "mappings": {
+      "default": {
+        "default": "带横线的大写G"
+      },
+      "mathspeak": {
+        "default": "带横线的大写G",
+        "brief": "带横线的大写G",
+        "sbrief": "带横线的大写G"
+      }
+    }
+  },
+  {
+    "key": "1E22",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写H"
+      },
+      "mathspeak": {
+        "default": "带上点的大写H",
+        "brief": "带上点的大写H",
+        "sbrief": "带上点的大写H"
+      }
+    }
+  },
+  {
+    "key": "1E24",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写H"
+      },
+      "mathspeak": {
+        "default": "带下点的大写H",
+        "brief": "带下点的大写H",
+        "sbrief": "带下点的大写H"
+      }
+    }
+  },
+  {
+    "key": "1E26",
+    "mappings": {
+      "default": {
+        "default": "带分音符的大写H"
+      },
+      "mathspeak": {
+        "default": "带分音符的大写H",
+        "brief": "带分音符的大写H",
+        "sbrief": "带分音符的大写H"
+      }
+    }
+  },
+  {
+    "key": "1E28",
+    "mappings": {
+      "default": {
+        "default": "带软音符的大写H"
+      },
+      "mathspeak": {
+        "default": "带软音符的大写H",
+        "brief": "带软音符的大写H",
+        "sbrief": "带软音符的大写H"
+      }
+    }
+  },
+  {
+    "key": "1E2A",
+    "mappings": {
+      "default": {
+        "default": "带下短音符的大写H"
+      },
+      "mathspeak": {
+        "default": "带下短音符的大写H",
+        "brief": "带下短音符的大写H",
+        "sbrief": "带下短音符的大写H"
+      }
+    }
+  },
+  {
+    "key": "1E2C",
+    "mappings": {
+      "default": {
+        "default": "带下波浪号的大写I"
+      },
+      "mathspeak": {
+        "default": "带下波浪号的大写I",
+        "brief": "带下波浪号的大写I",
+        "sbrief": "带下波浪号的大写I"
+      }
+    }
+  },
+  {
+    "key": "1E30",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写K"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写K",
+        "brief": "带扬音符的大写K",
+        "sbrief": "带扬音符的大写K"
+      }
+    }
+  },
+  {
+    "key": "1E32",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写K"
+      },
+      "mathspeak": {
+        "default": "带下点的大写K",
+        "brief": "带下点的大写K",
+        "sbrief": "带下点的大写K"
+      }
+    }
+  },
+  {
+    "key": "1E34",
+    "mappings": {
+      "default": {
+        "default": "带下横线的大写K"
+      },
+      "mathspeak": {
+        "default": "带下横线的大写K",
+        "brief": "带下横线的大写K",
+        "sbrief": "带下横线的大写K"
+      }
+    }
+  },
+  {
+    "key": "1E36",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写L"
+      },
+      "mathspeak": {
+        "default": "带下点的大写L",
+        "brief": "带下点的大写L",
+        "sbrief": "带下点的大写L"
+      }
+    }
+  },
+  {
+    "key": "1E3A",
+    "mappings": {
+      "default": {
+        "default": "带下横线的大写L"
+      },
+      "mathspeak": {
+        "default": "带下横线的大写L",
+        "brief": "带下横线的大写L",
+        "sbrief": "带下横线的大写L"
+      }
+    }
+  },
+  {
+    "key": "1E3C",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的大写L"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的大写L",
+        "brief": "带下扬抑符的大写L",
+        "sbrief": "带下扬抑符的大写L"
+      }
+    }
+  },
+  {
+    "key": "1E3E",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写M"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写M",
+        "brief": "带扬音符的大写M",
+        "sbrief": "带扬音符的大写M"
+      }
+    }
+  },
+  {
+    "key": "1E40",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写M"
+      },
+      "mathspeak": {
+        "default": "带上点的大写M",
+        "brief": "带上点的大写M",
+        "sbrief": "带上点的大写M"
+      }
+    }
+  },
+  {
+    "key": "1E42",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写M"
+      },
+      "mathspeak": {
+        "default": "带下点的大写M",
+        "brief": "带下点的大写M",
+        "sbrief": "带下点的大写M"
+      }
+    }
+  },
+  {
+    "key": "1E44",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写N"
+      },
+      "mathspeak": {
+        "default": "带上点的大写N",
+        "brief": "带上点的大写N",
+        "sbrief": "带上点的大写N"
+      }
+    }
+  },
+  {
+    "key": "1E46",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写N"
+      },
+      "mathspeak": {
+        "default": "带下点的大写N",
+        "brief": "带下点的大写N",
+        "sbrief": "带下点的大写N"
+      }
+    }
+  },
+  {
+    "key": "1E48",
+    "mappings": {
+      "default": {
+        "default": "带下横线的大写N"
+      },
+      "mathspeak": {
+        "default": "带下横线的大写N",
+        "brief": "带下横线的大写N",
+        "sbrief": "带下横线的大写N"
+      }
+    }
+  },
+  {
+    "key": "1E4A",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的大写N"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的大写N",
+        "brief": "带下扬抑符的大写N",
+        "sbrief": "带下扬抑符的大写N"
+      }
+    }
+  },
+  {
+    "key": "1E54",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写P"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写P",
+        "brief": "带扬音符的大写P",
+        "sbrief": "带扬音符的大写P"
+      }
+    }
+  },
+  {
+    "key": "1E56",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写P"
+      },
+      "mathspeak": {
+        "default": "带上点的大写P",
+        "brief": "带上点的大写P",
+        "sbrief": "带上点的大写P"
+      }
+    }
+  },
+  {
+    "key": "1E58",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写R"
+      },
+      "mathspeak": {
+        "default": "带上点的大写R",
+        "brief": "带上点的大写R",
+        "sbrief": "带上点的大写R"
+      }
+    }
+  },
+  {
+    "key": "1E5A",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写R"
+      },
+      "mathspeak": {
+        "default": "带下点的大写R",
+        "brief": "带下点的大写R",
+        "sbrief": "带下点的大写R"
+      }
+    }
+  },
+  {
+    "key": "1E5E",
+    "mappings": {
+      "default": {
+        "default": "带下横线的大写R"
+      },
+      "mathspeak": {
+        "default": "带下横线的大写R",
+        "brief": "带下横线的大写R",
+        "sbrief": "带下横线的大写R"
+      }
+    }
+  },
+  {
+    "key": "1E60",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写S"
+      },
+      "mathspeak": {
+        "default": "带上点的大写S",
+        "brief": "带上点的大写S",
+        "sbrief": "带上点的大写S"
+      }
+    }
+  },
+  {
+    "key": "1E62",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写S"
+      },
+      "mathspeak": {
+        "default": "带下点的大写S",
+        "brief": "带下点的大写S",
+        "sbrief": "带下点的大写S"
+      }
+    }
+  },
+  {
+    "key": "1E6A",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写T"
+      },
+      "mathspeak": {
+        "default": "带上点的大写T",
+        "brief": "带上点的大写T",
+        "sbrief": "带上点的大写T"
+      }
+    }
+  },
+  {
+    "key": "1E6C",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写T"
+      },
+      "mathspeak": {
+        "default": "带下点的大写T",
+        "brief": "带下点的大写T",
+        "sbrief": "带下点的大写T"
+      }
+    }
+  },
+  {
+    "key": "1E6E",
+    "mappings": {
+      "default": {
+        "default": "带下横线的大写T"
+      },
+      "mathspeak": {
+        "default": "带下横线的大写T",
+        "brief": "带下横线的大写T",
+        "sbrief": "带下横线的大写T"
+      }
+    }
+  },
+  {
+    "key": "1E70",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的大写T"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的大写T",
+        "brief": "带下扬抑符的大写T",
+        "sbrief": "带下扬抑符的大写T"
+      }
+    }
+  },
+  {
+    "key": "1E72",
+    "mappings": {
+      "default": {
+        "default": "带下分音符的大写U"
+      },
+      "mathspeak": {
+        "default": "带下分音符的大写U",
+        "brief": "带下分音符的大写U",
+        "sbrief": "带下分音符的大写U"
+      }
+    }
+  },
+  {
+    "key": "1E74",
+    "mappings": {
+      "default": {
+        "default": "带下波浪号的大写U"
+      },
+      "mathspeak": {
+        "default": "带下波浪号的大写U",
+        "brief": "带下波浪号的大写U",
+        "sbrief": "带下波浪号的大写U"
+      }
+    }
+  },
+  {
+    "key": "1E76",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的大写U"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的大写U",
+        "brief": "带下扬抑符的大写U",
+        "sbrief": "带下扬抑符的大写U"
+      }
+    }
+  },
+  {
+    "key": "1E7C",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的大写V"
+      },
+      "mathspeak": {
+        "default": "带波浪号的大写V",
+        "brief": "带波浪号的大写V",
+        "sbrief": "带波浪号的大写V"
+      }
+    }
+  },
+  {
+    "key": "1E7E",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写V"
+      },
+      "mathspeak": {
+        "default": "带下点的大写V",
+        "brief": "带下点的大写V",
+        "sbrief": "带下点的大写V"
+      }
+    }
+  },
+  {
+    "key": "1E80",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的大写W"
+      },
+      "mathspeak": {
+        "default": "带抑音符的大写W",
+        "brief": "带抑音符的大写W",
+        "sbrief": "带抑音符的大写W"
+      }
+    }
+  },
+  {
+    "key": "1E82",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的大写W"
+      },
+      "mathspeak": {
+        "default": "带扬音符的大写W",
+        "brief": "带扬音符的大写W",
+        "sbrief": "带扬音符的大写W"
+      }
+    }
+  },
+  {
+    "key": "1E84",
+    "mappings": {
+      "default": {
+        "default": "带分音符的大写W"
+      },
+      "mathspeak": {
+        "default": "带分音符的大写W",
+        "brief": "带分音符的大写W",
+        "sbrief": "带分音符的大写W"
+      }
+    }
+  },
+  {
+    "key": "1E86",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写W"
+      },
+      "mathspeak": {
+        "default": "带上点的大写W",
+        "brief": "带上点的大写W",
+        "sbrief": "带上点的大写W"
+      }
+    }
+  },
+  {
+    "key": "1E88",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写W"
+      },
+      "mathspeak": {
+        "default": "带下点的大写W",
+        "brief": "带下点的大写W",
+        "sbrief": "带下点的大写W"
+      }
+    }
+  },
+  {
+    "key": "1E8A",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写X"
+      },
+      "mathspeak": {
+        "default": "带上点的大写X",
+        "brief": "带上点的大写X",
+        "sbrief": "带上点的大写X"
+      }
+    }
+  },
+  {
+    "key": "1E8C",
+    "mappings": {
+      "default": {
+        "default": "带分音符的大写X"
+      },
+      "mathspeak": {
+        "default": "带分音符的大写X",
+        "brief": "带分音符的大写X",
+        "sbrief": "带分音符的大写X"
+      }
+    }
+  },
+  {
+    "key": "1E8E",
+    "mappings": {
+      "default": {
+        "default": "带上点的大写Y"
+      },
+      "mathspeak": {
+        "default": "带上点的大写Y",
+        "brief": "带上点的大写Y",
+        "sbrief": "带上点的大写Y"
+      }
+    }
+  },
+  {
+    "key": "1E90",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的大写Z"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的大写Z",
+        "brief": "带扬抑符的大写Z",
+        "sbrief": "带扬抑符的大写Z"
+      }
+    }
+  },
+  {
+    "key": "1E92",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写Z"
+      },
+      "mathspeak": {
+        "default": "带下点的大写Z",
+        "brief": "带下点的大写Z",
+        "sbrief": "带下点的大写Z"
+      }
+    }
+  },
+  {
+    "key": "1E94",
+    "mappings": {
+      "default": {
+        "default": "带下横线的大写Z"
+      },
+      "mathspeak": {
+        "default": "带下横线的大写Z",
+        "brief": "带下横线的大写Z",
+        "sbrief": "带下横线的大写Z"
+      }
+    }
+  },
+  {
+    "key": "1EA0",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写A"
+      },
+      "mathspeak": {
+        "default": "带下点的大写A",
+        "brief": "带下点的大写A",
+        "sbrief": "带下点的大写A"
+      }
+    }
+  },
+  {
+    "key": "1EA2",
+    "mappings": {
+      "default": {
+        "default": "带钩符的大写A"
+      },
+      "mathspeak": {
+        "default": "带钩符的大写A",
+        "brief": "带钩符的大写A",
+        "sbrief": "带钩符的大写A"
+      }
+    }
+  },
+  {
+    "key": "1EB8",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写E"
+      },
+      "mathspeak": {
+        "default": "带下点的大写E",
+        "brief": "带下点的大写E",
+        "sbrief": "带下点的大写E"
+      }
+    }
+  },
+  {
+    "key": "1EBA",
+    "mappings": {
+      "default": {
+        "default": "带钩符的大写E"
+      },
+      "mathspeak": {
+        "default": "带钩符的大写E",
+        "brief": "带钩符的大写E",
+        "sbrief": "带钩符的大写E"
+      }
+    }
+  },
+  {
+    "key": "1EBC",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的大写E"
+      },
+      "mathspeak": {
+        "default": "带波浪号的大写E",
+        "brief": "带波浪号的大写E",
+        "sbrief": "带波浪号的大写E"
+      }
+    }
+  },
+  {
+    "key": "1EC8",
+    "mappings": {
+      "default": {
+        "default": "带钩符的大写I"
+      },
+      "mathspeak": {
+        "default": "带钩符的大写I",
+        "brief": "带钩符的大写I",
+        "sbrief": "带钩符的大写I"
+      }
+    }
+  },
+  {
+    "key": "1ECA",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写I"
+      },
+      "mathspeak": {
+        "default": "带下点的大写I",
+        "brief": "带下点的大写I",
+        "sbrief": "带下点的大写I"
+      }
+    }
+  },
+  {
+    "key": "1ECC",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写O"
+      },
+      "mathspeak": {
+        "default": "带下点的大写O",
+        "brief": "带下点的大写O",
+        "sbrief": "带下点的大写O"
+      }
+    }
+  },
+  {
+    "key": "1ECE",
+    "mappings": {
+      "default": {
+        "default": "带钩符的大写O"
+      },
+      "mathspeak": {
+        "default": "带钩符的大写O",
+        "brief": "带钩符的大写O",
+        "sbrief": "带钩符的大写O"
+      }
+    }
+  },
+  {
+    "key": "1EE4",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写U"
+      },
+      "mathspeak": {
+        "default": "带下点的大写U",
+        "brief": "带下点的大写U",
+        "sbrief": "带下点的大写U"
+      }
+    }
+  },
+  {
+    "key": "1EE6",
+    "mappings": {
+      "default": {
+        "default": "带钩符的大写U"
+      },
+      "mathspeak": {
+        "default": "带钩符的大写U",
+        "brief": "带钩符的大写U",
+        "sbrief": "带钩符的大写U"
+      }
+    }
+  },
+  {
+    "key": "1EF2",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的大写Y"
+      },
+      "mathspeak": {
+        "default": "带抑音符的大写Y",
+        "brief": "带抑音符的大写Y",
+        "sbrief": "带抑音符的大写Y"
+      }
+    }
+  },
+  {
+    "key": "1EF4",
+    "mappings": {
+      "default": {
+        "default": "带下点的大写Y"
+      },
+      "mathspeak": {
+        "default": "带下点的大写Y",
+        "brief": "带下点的大写Y",
+        "sbrief": "带下点的大写Y"
+      }
+    }
+  },
+  {
+    "key": "1EF6",
+    "mappings": {
+      "default": {
+        "default": "带钩符的大写Y"
+      },
+      "mathspeak": {
+        "default": "带钩符的大写Y",
+        "brief": "带钩符的大写Y",
+        "sbrief": "带钩符的大写Y"
+      }
+    }
+  },
+  {
+    "key": "1EF8",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的大写Y"
+      },
+      "mathspeak": {
+        "default": "带波浪号的大写Y",
+        "brief": "带波浪号的大写Y",
+        "sbrief": "带波浪号的大写Y"
+      }
+    }
+  }
+]

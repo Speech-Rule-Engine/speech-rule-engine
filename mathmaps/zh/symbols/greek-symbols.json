@@ -1,0 +1,48 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "贝塔"
+      }
+    },
+    "key": "03D0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "卡伊"
+      }
+    },
+    "key": "03D7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反艾普西隆"
+      }
+    },
+    "key": "03F6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗体大写狄伽马"
+      },
+      "mathspeak": {
+        "default": "粗体大写狄伽马"
+      }
+    },
+    "key": "1D7CA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗体狄伽马"
+      }
+    },
+    "key": "1D7CB"
+  }
+]

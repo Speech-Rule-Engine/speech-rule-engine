@@ -1,0 +1,153 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "energy",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "瓦特"
+      }
+    },
+    "key": "W",
+    "names": [
+      "W",
+      "w",
+      "watt",
+      "watts"
+    ]
+  },
+  {
+    "category": "energy",
+    "mappings": {
+      "default": {
+        "default": "千瓦时"
+      }
+    },
+    "key": "kwh",
+    "names": [
+      "kwh",
+      "kWh",
+      "kilowatt hour",
+      "kilowatt hours"
+    ]
+  },
+  {
+    "category": "energy",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "焦耳"
+      }
+    },
+    "key": "J",
+    "names": [
+      "J",
+      "joule",
+      "joules"
+    ]
+  },
+  {
+    "category": "energy",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "牛顿"
+      }
+    },
+    "key": "N",
+    "names": [
+      "N",
+      "Newton",
+      "Newtons"
+    ]
+  },
+  {
+    "category": "energy",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "安培"
+      }
+    },
+    "key": "A",
+    "names": [
+      "A",
+      "ampere",
+      "amperes"
+    ]
+  },
+  {
+    "category": "energy",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "伏特"
+      }
+    },
+    "key": "V",
+    "names": [
+      "V",
+      "volt",
+      "volts"
+    ]
+  },
+  {
+    "category": "energy",
+    "mappings": {
+      "default": {
+        "default": "欧姆"
+      }
+    },
+    "key": "ohm",
+    "names": [
+      "Ohm",
+      "ohm",
+      "ohms"
+    ]
+  },
+  {
+    "category": "energy",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "欧姆"
+      }
+    },
+    "key": "Ω",
+    "names": [
+      "Ω"
+    ]
+  },
+  {
+    "category": "energy",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "兆欧"
+      }
+    },
+    "key": "MΩ",
+    "names": [
+      "MΩ",
+      "megohm",
+      "megohms"
+    ]
+  },
+  {
+    "category": "energy",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "千欧"
+      }
+    },
+    "key": "kΩ",
+    "names": [
+      "kΩ",
+      "kilohm",
+      "kilohms"
+    ]
+  }
+]

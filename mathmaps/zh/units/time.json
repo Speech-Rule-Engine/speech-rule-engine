@@ -1,0 +1,78 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "time",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "秒"
+      }
+    },
+    "key": "s",
+    "names": [
+      "s",
+      "second",
+      "seconds"
+    ]
+  },
+  {
+    "category": "time",
+    "mappings": {
+      "default": {
+        "default": "秒"
+      }
+    },
+    "key": "″",
+    "names": [
+      "″",
+      "second",
+      "seconds"
+    ]
+  },
+  {
+    "category": "time",
+    "mappings": {
+      "default": {
+        "default": "分钟"
+      }
+    },
+    "key": "min",
+    "names": [
+      "min",
+      "′",
+      "minute",
+      "minutes"
+    ]
+  },
+  {
+    "category": "time",
+    "mappings": {
+      "default": {
+        "default": "度"
+      }
+    },
+    "key": "°",
+    "names": [
+      "°",
+      "degree",
+      "degrees"
+    ]
+  },
+  {
+    "category": "time",
+    "mappings": {
+      "default": {
+        "default": "小时"
+      }
+    },
+    "key": "h",
+    "names": [
+      "h",
+      "hr",
+      "hour",
+      "hours"
+    ]
+  }
+]

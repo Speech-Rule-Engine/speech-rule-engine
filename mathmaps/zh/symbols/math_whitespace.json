@@ -1,0 +1,342 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空格"
+      }
+    },
+    "key": "0020"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不换行空格",
+        "alternative": "不换行空格"
+      }
+    },
+    "key": "00A0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "软连字符"
+      }
+    },
+    "key": "00AD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半角方块空格"
+      }
+    },
+    "key": "2000"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角方块空格"
+      }
+    },
+    "key": "2001"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半角空格"
+      }
+    },
+    "key": "2002"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角空格"
+      }
+    },
+    "key": "2003"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三分之一全角空格"
+      }
+    },
+    "key": "2004"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四分之一全角空格"
+      }
+    },
+    "key": "2005"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "六分之一全角空格"
+      }
+    },
+    "key": "2006"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "数字空格"
+      }
+    },
+    "key": "2007"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "标点空格"
+      }
+    },
+    "key": "2008"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "窄空格"
+      }
+    },
+    "key": "2009"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "极窄空格"
+      }
+    },
+    "key": "200A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "零宽空格"
+      }
+    },
+    "key": "200B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "零宽不连字"
+      }
+    },
+    "key": "200C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "零宽连字"
+      }
+    },
+    "key": "200D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "从左到右标记"
+      }
+    },
+    "key": "200E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "从右到左标记"
+      }
+    },
+    "key": "200F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "行分隔符"
+      }
+    },
+    "key": "2028"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "段落分隔符"
+      }
+    },
+    "key": "2029"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "从左到右嵌入"
+      }
+    },
+    "key": "202A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "从右到左嵌入"
+      }
+    },
+    "key": "202B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "取消方向格式"
+      }
+    },
+    "key": "202C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "从左到右覆盖"
+      }
+    },
+    "key": "202D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "从右到左覆盖"
+      }
+    },
+    "key": "202E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "窄不换行空格"
+      }
+    },
+    "key": "202F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中等数学空格"
+      }
+    },
+    "key": "205F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "词连接符"
+      }
+    },
+    "key": "2060"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "的",
+        "alternative": "函数应用"
+      }
+    },
+    "key": "2061"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "乘号",
+        "alternative": "不可见乘号"
+      },
+      "clearspeak": {
+        "default": "乘"
+      }
+    },
+    "key": "2062"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逗号",
+        "alternative": "不可见分隔符"
+      }
+    },
+    "key": "2063"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号",
+        "alternative": "不可见加号"
+      }
+    },
+    "key": "2064"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "禁止对称交换"
+      }
+    },
+    "key": "206A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "启用对称交换"
+      }
+    },
+    "key": "206B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全国数字字形"
+      }
+    },
+    "key": "206E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "标称数字字形"
+      }
+    },
+    "key": "206F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "零宽不换行空格",
+        "alternative": "byte order mark"
+      }
+    },
+    "key": "FEFF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "行间注释锚点"
+      }
+    },
+    "key": "FFF9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "行间注释分隔符"
+      }
+    },
+    "key": "FFFA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "行间注释终止符"
+      }
+    },
+    "key": "FFFB"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "花体l"
+      }
+    },
+    "key": "2113"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "花体大写P"
+      },
+      "mathspeak": {
+        "default": "花体大写P"
+      }
+    },
+    "key": "2118"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑板粗体派"
+      }
+    },
+    "key": "213C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑板粗体伽马"
+      }
+    },
+    "key": "213D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑板粗体大写伽马"
+      },
+      "mathspeak": {
+        "default": "黑板粗体大写伽马"
+      }
+    },
+    "key": "213E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑板粗体大写派"
+      },
+      "mathspeak": {
+        "default": "黑板粗体大写派"
+      }
+    },
+    "key": "213F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑板粗体求和"
+      },
+      "mathspeak": {
+        "default": "黑板粗体西格玛求和"
+      }
+    },
+    "key": "2140"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜黑板粗体大写D"
+      },
+      "mathspeak": {
+        "default": "斜黑板粗体大写D"
+      }
+    },
+    "key": "2145"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜黑板粗体d"
+      }
+    },
+    "key": "2146"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜黑板粗体e"
+      }
+    },
+    "key": "2147"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜黑板粗体i"
+      }
+    },
+    "key": "2148"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜黑板粗体j"
+      }
+    },
+    "key": "2149"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜体无点i"
+      }
+    },
+    "key": "1D6A4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜体无点j"
+      }
+    },
+    "key": "1D6A5"
+  }
+]

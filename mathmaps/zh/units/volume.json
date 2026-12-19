@@ -1,0 +1,234 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "立方"
+      }
+    },
+    "key": "cu",
+    "names": [
+      "cu",
+      "cu.",
+      "cubic",
+      "cubics"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "立方英寸",
+        "plural": "立方英寸"
+      }
+    },
+    "key": "cu inch",
+    "names": [
+      "cu in",
+      "cu. in.",
+      "cubic inch",
+      "cubic inches"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "立方英尺",
+        "plural": "立方英尺"
+      }
+    },
+    "key": "cu ft",
+    "names": [
+      "cu ft",
+      "cu. ft.",
+      "cubic foot",
+      "cubic feet"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "立方码"
+      }
+    },
+    "key": "cu yd",
+    "names": [
+      "cu yd",
+      "cu. yd.",
+      "cubic yard",
+      "cubic yards"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "桶"
+      }
+    },
+    "key": "bbl",
+    "names": [
+      "bbl.",
+      "bbl",
+      "barrel",
+      "barrels"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "液量盎司"
+      }
+    },
+    "key": "fl. oz.",
+    "names": [
+      "fl. oz.",
+      "fl oz",
+      "fluid ounce",
+      "fluid ounces"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "加仑"
+      }
+    },
+    "key": "gal",
+    "names": [
+      "gal",
+      "gal.",
+      "gallon",
+      "gallons"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "品脱"
+      }
+    },
+    "key": "pt",
+    "names": [
+      "pt",
+      "pt.",
+      "pint",
+      "pints"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "夸脱"
+      }
+    },
+    "key": "qt",
+    "names": [
+      "qt",
+      "qt.",
+      "quart",
+      "quarts"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "液量打兰"
+      }
+    },
+    "key": "fluid dram",
+    "names": [
+      "fl dr",
+      "fl. dr.",
+      "fluid dram",
+      "fluid drams"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "汤匙"
+      }
+    },
+    "key": "tbsp",
+    "names": [
+      "tbsp",
+      "tbsp.",
+      "Tbsp",
+      "Tbsp.",
+      "tablespoon",
+      "tablespoons"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "茶匙"
+      }
+    },
+    "key": "tsp",
+    "names": [
+      "tsp",
+      "tsp.",
+      "teaspoon",
+      "teaspoons"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "杯"
+      }
+    },
+    "key": "cup",
+    "names": [
+      "cp",
+      "cp.",
+      "cup",
+      "cups"
+    ]
+  },
+  {
+    "category": "volume",
+    "mappings": {
+      "default": {
+        "default": "立方厘米"
+      }
+    },
+    "key": "cc",
+    "names": [
+      "cc",
+      "ccm",
+      "cubic centimeter",
+      "cubic centimeters"
+    ]
+  },
+  {
+    "category": "volume",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "升"
+      }
+    },
+    "key": "l",
+    "names": [
+      "l",
+      "liter",
+      "liters"
+    ]
+  }
+]

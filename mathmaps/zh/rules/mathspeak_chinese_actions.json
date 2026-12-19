@@ -1,0 +1,523 @@
+{
+  "domain": "mathspeak",
+  "locale": "zh",
+  "modality": "speech",
+  "kind": "actions",
+  "rules": [
+    [
+      "Action",
+      "collapsed",
+      "[t] \"折叠\"; [n] . (engine:modality=summary, grammar:?collapsed)"
+    ],
+    [
+      "Action",
+      "blank-cell-empty",
+      "[t] \"空位\""
+    ],
+    [
+      "Action",
+      "blank-line-empty",
+      "[t] \"空位\""
+    ],
+    [
+      "Action",
+      "font",
+      "[t] @font (grammar:localFont); [n] . (grammar:ignoreFont=@font)"
+    ],
+    [
+      "Action",
+      "german-font",
+      "[t] \"哥特体\"; [n] . (grammar:ignoreFont=@font)"
+    ],
+    [
+      "Action",
+      "german-font-bold",
+      "[t] \"粗哥特体\"; [n] . (grammar:ignoreFont=@font)"
+    ],
+    [
+      "Action",
+      "mixed-number",
+      "[n] children/*[1]; [t] \"又\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "number-with-chars",
+      "[t] \"数\"; [m] CQFspaceoutNumber (grammar:protected)"
+    ],
+    [
+      "Action",
+      "number-with-chars-brief",
+      "[t] \"数\"; [m] CQFspaceoutNumber (grammar:protected)"
+    ],
+    [
+      "Action",
+      "number-as-upper-word",
+      "[t] \"大写字母串\"; [t] CSFspaceoutText"
+    ],
+    [
+      "Action",
+      "number-baseline",
+      "[t] \"基线\"; [n] . (grammar:baseline)"
+    ],
+    [
+      "Action",
+      "number-baseline-brief",
+      "[t] \"基线\"; [n] . (grammar:baseline)"
+    ],
+    [
+      "Action",
+      "number-baseline-font",
+      "[t] \"基线\"; [t] @font; [n] . (grammar:ignoreFont=@font)"
+    ],
+    [
+      "Action",
+      "number-baseline-font-brief",
+      "[t] \"基线\"; [t] @font; [n] . (grammar:ignoreFont=@font)"
+    ],
+    [
+      "Action",
+      "negative-number",
+      "[t] \"负\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "negative",
+      "[t] \"减\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "division",
+      "[n] children/*[1]; [t] \"除以\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "subtraction",
+      "[m] children/* (separator:\"减\")"
+    ],
+    [
+      "Action",
+      "fences-neutral",
+      "[t] \"绝对值开始\"; [n] children/*[1]; [t] \"绝对值结束\""
+    ],
+    [
+      "Action",
+      "fences-neutral-sbrief",
+      "[t] \"绝对值\"; [n] children/*[1]; [t] \"绝对值结束\""
+    ],
+    [
+      "Action",
+      "fences-metric",
+      "[t] \"度量开始\"; [n] children/*[1]; [t] \"度量结束\""
+    ],
+    [
+      "Action",
+      "fences-metric-sbrief",
+      "[t] \"度量\"; [n] children/*[1]; [t] \"度量结束\""
+    ],
+    [
+      "Action",
+      "empty-set",
+      "[t] \"空集\""
+    ],
+    [
+      "Action",
+      "fences-set",
+      "[t] \"集合开始\"; [n] children/*[1]; [t] \"集合结束\""
+    ],
+    [
+      "Action",
+      "fences-set-sbrief",
+      "[t] \"集合\"; [n] children/*[1]; [t] \"集合结束\""
+    ],
+    [
+      "Action",
+      "factorial",
+      "[t] \"阶乘\""
+    ],
+    [
+      "Action",
+      "minus",
+      "[t] \"减\""
+    ],
+    [
+      "Action",
+      "fraction",
+      "[t] CSFopenFracVerbose; [n] children/*[2]; [t] CSFoverFracVerbose; [n] children/*[1]; [t] CSFcloseFracVerbose"
+    ],
+    [
+      "Action",
+      "fraction-brief",
+      "[t] CSFopenFracBrief; [n] children/*[2]; [t] CSFoverFracVerbose; [n] children/*[1]; [t] CSFcloseFracBrief"
+    ],
+    [
+      "Action",
+      "fraction-sbrief",
+      "[t] CSFopenFracSbrief; [n] children/*[2]; [t] CSFoverFracSbrief; [n] children/*[1]; [t] CSFcloseFracSbrief"
+    ],
+    [
+      "Action",
+      "vulgar-fraction",
+      "[n] children/*[2]; [t] \"分之\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "continued-fraction-outer",
+      "[t] \"连分数\"; [n] children/*[2]; [t] \"分之\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "continued-fraction-outer-brief",
+      "[t] \"连分数\"; [n] children/*[2]; [t] \"分之\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "continued-fraction-inner",
+      "[t] \"分数开始\"; [n] children/*[2]; [t] \"分之\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "continued-fraction-inner-brief",
+      "[t] \"分数开始\"; [n] children/*[2]; [t] \"分之\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "continued-fraction-inner-sbrief",
+      "[t] \"分数\"; [n] children/*[2]; [t] \"分之\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "root-small",
+      "[t] CSFindexRadicalVerbose; [t] CSFopenRadicalVerbose; [n] children/*[2]; [t] CSFcloseRadicalVerbose"
+    ],
+    [
+      "Action",
+      "root-small-brief",
+      "[t] CSFindexRadicalBrief; [t] CSFopenRadicalBrief; [n] children/*[2]; [t] CSFcloseRadicalBrief"
+    ],
+    [
+      "Action",
+      "root-small-sbrief",
+      "[t] CSFindexRadicalSbrief; [t] CSFopenRadicalSbrief; [n] children/*[2]; [t] CSFcloseRadicalBrief"
+    ],
+    [
+      "Action",
+      "root",
+      "[n] children/*[1]; [t] \"次方根\"; [t] CSFopenRadicalVerbose; [n] children/*[2]; [t] CSFcloseRadicalVerbose"
+    ],
+    [
+      "Action",
+      "root-brief",
+      "[n] children/*[1]; [t] \"次方根\"; [t] CSFopenRadicalBrief; [n] children/*[2]; [t] CSFcloseRadicalBrief"
+    ],
+    [
+      "Action",
+      "root-sbrief",
+      "[n] children/*[1]; [t] \"次方根\"; [t] CSFopenRadicalSbrief; [n] children/*[2]; [t] CSFcloseRadicalBrief"
+    ],
+    [
+      "Action",
+      "integral",
+      "[n] children/*[1]; [t] \"下标\"; [n] children/*[2]; [t] \"上标\"; [n] children/*[3]; [t] \"基线\""
+    ],
+    [
+      "Action",
+      "integral-brief",
+      "[n] children/*[1]; [t] \"下\"; [n] children/*[2]; [t] \"上\"; [n] children/*[3]; [t] \"基线\""
+    ],
+    [
+      "Action",
+      "currency",
+      "[m] children/*[position()>1]; [n] children/*[1];"
+    ],
+    [
+      "Action",
+      "square",
+      "[n] children/*[1]; [t] \"平方\""
+    ],
+    [
+      "Action",
+      "cube",
+      "[n] children/*[1]; [t] \"立方\""
+    ],
+    [
+      "Action",
+      "quad",
+      "[n] children/*[1]; [t] \"四次方\""
+    ],
+    [
+      "Action",
+      "prime",
+      "[n] children/*[1]; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "counted-prime",
+      "[t] count(children/*) (grammar:numbers2alpha); [t] \"撇\""
+    ],
+    [
+      "Action",
+      "counted-prime-multichar",
+      "[t] string-length(text()) (grammar:numbers2alpha); [t] \"撇\""
+    ],
+    [
+      "Action",
+      "overscore",
+      "[n] children/*[1]; [t] \"上方\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "overscore-brief",
+      "[n] children/*[1]; [t] \"上\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "double-overscore",
+      "[n] children/*[1]; [t] \"上方\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "double-overscore-brief",
+      "[n] children/*[1]; [t] \"上\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "underscore",
+      "[n] children/*[1]; [t] \"下方\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "underscore-brief",
+      "[n] children/*[1]; [t] \"下\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "double-underscore",
+      "[n] children/*[1]; [t] \"下方\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "double-underscore-brief",
+      "[n] children/*[1]; [t] \"下\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "overbar",
+      "[n] children/*[1]; [t] \"上横线\""
+    ],
+    [
+      "Action",
+      "underbar",
+      "[n] children/*[1]; [t] \"下横线\""
+    ],
+    [
+      "Action",
+      "overtilde",
+      "[n] children/*[1]; [t] \"上波浪线\""
+    ],
+    [
+      "Action",
+      "undertilde",
+      "[n] children/*[1]; [t] \"下波浪线\""
+    ],
+    [
+      "Action",
+      "matrix",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的\"; [t] \"矩阵开始\"; [m] children/* (ctxtFunc:CTFwordCounter, context:\"行\"); [t] \"矩阵结束\""
+    ],
+    [
+      "Action",
+      "matrix-sbrief",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的\"; [t] \"矩阵\"; [m] children/* (ctxtFunc:CTFwordCounter, context:\"行\"); [t] \"矩阵结束\""
+    ],
+    [
+      "Action",
+      "matrix-row",
+      "[m] children/* (ctxtFunc:CTFwordCounter,context:\"列\", pause:200)"
+    ],
+    [
+      "Action",
+      "row-with-label",
+      "[t] \"标签开始\"; [n] content/*[1]; [t] \"标签结束\" (pause:200); [m] children/* (ctxtFunc:CTFwordCounter, context:\"列\")"
+    ],
+    [
+      "Action",
+      "row-with-label-brief",
+      "[t] \"标签\"; [n] content/*[1]; [m] children/* (ctxtFunc:CTFwordCounter, context:\"列\")"
+    ],
+    [
+      "Action",
+      "row-with-text-label",
+      "[t] \"标签\"; [t] CSFRemoveParens; [m] children/* (ctxtFunc:CTFwordCounter, context:\"列\")"
+    ],
+    [
+      "Action",
+      "empty-row",
+      "[t] \"空位\""
+    ],
+    [
+      "Action",
+      "empty-cell",
+      "[t] \"空位\" (pause:300)"
+    ],
+    [
+      "Action",
+      "determinant",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的\"; [t] \"行列式开始\"; [m] children/* (ctxtFunc:CTFwordCounter, context:\"行\"); [t] \"行列式结束\""
+    ],
+    [
+      "Action",
+      "determinant-sbrief",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的\"; [t] \"行列式\"; [m] children/* (ctxtFunc:CTFwordCounter, context:\"行\"); [t] \"行列式结束\""
+    ],
+    [
+      "Action",
+      "determinant-simple",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的\"; [t] \"行列式开始\"; [m] children/* (ctxtFunc:CTFwordCounter, context:\"行\"); [t] \"行列式结束\""
+    ],
+    [
+      "Action",
+      "determinant-simple-sbrief",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的\"; [t] \"行列式\"; [m] children/* (ctxtFunc:CTFwordCounter, context:\"行\", grammar:simpleDet); [t] \"行列式结束\""
+    ],
+    [
+      "Action",
+      "layout",
+      "[t] \"布局开始\"; [m] children/* (ctxtFunc:CTFwordCounter, context:\"行\"); [t] \"布局结束\""
+    ],
+    [
+      "Action",
+      "layout-sbrief",
+      "[t] \"布局\"; [m] children/* (ctxtFunc:CTFwordCounter, context:\"行\"); [t] \"布局结束\""
+    ],
+    [
+      "Action",
+      "binomial",
+      "[t] \"组合开始\"; [n] children/*[1]/children/*[1]; [t] \"选\"; [n] children/*[2]/children/*[1]; [t] \"组合结束\""
+    ],
+    [
+      "Action",
+      "binomial-sbrief",
+      "[t] \"组合数\"; [n] children/*[1]/children/*[1]; [t] \"选\"; [n] children/*[2]/children/*[1]; [t] \"组合结束\""
+    ],
+    [
+      "Action",
+      "cases",
+      "[t] \"布局开始\"; [t] \"放大的\"; [n] content/*[1]; [m] children/* (ctxtFunc:CTFwordCounter, context:\"行\"); [t] \"布局结束\""
+    ],
+    [
+      "Action",
+      "cases-sbrief",
+      "[t] \"布局\"; [t] \"放大\"; [n] content/*[1]; [m] children/* (ctxtFunc:CTFwordCounter, context:\"行\"); [t] \"布局结束\""
+    ],
+    [
+      "Action",
+      "line-with-label",
+      "[t] \"标签开始\"; [n] content/*[1]; [t] \"标签结束\" (pause:200); [m] children/*"
+    ],
+    [
+      "Action",
+      "line-with-label-brief",
+      "[t] \"标签\"; [n] content/*[1] (pause:200); [m] children/*"
+    ],
+    [
+      "Action",
+      "line-with-text-label",
+      "[t] \"标签\"; [t] CSFRemoveParens; [m] children/*"
+    ],
+    [
+      "Action",
+      "empty-line",
+      "[t] \"空位\""
+    ],
+    [
+      "Action",
+      "empty-line-with-label",
+      "[t] \"标签开始\"; [n] content/*[1]; [t] \"标签结束\" (pause:200); [t] \"空位\""
+    ],
+    [
+      "Action",
+      "empty-line-with-label-brief",
+      "[t] \"标签\"; [n] content/*[1] (pause:200); [t] \"空位\""
+    ],
+    [
+      "Action",
+      "enclose",
+      "[t] \"围框开始\"; [t] @role (grammar:localEnclose); [n] children/*[1]; [t] \"围框结束\""
+    ],
+    [
+      "Action",
+      "leftbar",
+      "[t] \"竖线\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "rightbar",
+      "[n] children/*[1]; [t] \"竖线\""
+    ],
+    [
+      "Action",
+      "crossout",
+      "[t] \"消去开始\"; [n] children/*[1]; [t] \"消去结束\""
+    ],
+    [
+      "Action",
+      "cancel",
+      "[t] \"消去\"; [n] children/*[1]/children/*[1]; [n] children/*[2]; [t] \"消去结束\""
+    ],
+    [
+      "Action",
+      "cancel-reverse",
+      "[t] \"消去\"; [n] children/*[2]/children/*[1]; [n] children/*[1]; [t] \"消去结束\""
+    ],
+    [
+      "Action",
+      "multi-inference",
+      "[t] \"推理规则\"; [m] content/*; [t] \"结论是\"; [n] children/*[1]; [t] \"且前提为\"; [t] count(children/*[2]/children/*); [t] \"个\""
+    ],
+    [
+      "Action",
+      "inference",
+      "[t] \"推理规则\"; [m] content/*; [t] \"结论是\"; [n] children/*[1]; [t] \"且前提为\"; [t] count(children/*[2]/children/*); [t] \"个\""
+    ],
+    [
+      "Action",
+      "premise",
+      "[m] children/* (ctxtFunc:CTFwordCounter,context:\"前提\");"
+    ],
+    [
+      "Action",
+      "conclusion",
+      "[n] children/*[1]"
+    ],
+    [
+      "Action",
+      "label",
+      "[t] \"标签\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "axiom",
+      "[t] \"公理\"; [m] children/*[1]"
+    ],
+    [
+      "Action",
+      "empty-axiom",
+      "[t] \"空公理\""
+    ],
+    [
+      "Action",
+      "line-segment",
+      "[t] \"线段\"; [n] children/*[1]/children/*[1]; [n] children/*[1]/children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "equality",
+      "[n] children/*[1]; [n] content/*[1]; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "line-segment",
+      "[t] \"线段\"; [n] children/*[1]/children/*[1]; [n] children/*[1]/children/*[2] (pause:short)"
+    ]
+  ]
+}
