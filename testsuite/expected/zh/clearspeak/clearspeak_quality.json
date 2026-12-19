@@ -37,6 +37,11 @@
       "test": true,
       "input": "<mrow><mi>a</mi><mo>∣</mo><mi>b</mi></mrow>",
       "expected": "a 整除 b"
+    },
+    "Underline": {
+      "test": true,
+      "input": "<mrow><munder accentunder=\"true\"><mi>x</mi><mo>‾</mo></munder></mrow>",
+      "expected": "x 下方带 上划线"
     }
   }
 }
