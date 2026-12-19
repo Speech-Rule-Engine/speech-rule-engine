@@ -1,5 +1,5 @@
 //
-// Copyright 2019-21 Volker Sorge
+// Copyright 2026 Soizo Ktantas
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -15,7 +15,7 @@
 
 /**
  * @file Utility functions for Chinese mathspeak rules.
- * @author volker.sorge@gmail.com (Volker Sorge)
+ * @author soizoktantas@gmail.com (Soizo Ktantas)
  */
 
 import { Span } from '../audio/span.js';

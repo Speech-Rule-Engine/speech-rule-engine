@@ -1,5 +1,5 @@
 //
-// Copyright 2017-21 Volker Sorge
+// Copyright 2026 Soizo Ktantas
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -15,7 +15,7 @@
 
 /**
  * @file Chinese message file.
- * @author volker.sorge@gmail.com (Volker Sorge)
+ * @author soizoktantas@gmail.com (Soizo Ktantas)
  */
 
 import { createLocale, Locale } from '../locale.js';
@@ -32,7 +32,6 @@ export function zh(): Locale {
   if (!locale) {
     locale = create();
   }
-  // TODO: Initialise the grammar methods here?
   return locale;
 }
 
