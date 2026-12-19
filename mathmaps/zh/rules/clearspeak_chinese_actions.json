@@ -52,12 +52,12 @@
     [
       "Action",
       "vbar-divides",
-      "[n] children/*[1]; [n] children/*[3]; [t] \"的约数\""
+      "[n] children/*[1]; [t] \"整除\"; [n] children/*[3]"
     ],
     [
       "Action",
       "vbar-always-divides",
-      "[n] children/*[1]; [n] children/*[3]; [t] \"的约数\""
+      "[n] children/*[1]; [t] \"整除\"; [n] children/*[3]"
     ],
     [
       "Action",
@@ -1322,27 +1322,27 @@
     [
       "Action",
       "simple-relseq",
-      "[n] children/*[1]; [n] children/*[2]; [t] \"相比\"; [n] content/*[1]"
+      "[n] children/*[1]; [n] content/*[1]; [n] children/*[2]"
     ],
     [
       "Action",
       "simple-member-set",
-      "[n] children/*[1]; [n] children/*[2]; [t] \"为该集合的元素\""
+      "[n] children/*[1]; [t] \"属于\"; [n] children/*[2]"
     ],
     [
       "Action",
       "simple-set-member",
-      "[n] children/*[1]; [n] children/*[2]; [t] \"含有元素\""
+      "[n] children/*[1]; [t] \"含有元素\"; [n] children/*[2]"
     ],
     [
       "Action",
       "simple-not-member-set",
-      "[n] children/*[1]; [n] children/*[2]; [t] \"不为该集合的元素\""
+      "[n] children/*[1]; [t] \"不属于\"; [n] children/*[2]"
     ],
     [
       "Action",
       "simple-not-set-member",
-      "[n] children/*[1]; [n] children/*[2]; [t] \"不含有元素\""
+      "[n] children/*[1]; [t] \"不含有元素\"; [n] children/*[2]"
     ],
     [
       "Action",
@@ -1413,6 +1413,21 @@
       "Action",
       "enclose-end",
       "[t] \"用\"; [t] @role (grammar:localEnclose); [t] \"围起来\"; [n] children/*[1]; [t] \"围框结束\""
+    ],
+    [
+      "Action",
+      "ceiling",
+      "[t] \"上取整\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "floor",
+      "[t] \"下取整\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "integral-novar",
+      "[n] children/*[1]; [n] children/*[2] (pause:short)"
     ]
   ]
 }
