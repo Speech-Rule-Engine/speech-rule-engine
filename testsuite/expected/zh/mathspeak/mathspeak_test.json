@@ -1,0 +1,44 @@
+{
+  "locale": "zh",
+  "factory": "speech",
+  "domain": "mathspeak",
+  "information": "Chinese Mathspeak tests (lightweight core).",
+  "tests": {
+    "Pi_default": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mi>π</mi><mo>≈</mo><mn>3.14159</mn></mrow>",
+      "expected": "派 近乎等于 3.14159"
+    },
+    "Frac_default": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow>",
+      "expected": "2 分之 1"
+    },
+    "Sqrt_default": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><msqrt><mi>x</mi></msqrt></mrow>",
+      "expected": "根号开始 x 根号结束"
+    },
+    "Sup_default": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><msup><mi>x</mi><mn>2</mn></msup></mrow>",
+      "expected": "x 平方"
+    },
+    "Sin_default": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mi>sin</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow>",
+      "expected": "正弦 左圆括号 x 右圆括号"
+    },
+    "Alpha_default": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mi>α</mi></mrow>",
+      "expected": "阿尔法"
+    }
+  }
+}

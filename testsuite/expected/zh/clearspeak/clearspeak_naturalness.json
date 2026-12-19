@@ -1,0 +1,42 @@
+{
+  "locale": "zh",
+  "factory": "clearspeak",
+  "information": "Chinese Clearspeak naturalness regression (limit word order, function application, inverse).",
+  "tests": {
+    "SumLimits": {
+      "test": true,
+      "input": "<mrow><munderover><mo>∑</mo><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><mi>∞</mi></munderover><mi>n</mi></mrow>",
+      "expected": "从 n 等于 1 到 无穷 的 求和, n"
+    },
+    "Basel": {
+      "test": true,
+      "input": "<mrow><munderover><mo>∑</mo><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><mi>∞</mi></munderover><mfrac><mn>1</mn><msup><mi>n</mi><mn>2</mn></msup></mfrac><mo>=</mo><mfrac><msup><mi>π</mi><mn>2</mn></msup><mn>6</mn></mfrac></mrow>",
+      "expected": "从 n 等于 1 到 无穷 的 求和, 分母为 n 平方, 分子为 1, 的分数, 等于, 分母为 6, 分子为 派 平方, 的分数"
+    },
+    "IntegralLimits": {
+      "test": true,
+      "input": "<mrow><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mi>x</mi><mo>d</mo><mi>x</mi></mrow>",
+      "expected": "从 0 到 1 的 积分, x, 常规 d, x"
+    },
+    "LimCondition": {
+      "test": true,
+      "input": "<mrow><munder><mi>lim</mi><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></munder><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow>",
+      "expected": "当 x 右箭头 0 时的 极限, f x"
+    },
+    "FuncAppl": {
+      "test": true,
+      "input": "<mrow><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow>",
+      "expected": "f x"
+    },
+    "InverseSin": {
+      "test": true,
+      "input": "<mrow><msup><mi>sin</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>(</mo><mi>x</mi><mo>)</mo></mrow>",
+      "expected": "正弦 的反函数 x"
+    },
+    "PowerTen": {
+      "test": true,
+      "input": "<msup><mi>x</mi><mn>10</mn></msup>",
+      "expected": "x 的 10 次方"
+    }
+  }
+}
