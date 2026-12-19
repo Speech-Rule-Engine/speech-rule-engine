@@ -1,0 +1,397 @@
+{
+  "locale": "zh",
+  "modality": "summary",
+  "kind": "actions",
+  "rules": [
+    [
+      "Action",
+      "abstr-identifier-long",
+      "[t] \"长标识符\""
+    ],
+    [
+      "Action",
+      "abstr-identifier",
+      "[t] \"标识符\""
+    ],
+    [
+      "Action",
+      "abstr-number-long",
+      "[t] \"长数\""
+    ],
+    [
+      "Action",
+      "abstr-number",
+      "[t] \"数\""
+    ],
+    [
+      "Action",
+      "abstr-mixed-number-long",
+      "[t] \"长带分数\""
+    ],
+    [
+      "Action",
+      "abstr-mixed-number",
+      "[t] \"带分数\""
+    ],
+    [
+      "Action",
+      "abstr-text",
+      "[t] \"文本\""
+    ],
+    [
+      "Action",
+      "abstr-function",
+      "[t] \"函数\""
+    ],
+    [
+      "Action",
+      "abstr-function-brief",
+      "[t] \"函数\""
+    ],
+    [
+      "Action",
+      "abstr-lim",
+      "[t] \"极限\""
+    ],
+    [
+      "Action",
+      "abstr-lim-brief",
+      "[t] \"极限\""
+    ],
+    [
+      "Action",
+      "abstr-fraction",
+      "[t] \"分数\""
+    ],
+    [
+      "Action",
+      "abstr-fraction-brief",
+      "[t] \"分数\""
+    ],
+    [
+      "Action",
+      "abstr-continued-fraction",
+      "[t] \"连分数\""
+    ],
+    [
+      "Action",
+      "abstr-continued-fraction-brief",
+      "[t] \"连分数\""
+    ],
+    [
+      "Action",
+      "abstr-sqrt",
+      "[t] \"根号\""
+    ],
+    [
+      "Action",
+      "abstr-sqrt-nested",
+      "[t] \"嵌套根号\""
+    ],
+    [
+      "Action",
+      "abstr-root-end",
+      "[n] children/*[1] (engine:modality=speech); [t] \"次方根结束\""
+    ],
+    [
+      "Action",
+      "abstr-root",
+      "[n] children/*[1] (engine:modality=speech); [t] \"次方根\""
+    ],
+    [
+      "Action",
+      "abstr-root-brief",
+      "[t] \"根号\""
+    ],
+    [
+      "Action",
+      "abstr-root-nested-end",
+      "[n] children/*[1] (engine:modality=speech); [t] \"嵌套次方根结束\""
+    ],
+    [
+      "Action",
+      "abstr-root-nested",
+      "[n] children/*[1] (engine:modality=speech); [t] \"嵌套次方根\""
+    ],
+    [
+      "Action",
+      "abstr-root-nested-brief",
+      "[t] \"嵌套根号\""
+    ],
+    [
+      "Action",
+      "abstr-simple-root-end",
+      "[t] CSFindexRadicalVerbose; [t] \"根号\""
+    ],
+    [
+      "Action",
+      "abstr-simple-root",
+      "[t] CSFindexRadicalSbrief; [t] \"根号\""
+    ],
+    [
+      "Action",
+      "abstr-simple-root-brief",
+      "[t] \"根号\""
+    ],
+    [
+      "Action",
+      "abstr-simple-root-nested-end",
+      "[t] CSFindexRadicalVerbose; [t] \"嵌套根号\""
+    ],
+    [
+      "Action",
+      "abstr-simple-root-nested",
+      "[t] CSFindexRadicalSbrief; [t] \"嵌套根号\""
+    ],
+    [
+      "Action",
+      "abstr-simple-root-nested-brief",
+      "[t] \"嵌套根号\""
+    ],
+    [
+      "Action",
+      "abstr-superscript",
+      "[t] \"幂\""
+    ],
+    [
+      "Action",
+      "abstr-subscript",
+      "[t] \"下标\""
+    ],
+    [
+      "Action",
+      "abstr-subsup",
+      "[t] \"带下标的幂\""
+    ],
+    [
+      "Action",
+      "abstr-infixop",
+      "[t] \"含\"; [t] CSFordinalConversion; [t] \"个元素的\"; [t] @role (grammar:localRole)"
+    ],
+    [
+      "Action",
+      "abstr-infixop-var",
+      "[t] \"含多个元素的\"; [t] @role (grammar:localRole)"
+    ],
+    [
+      "Action",
+      "abstr-infixop-brief",
+      "[t] @role (grammar:localRole)"
+    ],
+    [
+      "Action",
+      "abstr-addition",
+      "[t] \"含\"; [t] CSFordinalConversion; [t] \"项的加法\""
+    ],
+    [
+      "Action",
+      "abstr-addition-brief",
+      "[t] \"和\""
+    ],
+    [
+      "Action",
+      "abstr-addition-var",
+      "[t] \"含多项的加法\""
+    ],
+    [
+      "Action",
+      "abstr-subtraction",
+      "[t] \"含\"; [t] CSFordinalConversion; [t] \"项的减法\""
+    ],
+    [
+      "Action",
+      "abstr-subtraction-brief",
+      "[t] \"差\""
+    ],
+    [
+      "Action",
+      "abstr-subtraction-var",
+      "[t] \"含多项的减法\""
+    ],
+    [
+      "Action",
+      "abstr-multiplication",
+      "[t] \"含\"; [t] CSFordinalConversion; [t] \"个因子的乘法\""
+    ],
+    [
+      "Action",
+      "abstr-multiplication-brief",
+      "[t] \"积\""
+    ],
+    [
+      "Action",
+      "abstr-multiplication-var",
+      "[t] \"含多个因子的乘法\""
+    ],
+    [
+      "Action",
+      "abstr-vector",
+      "[t] count(./children/*); [t] \"维向量\""
+    ],
+    [
+      "Action",
+      "abstr-vector-brief",
+      "[t] \"向量\""
+    ],
+    [
+      "Action",
+      "abstr-vector-var",
+      "[t] \"n维向量\""
+    ],
+    [
+      "Action",
+      "abstr-binomial",
+      "[t] \"二项式\""
+    ],
+    [
+      "Action",
+      "abstr-determinant",
+      "[t] count(./children/*); [t] \"维行列式\""
+    ],
+    [
+      "Action",
+      "abstr-determinant-brief",
+      "[t] \"行列式\""
+    ],
+    [
+      "Action",
+      "abstr-determinant-var",
+      "[t] \"n维行列式\""
+    ],
+    [
+      "Action",
+      "abstr-squarematrix",
+      "[t] count(./children/*); [t] \"维方阵\""
+    ],
+    [
+      "Action",
+      "abstr-squarematrix-brief",
+      "[t] \"方阵\""
+    ],
+    [
+      "Action",
+      "abstr-rowvector",
+      "[t] count(./children/row/children/*); [t] \"维行向量\""
+    ],
+    [
+      "Action",
+      "abstr-rowvector-brief",
+      "[t] \"行向量\""
+    ],
+    [
+      "Action",
+      "abstr-rowvector-var",
+      "[t] \"n维行向量\""
+    ],
+    [
+      "Action",
+      "abstr-matrix",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\""
+    ],
+    [
+      "Action",
+      "abstr-matrix-brief",
+      "[t] \"矩阵\""
+    ],
+    [
+      "Action",
+      "abstr-matrix-var",
+      "[t] \"n行m列的矩阵\""
+    ],
+    [
+      "Action",
+      "abstr-cases",
+      "[t] \"含\"; [t] CSFordinalConversion; [t] \"段的条件\""
+    ],
+    [
+      "Action",
+      "abstr-cases-brief",
+      "[t] \"分段函数\""
+    ],
+    [
+      "Action",
+      "abstr-cases-var",
+      "[t] \"含不确定段数的条件\""
+    ],
+    [
+      "Action",
+      "abstr-punctuated",
+      "[t] CSFlistOrdinalConversion; [t] \"个元素由\"; [n] content/*[1]; [t] \"分隔的\"; [t] \"列表\""
+    ],
+    [
+      "Action",
+      "abstr-punctuated-brief",
+      "[n] content/*[1]; [t] \"分隔的列表\""
+    ],
+    [
+      "Action",
+      "abstr-punctuated-var",
+      "[t] \"多个元素由\"; [n] content/*[1]; [t] \"分隔的列表\""
+    ],
+    [
+      "Action",
+      "abstr-bigop",
+      "[n] content/*[1]"
+    ],
+    [
+      "Action",
+      "abstr-integral",
+      "[t] \"积分\""
+    ],
+    [
+      "Action",
+      "abstr-relation",
+      "[t] @role (grammar:localRole)"
+    ],
+    [
+      "Action",
+      "abstr-relation-seq",
+      "[t] CSFdecreasedOrdinalConversion; [t] \"个连续的\"; [t] @role (grammar:localRole)"
+    ],
+    [
+      "Action",
+      "abstr-relation-seq-brief",
+      "[t] \"连续的\"; [t] @role (grammar:localRole)"
+    ],
+    [
+      "Action",
+      "abstr-relation-var",
+      "[t] \"多个连续的\"; [t] @role (grammar:localRole)"
+    ],
+    [
+      "Action",
+      "abstr-multirel",
+      "[t] CSFdecreasedOrdinalConversion; [t] \"个连续的关系式\""
+    ],
+    [
+      "Action",
+      "abstr-multirel-brief",
+      "[t] \"连续的关系式\""
+    ],
+    [
+      "Action",
+      "abstr-multirel-var",
+      "[t] \"多个连续的关系式\""
+    ],
+    [
+      "Action",
+      "abstr-table",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列组成的表\""
+    ],
+    [
+      "Action",
+      "abstr-line",
+      "[t] \"中的\"; [t] @role (grammar:localRole)"
+    ],
+    [
+      "Action",
+      "abstr-row",
+      "[t] \"中的\"; [t] count(children/*); [t] \"列的\"; [t] @role (grammar:localRole); [t] count(preceding-sibling::..)"
+    ],
+    [
+      "Action",
+      "abstr-cell",
+      "[t] \"中的\"; [t] @role (grammar:localRole)"
+    ]
+  ]
+}

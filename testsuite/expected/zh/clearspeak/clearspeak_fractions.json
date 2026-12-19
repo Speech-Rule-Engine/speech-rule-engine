@@ -1,0 +1,37 @@
+{
+  "locale": "zh",
+  "factory": "clearspeak",
+  "information": "Chinese Clearspeak Fractions tests (lightweight core).",
+  "tests": {
+    "Frac001": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow>",
+      "expected": "2 分之 1"
+    },
+    "Frac002": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mfrac><mn>12</mn><mn>32</mn></mfrac></mrow>",
+      "expected": "32 分之 12"
+    },
+    "Frac002a": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mfrac><mi>x</mi><mi>y</mi></mfrac></mrow>",
+      "expected": "y 分之 x"
+    },
+    "Frac003": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mfrac><mrow><mn>2</mn><mo>+</mo><mn>3</mn></mrow><mn>13</mn></mfrac></mrow>",
+      "expected": "分母为 13, 分子为 2 加号 3, 的分数"
+    },
+    "FracMixed": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mn>2</mn><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow>",
+      "expected": "2 又 2 分之 1"
+    }
+  }
+}

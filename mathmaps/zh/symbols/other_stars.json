@@ -1,0 +1,472 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "十进制指数符号"
+      }
+    },
+    "key": "23E8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑星"
+      }
+    },
+    "key": "2605"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白星"
+      }
+    },
+    "key": "2606"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白圈",
+        "alternative": "中号白圈"
+      }
+    },
+    "key": "26AA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑圈",
+        "alternative": "中号黑圈"
+      }
+    },
+    "key": "26AB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白色对勾",
+        "alternative": "白色粗对勾"
+      }
+    },
+    "key": "2705"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "对勾"
+      }
+    },
+    "key": "2713"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗对勾"
+      }
+    },
+    "key": "2714"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "乘号叉"
+      }
+    },
+    "key": "2715"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗乘号叉"
+      }
+    },
+    "key": "2716"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "投票叉号"
+      }
+    },
+    "key": "2717"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗投票叉号"
+      }
+    },
+    "key": "2718"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心十字"
+      }
+    },
+    "key": "271B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗空心十字"
+      }
+    },
+    "key": "271C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "马耳他十字"
+      }
+    },
+    "key": "2720"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大卫之星"
+      }
+    },
+    "key": "2721"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四水滴辐星号"
+      }
+    },
+    "key": "2722"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四气球辐星号"
+      }
+    },
+    "key": "2723"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗四气球辐星号"
+      }
+    },
+    "key": "2724"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四梅花辐星号"
+      }
+    },
+    "key": "2725"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑四芒星"
+      }
+    },
+    "key": "2726"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白四芒星"
+      }
+    },
+    "key": "2727"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "闪烁"
+      }
+    },
+    "key": "2728"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "应力轮廓白星"
+      }
+    },
+    "key": "2729"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈白星"
+      }
+    },
+    "key": "272A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心黑星"
+      }
+    },
+    "key": "272B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑心白星"
+      }
+    },
+    "key": "272C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "轮廓黑星"
+      }
+    },
+    "key": "272D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗轮廓黑星"
+      }
+    },
+    "key": "272E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "风车星"
+      }
+    },
+    "key": "272F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带阴影白星"
+      }
+    },
+    "key": "2730"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗星号"
+      }
+    },
+    "key": "2731"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心星号"
+      }
+    },
+    "key": "2732"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "八辐星号"
+      }
+    },
+    "key": "2733"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "八芒黑星"
+      }
+    },
+    "key": "2734"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "八芒风车星"
+      }
+    },
+    "key": "2735"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "六芒黑星"
+      }
+    },
+    "key": "2736"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "十二芒黑星"
+      }
+    },
+    "key": "2739"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "十六芒星号"
+      }
+    },
+    "key": "273A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "水滴辐星号"
+      }
+    },
+    "key": "273B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心水滴辐星号"
+      }
+    },
+    "key": "273C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗水滴辐星号"
+      }
+    },
+    "key": "273D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "六瓣黑白小花"
+      }
+    },
+    "key": "273E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑小花"
+      }
+    },
+    "key": "273F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白小花"
+      }
+    },
+    "key": "2740"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "八瓣轮廓黑小花"
+      }
+    },
+    "key": "2741"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈空心八芒星"
+      }
+    },
+    "key": "2742"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗水滴辐风车星号"
+      }
+    },
+    "key": "2743"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "雪花"
+      }
+    },
+    "key": "2744"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "紧三叶雪花"
+      }
+    },
+    "key": "2745"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗V形雪花"
+      }
+    },
+    "key": "2746"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "闪光"
+      }
+    },
+    "key": "2747"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗闪光"
+      }
+    },
+    "key": "2748"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "气球辐星号"
+      }
+    },
+    "key": "2749"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "八水滴辐螺旋桨星号"
+      }
+    },
+    "key": "274A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗八水滴辐螺旋桨星号"
+      }
+    },
+    "key": "274B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "叉号"
+      }
+    },
+    "key": "274C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带阴影白圈"
+      }
+    },
+    "key": "274D"
+  }
+]

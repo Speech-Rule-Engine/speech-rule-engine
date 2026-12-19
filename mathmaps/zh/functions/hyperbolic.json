@@ -1,0 +1,155 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "Hyperbolic",
+    "mappings": {
+      "default": {
+        "default": "双曲余弦"
+      }
+    },
+    "key": "cosh",
+    "names": [
+      "cosh"
+    ]
+  },
+  {
+    "category": "Hyperbolic",
+    "mappings": {
+      "default": {
+        "default": "双曲余切"
+      }
+    },
+    "key": "coth",
+    "names": [
+      "coth"
+    ]
+  },
+  {
+    "category": "Hyperbolic",
+    "mappings": {
+      "default": {
+        "default": "双曲余割"
+      }
+    },
+    "key": "csch",
+    "names": [
+      "csch"
+    ]
+  },
+  {
+    "category": "Hyperbolic",
+    "mappings": {
+      "default": {
+        "default": "双曲正割"
+      }
+    },
+    "key": "sech",
+    "names": [
+      "sech"
+    ]
+  },
+  {
+    "category": "Hyperbolic",
+    "mappings": {
+      "default": {
+        "default": "双曲正弦"
+      }
+    },
+    "key": "sinh",
+    "names": [
+      "sinh"
+    ]
+  },
+  {
+    "category": "Hyperbolic",
+    "mappings": {
+      "default": {
+        "default": "双曲正切"
+      }
+    },
+    "key": "tanh",
+    "names": [
+      "tanh"
+    ]
+  },
+  {
+    "category": "Area",
+    "mappings": {
+      "default": {
+        "default": "反双曲余弦"
+      }
+    },
+    "key": "arcosh",
+    "names": [
+      "arcosh",
+      "arccosh"
+    ]
+  },
+  {
+    "category": "Area",
+    "mappings": {
+      "default": {
+        "default": "反双曲余切"
+      }
+    },
+    "key": "arcoth",
+    "names": [
+      "arcoth",
+      "arccoth"
+    ]
+  },
+  {
+    "category": "Area",
+    "mappings": {
+      "default": {
+        "default": "反双曲余割"
+      }
+    },
+    "key": "arcsch",
+    "names": [
+      "arcsch",
+      "arccsch"
+    ]
+  },
+  {
+    "category": "Area",
+    "mappings": {
+      "default": {
+        "default": "反双曲正割"
+      }
+    },
+    "key": "arsech",
+    "names": [
+      "arsech",
+      "arcsech"
+    ]
+  },
+  {
+    "category": "Area",
+    "mappings": {
+      "default": {
+        "default": "反双曲正弦"
+      }
+    },
+    "key": "arsinh",
+    "names": [
+      "arsinh",
+      "arcsinh"
+    ]
+  },
+  {
+    "category": "Area",
+    "mappings": {
+      "default": {
+        "default": "反双曲正切"
+      }
+    },
+    "key": "artanh",
+    "names": [
+      "artanh",
+      "arctanh"
+    ]
+  }
+]

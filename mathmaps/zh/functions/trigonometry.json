@@ -1,0 +1,169 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "Trigonometric",
+    "mappings": {
+      "default": {
+        "default": "余弦"
+      }
+    },
+    "key": "cos",
+    "names": [
+      "cos",
+      "cosine"
+    ]
+  },
+  {
+    "category": "Trigonometric",
+    "mappings": {
+      "default": {
+        "default": "余切"
+      }
+    },
+    "key": "cot",
+    "names": [
+      "cot"
+    ]
+  },
+  {
+    "category": "Trigonometric",
+    "mappings": {
+      "default": {
+        "default": "余割"
+      }
+    },
+    "key": "csc",
+    "names": [
+      "csc"
+    ]
+  },
+  {
+    "category": "Trigonometric",
+    "mappings": {
+      "default": {
+        "default": "正割"
+      }
+    },
+    "key": "sec",
+    "names": [
+      "sec"
+    ]
+  },
+  {
+    "category": "Trigonometric",
+    "mappings": {
+      "default": {
+        "default": "正弦"
+      }
+    },
+    "key": "sin",
+    "names": [
+      "sin",
+      "sine"
+    ]
+  },
+  {
+    "category": "Trigonometric",
+    "mappings": {
+      "default": {
+        "default": "正切"
+      }
+    },
+    "key": "tan",
+    "names": [
+      "tan"
+    ]
+  },
+  {
+    "category": "Cyclometric",
+    "mappings": {
+      "default": {
+        "default": "反余弦"
+      },
+      "clearspeak": {
+        "Trig_TrigInverse": "余弦反函数"
+      }
+    },
+    "key": "arccos",
+    "names": [
+      "arccos"
+    ]
+  },
+  {
+    "category": "Cyclometric",
+    "mappings": {
+      "default": {
+        "default": "反余切"
+      },
+      "clearspeak": {
+        "Trig_TrigInverse": "余切反函数"
+      }
+    },
+    "key": "arccot",
+    "names": [
+      "arccot"
+    ]
+  },
+  {
+    "category": "Cyclometric",
+    "mappings": {
+      "default": {
+        "default": "反余割"
+      },
+      "clearspeak": {
+        "Trig_TrigInverse": "余割反函数"
+      }
+    },
+    "key": "arccsc",
+    "names": [
+      "arccsc"
+    ]
+  },
+  {
+    "category": "Cyclometric",
+    "mappings": {
+      "default": {
+        "default": "反正割"
+      },
+      "clearspeak": {
+        "Trig_TrigInverse": "正割反函数"
+      }
+    },
+    "key": "arcsec",
+    "names": [
+      "arcsec"
+    ]
+  },
+  {
+    "category": "Cyclometric",
+    "mappings": {
+      "default": {
+        "default": "反正弦"
+      },
+      "clearspeak": {
+        "Trig_TrigInverse": "正弦反函数"
+      }
+    },
+    "key": "arcsin",
+    "names": [
+      "arcsin"
+    ]
+  },
+  {
+    "category": "Cyclometric",
+    "mappings": {
+      "default": {
+        "default": "反正切"
+      },
+      "clearspeak": {
+        "Trig_TrigInverse": "正切反函数"
+      }
+    },
+    "key": "arctan",
+    "names": [
+      "arctan"
+    ]
+  }
+]

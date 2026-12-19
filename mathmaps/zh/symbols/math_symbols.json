@@ -1,0 +1,7154 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "感叹号"
+      }
+    },
+    "key": "0021"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "引号"
+      }
+    },
+    "key": "0022"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "井号",
+        "alternative": "哈希号"
+      },
+      "mathspeak": {
+        "brief": "井号",
+        "sbrief": "井号"
+      }
+    },
+    "key": "0023"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "美元符号"
+      }
+    },
+    "key": "0024"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "百分号"
+      }
+    },
+    "key": "0025"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "与号"
+      }
+    },
+    "key": "0026"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "撇"
+      }
+    },
+    "key": "0027"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "星号"
+      }
+    },
+    "key": "002A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号"
+      }
+    },
+    "key": "002B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逗号"
+      }
+    },
+    "key": "002C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "减号"
+      },
+      "mathspeak": {
+        "default": "连字符"
+      }
+    },
+    "key": "002D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "句号"
+      }
+    },
+    "key": "002E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜杠",
+        "alternative": "正斜杠"
+      },
+      "emacspeak": {
+        "default": "斜杠"
+      }
+    },
+    "key": "002F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "冒号"
+      }
+    },
+    "key": "003A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "分号"
+      }
+    },
+    "key": "003B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于"
+      },
+      "clearspeak": {
+        "default": "小于"
+      }
+    },
+    "key": "003C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于"
+      }
+    },
+    "key": "003D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于"
+      },
+      "clearspeak": {
+        "default": "大于"
+      }
+    },
+    "key": "003E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "问号"
+      }
+    },
+    "key": "003F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "艾特"
+      }
+    },
+    "key": "0040"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反斜杠"
+      }
+    },
+    "key": "005C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "尖角符"
+      },
+      "mathspeak": {
+        "default": "插入符"
+      }
+    },
+    "key": "005E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "横线",
+        "alternative": "下划线"
+      }
+    },
+    "key": "005F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "重音符"
+      },
+      "mathspeak": {
+        "default": "重音符"
+      }
+    },
+    "key": "0060"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖线"
+      }
+    },
+    "key": "007C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪号"
+      }
+    },
+    "key": "007E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "倒感叹号"
+      }
+    },
+    "key": "00A1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "美分符号"
+      }
+    },
+    "key": "00A2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "英镑符号"
+      }
+    },
+    "key": "00A3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "货币符号"
+      }
+    },
+    "key": "00A4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "日圆符号"
+      }
+    },
+    "key": "00A5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "断竖线"
+      }
+    },
+    "key": "00A6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "节号"
+      }
+    },
+    "key": "00A7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "两点"
+      }
+    },
+    "key": "00A8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "版权符号"
+      }
+    },
+    "key": "00A9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "阴性序数指示符"
+      }
+    },
+    "key": "00AA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左指双角引号"
+      }
+    },
+    "key": "00AB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "非"
+      }
+    },
+    "key": "00AC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "注册商标符号"
+      },
+      "mathspeak": {
+        "default": "注册商标"
+      },
+      "clearspeak": {
+        "default": "商标"
+      }
+    },
+    "key": "00AE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "横线"
+      }
+    },
+    "key": "00AF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "度"
+      },
+      "clearspeak": {
+        "default": "度"
+      }
+    },
+    "key": "00B0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正负号"
+      }
+    },
+    "key": "00B1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "锐音符"
+      }
+    },
+    "key": "00B4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "微"
+      }
+    },
+    "key": "00B5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "段落号"
+      }
+    },
+    "key": "00B6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "点乘"
+      },
+      "clearspeak": {
+        "default": "乘号"
+      }
+    },
+    "key": "00B7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "软音符"
+      }
+    },
+    "key": "00B8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "阳性序数指示符"
+      }
+    },
+    "key": "00BA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右指双角引号"
+      }
+    },
+    "key": "00BB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "倒问号"
+      }
+    },
+    "key": "00BF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "乘号"
+      },
+      "clearspeak": {
+        "MultsymbolX_By": "乘",
+        "MultsymbolX_Cross": "叉"
+      }
+    },
+    "key": "00D7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "除号"
+      }
+    },
+    "key": "00F7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "短音符"
+      }
+    },
+    "key": "02D8"
+  },
+  {
+    "key": "02B9",
+    "mappings": {
+      "default": {
+        "default": "撇"
+      }
+    }
+  },
+  {
+    "key": "02BA",
+    "mappings": {
+      "default": {
+        "default": "双撇"
+      }
+    }
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上点"
+      },
+      "mathspeak": {
+        "default": "点乘"
+      }
+    },
+    "key": "02D9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上小圈"
+      }
+    },
+    "key": "02DA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "奥格内克"
+      }
+    },
+    "key": "02DB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪号"
+      }
+    },
+    "key": "02DC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双锐音符"
+      }
+    },
+    "key": "02DD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "连字符"
+      }
+    },
+    "key": "2010"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不换行连字符"
+      }
+    },
+    "key": "2011"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "数字划线"
+      }
+    },
+    "key": "2012"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半角破折号"
+      }
+    },
+    "key": "2013"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角破折号"
+      }
+    },
+    "key": "2014"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "水平横线"
+      },
+      "mathspeak": {
+        "default": "引用破折号"
+      }
+    },
+    "key": "2015"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双竖线"
+      }
+    },
+    "key": "2016"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双下划线"
+      }
+    },
+    "key": "2017"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左单引号"
+      }
+    },
+    "key": "2018"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右单引号"
+      }
+    },
+    "key": "2019"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "低右单引号"
+      }
+    },
+    "key": "201A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左反转单引号"
+      }
+    },
+    "key": "201B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左双引号"
+      }
+    },
+    "key": "201C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右双引号"
+      }
+    },
+    "key": "201D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "低右双引号"
+      }
+    },
+    "key": "201E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左反转双引号"
+      }
+    },
+    "key": "201F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "剑号"
+      }
+    },
+    "key": "2020"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双剑号"
+      }
+    },
+    "key": "2021"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "项目符号"
+      }
+    },
+    "key": "2022"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三角项目符号"
+      }
+    },
+    "key": "2023"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "一点引线"
+      }
+    },
+    "key": "2024"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "两点引线"
+      }
+    },
+    "key": "2025"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "省略号"
+      },
+      "clearspeak": {
+        "default": "点点点"
+      }
+    },
+    "key": "2026"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "分音节点"
+      }
+    },
+    "key": "2027"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "千分号"
+      }
+    },
+    "key": "2030"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "万分号"
+      }
+    },
+    "key": "2031"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "撇"
+      }
+    },
+    "key": "2032"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双撇"
+      }
+    },
+    "key": "2033"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三撇"
+      }
+    },
+    "key": "2034"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反撇"
+      }
+    },
+    "key": "2035"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反双撇"
+      }
+    },
+    "key": "2036"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反三撇"
+      }
+    },
+    "key": "2037"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "插入符"
+      }
+    },
+    "key": "2038"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左指单角引号"
+      }
+    },
+    "key": "2039"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右指单角引号"
+      }
+    },
+    "key": "203A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "参考标记"
+      }
+    },
+    "key": "203B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双感叹号"
+      }
+    },
+    "key": "203C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "感叹疑问号"
+      }
+    },
+    "key": "203D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上划线"
+      },
+      "mathspeak": {
+        "default": "横线"
+      }
+    },
+    "key": "203E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下连线"
+      }
+    },
+    "key": "203F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上连线"
+      }
+    },
+    "key": "2040"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "插入点符号"
+      }
+    },
+    "key": "2041"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三星号"
+      }
+    },
+    "key": "2042"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "连字符项目符号"
+      }
+    },
+    "key": "2043"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "分数斜线"
+      }
+    },
+    "key": "2044"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双问号"
+      }
+    },
+    "key": "2047"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "问号感叹号"
+      }
+    },
+    "key": "2048"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "感叹问号"
+      }
+    },
+    "key": "2049"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反段落号"
+      }
+    },
+    "key": "204B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑左向项目符号"
+      }
+    },
+    "key": "204C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑右向项目符号"
+      }
+    },
+    "key": "204D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "低位星号"
+      }
+    },
+    "key": "204E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反分号"
+      }
+    },
+    "key": "204F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "连写符号"
+      }
+    },
+    "key": "2050"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双星号竖排"
+      }
+    },
+    "key": "2051"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "商业减号"
+      }
+    },
+    "key": "2052"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波形连字符"
+      }
+    },
+    "key": "2053"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "倒下连线"
+      }
+    },
+    "key": "2054"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "花形标点"
+      }
+    },
+    "key": "2055"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三点标点"
+      }
+    },
+    "key": "2056"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四撇"
+      }
+    },
+    "key": "2057"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四点标点"
+      }
+    },
+    "key": "2058"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "五点标点"
+      }
+    },
+    "key": "2059"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "两点标点"
+      }
+    },
+    "key": "205A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四点标记"
+      }
+    },
+    "key": "205B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "点十字"
+      }
+    },
+    "key": "205C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖三点"
+      }
+    },
+    "key": "205D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖四点"
+      }
+    },
+    "key": "205E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上标加号"
+      }
+    },
+    "key": "207A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上标减号"
+      }
+    },
+    "key": "207B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上标等号"
+      }
+    },
+    "key": "207C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上标左括号"
+      }
+    },
+    "key": "207D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上标右括号"
+      }
+    },
+    "key": "207E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下标加号"
+      }
+    },
+    "key": "208A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下标减号"
+      }
+    },
+    "key": "208B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下标等号"
+      }
+    },
+    "key": "208C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下标左括号"
+      }
+    },
+    "key": "208D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下标右括号"
+      }
+    },
+    "key": "208E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属性线"
+      }
+    },
+    "key": "214A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "翻转与号"
+      }
+    },
+    "key": "214B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "每"
+      }
+    },
+    "key": "214C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "股份公司符号"
+      }
+    },
+    "key": "214D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "翻转小写f"
+      }
+    },
+    "key": "214E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "任意"
+      }
+    },
+    "key": "2200"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "补集"
+      }
+    },
+    "key": "2201"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "存在"
+      }
+    },
+    "key": "2203"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不存在"
+      }
+    },
+    "key": "2204"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空集"
+      }
+    },
+    "key": "2205"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "增量"
+      }
+    },
+    "key": "2206"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于"
+      },
+      "clearspeak": {
+        "default": "属于"
+      }
+    },
+    "key": "2208"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不属于"
+      },
+      "clearspeak": {
+        "default": "不属于"
+      }
+    },
+    "key": "2209"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于"
+      },
+      "clearspeak": {
+        "default": "属于"
+      }
+    },
+    "key": "220A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含"
+      },
+      "clearspeak": {
+        "default": "包含"
+      }
+    },
+    "key": "220B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不包含"
+      },
+      "clearspeak": {
+        "default": "不包含"
+      }
+    },
+    "key": "220C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含"
+      },
+      "clearspeak": {
+        "default": "包含"
+      }
+    },
+    "key": "220D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "证毕"
+      }
+    },
+    "key": "220E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "求积"
+      }
+    },
+    "key": "220F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "余积"
+      }
+    },
+    "key": "2210"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "求和"
+      },
+      "mathspeak": {
+        "default": "西格玛求和"
+      }
+    },
+    "key": "2211"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "减号"
+      }
+    },
+    "key": "2212"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "负正号"
+      }
+    },
+    "key": "2213"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "点加"
+      }
+    },
+    "key": "2214"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "除斜线"
+      }
+    },
+    "key": "2215"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "差集"
+      }
+    },
+    "key": "2216"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "星号"
+      }
+    },
+    "key": "2217"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "复合"
+      },
+      "clearspeak": {
+        "default": "复合"
+      }
+    },
+    "key": "2218"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "项目符号"
+      }
+    },
+    "key": "2219"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "平方根"
+      }
+    },
+    "key": "221A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "立方根"
+      }
+    },
+    "key": "221B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四次方根"
+      }
+    },
+    "key": "221C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正比于"
+      }
+    },
+    "key": "221D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "无穷"
+      }
+    },
+    "key": "221E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "直角"
+      }
+    },
+    "key": "221F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "角"
+      }
+    },
+    "key": "2220"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "测量角"
+      }
+    },
+    "key": "2221"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "球面角"
+      }
+    },
+    "key": "2222"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖线",
+        "alternative": "整除"
+      }
+    },
+    "key": "2223"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不整除"
+      }
+    },
+    "key": "2224"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "平行"
+      }
+    },
+    "key": "2225"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不平行"
+      }
+    },
+    "key": "2226"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑与"
+      }
+    },
+    "key": "2227"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑或"
+      }
+    },
+    "key": "2228"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "交集"
+      }
+    },
+    "key": "2229"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "并集"
+      }
+    },
+    "key": "222A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "积分"
+      }
+    },
+    "key": "222B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "二重积分"
+      }
+    },
+    "key": "222C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三重积分"
+      }
+    },
+    "key": "222D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "环路积分"
+      }
+    },
+    "key": "222E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "曲面积分"
+      }
+    },
+    "key": "222F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "体积分"
+      }
+    },
+    "key": "2230"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "顺时针积分"
+      }
+    },
+    "key": "2231"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "顺时针环路积分"
+      }
+    },
+    "key": "2232"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逆时针环路积分"
+      }
+    },
+    "key": "2233"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "所以"
+      }
+    },
+    "key": "2234"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "因为"
+      }
+    },
+    "key": "2235"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "比"
+      }
+    },
+    "key": "2236"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "比例"
+      }
+    },
+    "key": "2237"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "点减"
+      }
+    },
+    "key": "2238"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "超出"
+      }
+    },
+    "key": "2239"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "几何比例"
+      }
+    },
+    "key": "223A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "位似"
+      }
+    },
+    "key": "223B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪号"
+      }
+    },
+    "key": "223C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反波浪号"
+      }
+    },
+    "key": "223D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反向懒S"
+      }
+    },
+    "key": "223E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正弦波"
+      }
+    },
+    "key": "223F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "环状积"
+      }
+    },
+    "key": "2240"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "非波浪号"
+      }
+    },
+    "key": "2241"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "减号带波浪"
+      }
+    },
+    "key": "2242"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "渐近等于"
+      }
+    },
+    "key": "2243"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不渐近等于"
+      }
+    },
+    "key": "2244"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "约等于"
+      }
+    },
+    "key": "2245"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "近似但不真等于"
+      }
+    },
+    "key": "2246"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "既不近似也不等于"
+      }
+    },
+    "key": "2247"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "近乎等于"
+      }
+    },
+    "key": "2248"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不近乎等于"
+      }
+    },
+    "key": "2249"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "近乎等或等于"
+      }
+    },
+    "key": "224A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三重波浪号"
+      }
+    },
+    "key": "224B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全等"
+      }
+    },
+    "key": "224C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等价"
+      }
+    },
+    "key": "224D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "几何等价"
+      }
+    },
+    "key": "224E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "差"
+      }
+    },
+    "key": "224F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "趋于极限"
+      }
+    },
+    "key": "2250"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "几何等于"
+      }
+    },
+    "key": "2251"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "约等于或像于"
+      }
+    },
+    "key": "2252"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "像于或约等于"
+      }
+    },
+    "key": "2253"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "冒号等号"
+      }
+    },
+    "key": "2254"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于冒号"
+      }
+    },
+    "key": "2255"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等号内环"
+      }
+    },
+    "key": "2256"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "环等号"
+      }
+    },
+    "key": "2257"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "对应"
+      },
+      "clearspeak": {
+        "default": "对应"
+      }
+    },
+    "key": "2258"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "估计"
+      }
+    },
+    "key": "2259"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等角"
+      },
+      "clearspeak": {
+        "default": "等角"
+      }
+    },
+    "key": "225A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "星等号"
+      }
+    },
+    "key": "225B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "德尔塔等号"
+      }
+    },
+    "key": "225C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "按定义等于"
+      },
+      "clearspeak": {
+        "default": "定义为"
+      }
+    },
+    "key": "225D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "由测量得"
+      },
+      "clearspeak": {
+        "default": "由测量得"
+      }
+    },
+    "key": "225E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "存疑等号"
+      }
+    },
+    "key": "225F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不等于"
+      },
+      "clearspeak": {
+        "default": "不等于"
+      }
+    },
+    "key": "2260"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "恒等于"
+      },
+      "clearspeak": {
+        "default": "恒等于"
+      }
+    },
+    "key": "2261"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不恒等于"
+      },
+      "clearspeak": {
+        "default": "不恒等于"
+      }
+    },
+    "key": "2262"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "严格等价"
+      },
+      "clearspeak": {
+        "default": "严格等价"
+      }
+    },
+    "key": "2263"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于等于"
+      },
+      "clearspeak": {
+        "default": "小于等于"
+      }
+    },
+    "key": "2264"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于等于"
+      },
+      "clearspeak": {
+        "default": "大于等于"
+      }
+    },
+    "key": "2265"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于上叠等于"
+      },
+      "clearspeak": {
+        "default": "小于上叠等于"
+      }
+    },
+    "key": "2266"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于上叠等于"
+      },
+      "clearspeak": {
+        "default": "大于上叠等于"
+      }
+    },
+    "key": "2267"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于但不等于"
+      },
+      "clearspeak": {
+        "default": "小于但不等于"
+      }
+    },
+    "key": "2268"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于但不等于"
+      },
+      "clearspeak": {
+        "default": "大于但不等于"
+      }
+    },
+    "key": "2269"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "远小于"
+      },
+      "clearspeak": {
+        "default": "远小于"
+      }
+    },
+    "key": "226A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "远大于"
+      },
+      "clearspeak": {
+        "default": "远大于"
+      }
+    },
+    "key": "226B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "介于"
+      }
+    },
+    "key": "226C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不等价"
+      },
+      "clearspeak": {
+        "default": "不等价"
+      }
+    },
+    "key": "226D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不小于"
+      },
+      "clearspeak": {
+        "default": "不小于"
+      }
+    },
+    "key": "226E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不大于"
+      },
+      "clearspeak": {
+        "default": "不大于"
+      }
+    },
+    "key": "226F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不小于且不等于"
+      },
+      "clearspeak": {
+        "default": "不小于且不等于"
+      }
+    },
+    "key": "2270"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不大于且不等于"
+      },
+      "clearspeak": {
+        "default": "不大于且不等于"
+      }
+    },
+    "key": "2271"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于或等价"
+      },
+      "clearspeak": {
+        "default": "小于或等价"
+      }
+    },
+    "key": "2272"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于或等价"
+      },
+      "clearspeak": {
+        "default": "大于或等价"
+      }
+    },
+    "key": "2273"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不小于且不等价"
+      },
+      "clearspeak": {
+        "default": "不小于且不等价"
+      }
+    },
+    "key": "2274"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不大于且不等价"
+      },
+      "clearspeak": {
+        "default": "不大于且不等价"
+      }
+    },
+    "key": "2275"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于或大于"
+      },
+      "clearspeak": {
+        "default": "小于或大于"
+      }
+    },
+    "key": "2276"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于或小于"
+      },
+      "clearspeak": {
+        "default": "大于或小于"
+      }
+    },
+    "key": "2277"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不小于且不大于"
+      },
+      "clearspeak": {
+        "default": "不小于且不大于"
+      }
+    },
+    "key": "2278"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不大于且不小于"
+      },
+      "clearspeak": {
+        "default": "不大于且不小于"
+      }
+    },
+    "key": "2279"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前于"
+      }
+    },
+    "key": "227A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后于"
+      }
+    },
+    "key": "227B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前于或等于"
+      }
+    },
+    "key": "227C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后于或等于"
+      }
+    },
+    "key": "227D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前于或等价"
+      }
+    },
+    "key": "227E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后于或等价"
+      }
+    },
+    "key": "227F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不前于"
+      }
+    },
+    "key": "2280"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不后于"
+      }
+    },
+    "key": "2281"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于"
+      },
+      "clearspaek": {
+        "default": "包含于"
+      }
+    },
+    "key": "2282"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含"
+      },
+      "clearspaek": {
+        "default": "包含"
+      }
+    },
+    "key": "2283"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不包含于"
+      },
+      "clearspaek": {
+        "default": "不包含于"
+      }
+    },
+    "key": "2284"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不包含"
+      },
+      "clearspaek": {
+        "default": "不包含"
+      }
+    },
+    "key": "2285"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "子集"
+      },
+      "clearspeak": {
+        "default": "子集"
+      }
+    },
+    "key": "2286"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "超集"
+      },
+      "clearspeak": {
+        "default": "超集"
+      }
+    },
+    "key": "2287"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不包含于且不等于"
+      },
+      "clearspeak": {
+        "default": "不是子集"
+      }
+    },
+    "key": "2288"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不包含且不等于"
+      },
+      "clearspeak": {
+        "default": "不是超集"
+      }
+    },
+    "key": "2289"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "真子集"
+      },
+      "clearspeak": {
+        "default": "真子集"
+      }
+    },
+    "key": "228A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "真超集"
+      },
+      "clearspeak": {
+        "default": "真超集"
+      }
+    },
+    "key": "228B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "多重集"
+      }
+    },
+    "key": "228C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "多重集乘法"
+      }
+    },
+    "key": "228D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "多重集并"
+      }
+    },
+    "key": "228E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方像于"
+      }
+    },
+    "key": "228F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方原于"
+      }
+    },
+    "key": "2290"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方像于或等于"
+      }
+    },
+    "key": "2291"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方原于或等于"
+      }
+    },
+    "key": "2292"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方交"
+      }
+    },
+    "key": "2293"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方并"
+      }
+    },
+    "key": "2294"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "直和"
+      }
+    },
+    "key": "2295"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈减号"
+      }
+    },
+    "key": "2296"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "张量积"
+      }
+    },
+    "key": "2297"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈除斜线"
+      }
+    },
+    "key": "2298"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "点积"
+      }
+    },
+    "key": "2299"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈环"
+      }
+    },
+    "key": "229A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈星号"
+      }
+    },
+    "key": "229B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈等号"
+      }
+    },
+    "key": "229C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈横线"
+      }
+    },
+    "key": "229D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框加号"
+      }
+    },
+    "key": "229E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框减号"
+      }
+    },
+    "key": "229F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框乘号"
+      }
+    },
+    "key": "22A0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框点"
+      }
+    },
+    "key": "22A1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右钉符"
+      }
+    },
+    "key": "22A2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左钉符"
+      }
+    },
+    "key": "22A3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下钉符"
+      }
+    },
+    "key": "22A4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上钉符"
+      }
+    },
+    "key": "22A5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "断言"
+      }
+    },
+    "key": "22A6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "满足"
+      }
+    },
+    "key": "22A7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "真"
+      }
+    },
+    "key": "22A8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "力迫"
+      }
+    },
+    "key": "22A9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三竖线右转置符"
+      }
+    },
+    "key": "22AA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双竖线双右转置符"
+      }
+    },
+    "key": "22AB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不证明"
+      }
+    },
+    "key": "22AC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不真"
+      }
+    },
+    "key": "22AD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不力迫"
+      }
+    },
+    "key": "22AE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "否定双竖线双右转置符"
+      }
+    },
+    "key": "22AF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "关系下前于"
+      }
+    },
+    "key": "22B0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "关系下后于"
+      }
+    },
+    "key": "22B1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "是正规子群"
+      }
+    },
+    "key": "22B2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含为正规子群"
+      }
+    },
+    "key": "22B3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "是正规子群或等于"
+      }
+    },
+    "key": "22B4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含为正规子群或等于"
+      }
+    },
+    "key": "22B5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "原像于"
+      }
+    },
+    "key": "22B6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "像于"
+      }
+    },
+    "key": "22B7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "多值映射"
+      }
+    },
+    "key": "22B8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "埃尔米特共轭矩阵"
+      }
+    },
+    "key": "22B9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "插接"
+      }
+    },
+    "key": "22BA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "异或"
+      }
+    },
+    "key": "22BB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "与非"
+      }
+    },
+    "key": "22BC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "或非"
+      }
+    },
+    "key": "22BD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "直角三角形"
+      }
+    },
+    "key": "22BF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元逻辑与"
+      },
+      "mathspeak": {
+        "default": "逻辑与"
+      }
+    },
+    "key": "22C0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元逻辑或"
+      },
+      "mathspeak": {
+        "default": "逻辑或"
+      }
+    },
+    "key": "22C1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元交集"
+      },
+      "mathspeak": {
+        "default": "交集"
+      }
+    },
+    "key": "22C2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元并集"
+      },
+      "mathspeak": {
+        "default": "并集"
+      }
+    },
+    "key": "22C3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "菱形"
+      }
+    },
+    "key": "22C4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "点乘"
+      },
+      "clearspeak": {
+        "default": "乘号",
+        "MultsymbolDot_Dot": "点乘"
+      }
+    },
+    "key": "22C5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "星"
+      }
+    },
+    "key": "22C6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "除乘号"
+      }
+    },
+    "key": "22C7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "蝴蝶结"
+      }
+    },
+    "key": "22C8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左正规因子半直积"
+      }
+    },
+    "key": "22C9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右正规因子半直积"
+      }
+    },
+    "key": "22CA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左半直积"
+      }
+    },
+    "key": "22CB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右半直积"
+      }
+    },
+    "key": "22CC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反波浪号等号"
+      }
+    },
+    "key": "22CD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "弯逻辑或"
+      }
+    },
+    "key": "22CE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "弯逻辑与"
+      }
+    },
+    "key": "22CF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双包含于"
+      }
+    },
+    "key": "22D0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双包含"
+      }
+    },
+    "key": "22D1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双交集"
+      }
+    },
+    "key": "22D2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双并集"
+      }
+    },
+    "key": "22D3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "干草叉"
+      }
+    },
+    "key": "22D4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于且平行"
+      },
+      "clearspeak": {
+        "default": "等于且平行"
+      }
+    },
+    "key": "22D5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于带点"
+      },
+      "clearspeak": {
+        "default": "小于带点"
+      }
+    },
+    "key": "22D6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于带点"
+      },
+      "clearspeak": {
+        "default": "大于带点"
+      }
+    },
+    "key": "22D7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "远远小于"
+      },
+      "clearspeak": {
+        "default": "远远小于"
+      }
+    },
+    "key": "22D8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "远远大于"
+      },
+      "clearspeak": {
+        "default": "远远大于"
+      }
+    },
+    "key": "22D9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于等于或大于"
+      },
+      "clearspeak": {
+        "default": "小于等于或大于"
+      }
+    },
+    "key": "22DA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于等于或小于"
+      },
+      "clearspeak": {
+        "default": "大于等于或小于"
+      }
+    },
+    "key": "22DB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于或小于"
+      },
+      "clearspeak": {
+        "default": "等于或小于"
+      }
+    },
+    "key": "22DC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于或大于"
+      },
+      "clearspeak": {
+        "default": "等于或大于"
+      }
+    },
+    "key": "22DD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于或前于"
+      },
+      "clearspeak": {
+        "default": "等于或前于"
+      }
+    },
+    "key": "22DE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于或后于"
+      },
+      "clearspeak": {
+        "default": "等于或后于"
+      }
+    },
+    "key": "22DF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不前于也不等于"
+      }
+    },
+    "key": "22E0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不后于也不等于"
+      }
+    },
+    "key": "22E1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不是方像或等于"
+      },
+      "clearspeak": {
+        "default": "不是方像或等于"
+      }
+    },
+    "key": "22E2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不是方原或等于"
+      },
+      "clearspeak": {
+        "default": "不是方原或等于"
+      }
+    },
+    "key": "22E3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方像于但不等于"
+      },
+      "clearspeak": {
+        "default": "是方像但不等于"
+      }
+    },
+    "key": "22E4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方原于但不等于"
+      },
+      "clearspeak": {
+        "default": "是方原但不等于"
+      }
+    },
+    "key": "22E5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于但不等价"
+      },
+      "clearspeak": {
+        "default": "小于但不等价"
+      }
+    },
+    "key": "22E6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于但不等价"
+      },
+      "clearspeak": {
+        "default": "大于但不等价"
+      }
+    },
+    "key": "22E7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前于但不等价"
+      }
+    },
+    "key": "22E8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后于但不等价"
+      }
+    },
+    "key": "22E9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不是正规子群"
+      },
+      "clearspeak": {
+        "default": "不是正规子群"
+      }
+    },
+    "key": "22EA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不包含为正规子群"
+      }
+    },
+    "key": "22EB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不是正规子群或等于"
+      },
+      "clearspeak": {
+        "default": "不是正规子群或等于"
+      }
+    },
+    "key": "22EC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不包含为正规子群或等于"
+      }
+    },
+    "key": "22ED"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖向省略号"
+      }
+    },
+    "key": "22EE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中线水平省略号"
+      },
+      "clearspeak": {
+        "default": "点点点"
+      }
+    },
+    "key": "22EF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上斜省略号"
+      }
+    },
+    "key": "22F0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右下斜省略号"
+      }
+    },
+    "key": "22F1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于带长横"
+      }
+    },
+    "key": "22F2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于横末竖"
+      }
+    },
+    "key": "22F3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于横末竖"
+      }
+    },
+    "key": "22F4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于上点"
+      }
+    },
+    "key": "22F5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于带上横线"
+      }
+    },
+    "key": "22F6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于带上横线"
+      }
+    },
+    "key": "22F7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于带下横线"
+      }
+    },
+    "key": "22F8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于带双横"
+      }
+    },
+    "key": "22F9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含带长横"
+      }
+    },
+    "key": "22FA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含横末竖"
+      }
+    },
+    "key": "22FB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含横末竖"
+      }
+    },
+    "key": "22FC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含带上横线"
+      }
+    },
+    "key": "22FD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含带上横线"
+      }
+    },
+    "key": "22FE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z符号包属于"
+      }
+    },
+    "key": "22FF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "直径符号"
+      }
+    },
+    "key": "2300"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "屋顶形"
+      }
+    },
+    "key": "2302"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "射影符号"
+      }
+    },
+    "key": "2305"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "透视"
+      }
+    },
+    "key": "2306"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪线"
+      }
+    },
+    "key": "2307"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反非"
+      }
+    },
+    "key": "2310"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方斜方块"
+      }
+    },
+    "key": "2311"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "弧"
+      }
+    },
+    "key": "2312"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "弓形"
+      }
+    },
+    "key": "2313"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "扇形"
+      }
+    },
+    "key": "2314"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗加号"
+      }
+    },
+    "key": "2795"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗减号"
+      }
+    },
+    "key": "2796"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗除号"
+      }
+    },
+    "key": "2797"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "弯环"
+      }
+    },
+    "key": "27B0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双弯环"
+      }
+    },
+    "key": "27BF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白三角含小白三角"
+      }
+    },
+    "key": "27C1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "垂直"
+      },
+      "clearspeak": {
+        "default": "垂直"
+      }
+    },
+    "key": "27C2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开子集"
+      }
+    },
+    "key": "27C3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "开超集"
+      }
+    },
+    "key": "27C4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑或内点"
+      }
+    },
+    "key": "27C7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于前反斜杠"
+      }
+    },
+    "key": "27C8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含先于正斜杠"
+      }
+    },
+    "key": "27C9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖线带横划"
+      }
+    },
+    "key": "27CA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上升对角线"
+      }
+    },
+    "key": "27CB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长除法"
+      }
+    },
+    "key": "27CC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下降对角线"
+      }
+    },
+    "key": "27CD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框逻辑与"
+      }
+    },
+    "key": "27CE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框逻辑或"
+      }
+    },
+    "key": "27CF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白菱形中心点"
+      }
+    },
+    "key": "27D0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑与带点"
+      }
+    },
+    "key": "27D1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于上开口"
+      }
+    },
+    "key": "27D2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右下带点角"
+      }
+    },
+    "key": "27D3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上带点角"
+      }
+    },
+    "key": "27D4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左外连接"
+      }
+    },
+    "key": "27D5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右外连接"
+      }
+    },
+    "key": "27D6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全外连接"
+      }
+    },
+    "key": "27D7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大上钉符"
+      }
+    },
+    "key": "27D8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大下钉符"
+      }
+    },
+    "key": "27D9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左右双转置符"
+      }
+    },
+    "key": "27DA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左右钉符"
+      }
+    },
+    "key": "27DB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左多值映射"
+      }
+    },
+    "key": "27DC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长右钉符"
+      }
+    },
+    "key": "27DD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长左钉符"
+      }
+    },
+    "key": "27DE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上钉符上圈"
+      }
+    },
+    "key": "27DF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜方块被横线分割"
+      }
+    },
+    "key": "27E0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白凹边菱形"
+      }
+    },
+    "key": "27E1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白凹边菱形左钩"
+      }
+    },
+    "key": "27E2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白凹边菱形右钩"
+      }
+    },
+    "key": "27E3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白方块左钩"
+      }
+    },
+    "key": "27E4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白方块右钩"
+      }
+    },
+    "key": "27E5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上升对角线交下降对角线"
+      }
+    },
+    "key": "292B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下降对角线交上升对角线"
+      }
+    },
+    "key": "292C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三竖线"
+      }
+    },
+    "key": "2980"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z符号点"
+      }
+    },
+    "key": "2981"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z符号类型冒号"
+      }
+    },
+    "key": "2982"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "点分隔线"
+      }
+    },
+    "key": "2999"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖折线"
+      }
+    },
+    "key": "299A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反空集"
+      }
+    },
+    "key": "29B0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空集带上横线"
+      }
+    },
+    "key": "29B1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空集上圈"
+      }
+    },
+    "key": "29B2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "圆带横杠"
+      }
+    },
+    "key": "29B5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈竖线"
+      }
+    },
+    "key": "29B6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈平行"
+      }
+    },
+    "key": "29B7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈反斜杠"
+      }
+    },
+    "key": "29B8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈垂直"
+      }
+    },
+    "key": "29B9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "圆被横线分割上半被竖线分割"
+      }
+    },
+    "key": "29BA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "圆叠叉"
+      }
+    },
+    "key": "29BB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "圈逆时针转除号"
+      }
+    },
+    "key": "29BC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈白点"
+      }
+    },
+    "key": "29BE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈项目符号"
+      }
+    },
+    "key": "29BF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈小于"
+      }
+    },
+    "key": "29C0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈大于"
+      }
+    },
+    "key": "29C1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "圆右侧带小圆"
+      }
+    },
+    "key": "29C2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "圆右侧两横"
+      }
+    },
+    "key": "29C3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框升斜线"
+      }
+    },
+    "key": "29C4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框降斜线"
+      }
+    },
+    "key": "29C5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框星号"
+      }
+    },
+    "key": "29C6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框小圈"
+      }
+    },
+    "key": "29C7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框中方框"
+      }
+    },
+    "key": "29C8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双联方块"
+      }
+    },
+    "key": "29C9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三角形上点"
+      }
+    },
+    "key": "29CA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三角形带下横线"
+      }
+    },
+    "key": "29CB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三角内s"
+      }
+    },
+    "key": "29CC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "底部带衬线三角形"
+      }
+    },
+    "key": "29CD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "直角三角形上叠左三角"
+      }
+    },
+    "key": "29CE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左三角旁置竖线"
+      }
+    },
+    "key": "29CF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖线旁置直角三角形"
+      }
+    },
+    "key": "29D0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左半黑蝴蝶结"
+      }
+    },
+    "key": "29D1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右半黑蝴蝶结"
+      }
+    },
+    "key": "29D2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑蝴蝶结"
+      }
+    },
+    "key": "29D3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "乘号左半黑"
+      }
+    },
+    "key": "29D4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "乘号右半黑"
+      }
+    },
+    "key": "29D5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白沙漏"
+      }
+    },
+    "key": "29D6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑沙漏"
+      }
+    },
+    "key": "29D7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不完整无穷"
+      }
+    },
+    "key": "29DC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "无穷上连线"
+      }
+    },
+    "key": "29DD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "无穷带竖线否定"
+      }
+    },
+    "key": "29DE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双端多值映射"
+      }
+    },
+    "key": "29DF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "轮廓方框"
+      }
+    },
+    "key": "29E0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "随之增大"
+      }
+    },
+    "key": "29E1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "洗牌积"
+      }
+    },
+    "key": "29E2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于且斜平行"
+      }
+    },
+    "key": "29E3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于且斜平行上波浪号"
+      }
+    },
+    "key": "29E4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "恒等于且斜平行"
+      }
+    },
+    "key": "29E5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等强度符号"
+      }
+    },
+    "key": "29E6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "热力学符号"
+      }
+    },
+    "key": "29E7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左半黑下指三角形"
+      }
+    },
+    "key": "29E8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右半黑下指三角形"
+      }
+    },
+    "key": "29E9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑斜方块"
+      }
+    },
+    "key": "29EB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带误差杠白方块"
+      }
+    },
+    "key": "29EE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带误差杠黑方块"
+      }
+    },
+    "key": "29EF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带误差杠白菱"
+      }
+    },
+    "key": "29F0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带误差杠黑菱"
+      }
+    },
+    "key": "29F1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带误差杠白圈"
+      }
+    },
+    "key": "29F2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带误差杠黑圈"
+      }
+    },
+    "key": "29F3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "规则延迟符"
+      }
+    },
+    "key": "29F4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反斜杠"
+      }
+    },
+    "key": "29F5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正斜杠带上横线"
+      }
+    },
+    "key": "29F6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反斜杠带横划"
+      }
+    },
+    "key": "29F7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大正斜杠"
+      },
+      "mathspeak": {
+        "default": "正斜杠"
+      }
+    },
+    "key": "29F8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大反斜杠"
+      },
+      "mathspeak": {
+        "default": "反斜杠"
+      }
+    },
+    "key": "29F9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双加号"
+      }
+    },
+    "key": "29FA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三加号"
+      }
+    },
+    "key": "29FB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "微小符号"
+      }
+    },
+    "key": "29FE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "米尼符号"
+      }
+    },
+    "key": "29FF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元圈点"
+      },
+      "mathspeak": {
+        "default": "点积"
+      }
+    },
+    "key": "2A00"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元直和"
+      },
+      "mathspeak": {
+        "default": "直和"
+      }
+    },
+    "key": "2A01"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元张量积"
+      },
+      "mathspeak": {
+        "default": "张量积"
+      }
+    },
+    "key": "2A02"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元并集带点"
+      },
+      "mathspeak": {
+        "default": "并集带点"
+      }
+    },
+    "key": "2A03"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元带加并集"
+      },
+      "mathspeak": {
+        "default": "并集带加"
+      }
+    },
+    "key": "2A04"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元方交集"
+      },
+      "mathspeak": {
+        "default": "方交集"
+      }
+    },
+    "key": "2A05"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元方并集"
+      },
+      "mathspeak": {
+        "default": "方并集"
+      }
+    },
+    "key": "2A06"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "二元逻辑与"
+      }
+    },
+    "key": "2A07"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "二元逻辑或"
+      }
+    },
+    "key": "2A08"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元连乘"
+      },
+      "mathspeak": {
+        "default": "乘号"
+      }
+    },
+    "key": "2A09"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "模二求和"
+      }
+    },
+    "key": "2A0A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "求和带积分"
+      }
+    },
+    "key": "2A0B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四重积分"
+      }
+    },
+    "key": "2A0C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "有限部分积分"
+      }
+    },
+    "key": "2A0D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "积分带双划"
+      }
+    },
+    "key": "2A0E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带斜线积分平均"
+      }
+    },
+    "key": "2A0F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "环流函数"
+      }
+    },
+    "key": "2A10"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逆时针积分"
+      }
+    },
+    "key": "2A11"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "绕极点矩形路径线积分"
+      }
+    },
+    "key": "2A12"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "绕极点半圆路径线积分"
+      }
+    },
+    "key": "2A13"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不含极点的线积分"
+      }
+    },
+    "key": "2A14"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "绕点积分"
+      }
+    },
+    "key": "2A15"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四元数积分"
+      }
+    },
+    "key": "2A16"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "积分带乘号"
+      }
+    },
+    "key": "2A18"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "积分带交集"
+      }
+    },
+    "key": "2A19"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "积分带并集"
+      }
+    },
+    "key": "2A1A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "积分带上横线"
+      }
+    },
+    "key": "2A1B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "积分带下横线"
+      }
+    },
+    "key": "2A1C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "连接"
+      }
+    },
+    "key": "2A1D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大左三角"
+      }
+    },
+    "key": "2A1E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z符号结构复合"
+      }
+    },
+    "key": "2A1F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z符号结构管接"
+      }
+    },
+    "key": "2A20"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z符号结构投影"
+      }
+    },
+    "key": "2A21"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号上圈"
+      }
+    },
+    "key": "2A22"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号带尖角"
+      }
+    },
+    "key": "2A23"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号带波浪"
+      }
+    },
+    "key": "2A24"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号下点"
+      }
+    },
+    "key": "2A25"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号下波浪"
+      }
+    },
+    "key": "2A26"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号下标二"
+      }
+    },
+    "key": "2A27"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号带黑三角"
+      }
+    },
+    "key": "2A28"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "减号上逗号"
+      }
+    },
+    "key": "2A29"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "减号下点"
+      }
+    },
+    "key": "2A2A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "减号下降点"
+      }
+    },
+    "key": "2A2B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "减号上升点"
+      }
+    },
+    "key": "2A2C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左半圈内加号"
+      }
+    },
+    "key": "2A2D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右半圈内加号"
+      }
+    },
+    "key": "2A2E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "向量积或叉积"
+      }
+    },
+    "key": "2A2F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "乘号上点"
+      }
+    },
+    "key": "2A30"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "乘号带下横线"
+      }
+    },
+    "key": "2A31"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "底闭半直积"
+      }
+    },
+    "key": "2A32"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "smash积"
+      }
+    },
+    "key": "2A33"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左半圈内乘号"
+      }
+    },
+    "key": "2A34"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右半圈内乘号"
+      }
+    },
+    "key": "2A35"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带圈扬抑乘号"
+      }
+    },
+    "key": "2A36"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双圈内乘号"
+      }
+    },
+    "key": "2A37"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "圈除号"
+      }
+    },
+    "key": "2A38"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三角内加号"
+      }
+    },
+    "key": "2A39"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三角内减号"
+      }
+    },
+    "key": "2A3A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三角内乘号"
+      }
+    },
+    "key": "2A3B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "内乘"
+      }
+    },
+    "key": "2A3C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右内乘"
+      }
+    },
+    "key": "2A3D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z符号关系复合"
+      }
+    },
+    "key": "2A3E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "并合或余积"
+      }
+    },
+    "key": "2A3F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "交集带点"
+      }
+    },
+    "key": "2A40"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "并集带减"
+      }
+    },
+    "key": "2A41"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "并集带上横线"
+      }
+    },
+    "key": "2A42"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "交集带上横线"
+      }
+    },
+    "key": "2A43"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "交集带逻辑与"
+      }
+    },
+    "key": "2A44"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "并集带逻辑或"
+      }
+    },
+    "key": "2A45"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "并集上叠交集"
+      }
+    },
+    "key": "2A46"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "交集上叠并集"
+      }
+    },
+    "key": "2A47"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "并集上叠横线上叠交集"
+      }
+    },
+    "key": "2A48"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "交集上叠横线上叠并集"
+      }
+    },
+    "key": "2A49"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "并集旁接连并集"
+      }
+    },
+    "key": "2A4A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "交集旁接连交集"
+      }
+    },
+    "key": "2A4B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带衬线闭并集"
+      }
+    },
+    "key": "2A4C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带衬线闭交集"
+      }
+    },
+    "key": "2A4D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双方交集"
+      }
+    },
+    "key": "2A4E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双方并集"
+      }
+    },
+    "key": "2A4F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带衬线闭并集携smash积"
+      }
+    },
+    "key": "2A50"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑与上点"
+      }
+    },
+    "key": "2A51"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑或上点"
+      }
+    },
+    "key": "2A52"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双逻辑与"
+      }
+    },
+    "key": "2A53"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双逻辑或"
+      }
+    },
+    "key": "2A54"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "两相交逻辑与"
+      }
+    },
+    "key": "2A55"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "两相交逻辑或"
+      }
+    },
+    "key": "2A56"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜大逻辑或"
+      }
+    },
+    "key": "2A57"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜大逻辑与"
+      }
+    },
+    "key": "2A58"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑或叠逻辑与"
+      }
+    },
+    "key": "2A59"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑与带中竖"
+      }
+    },
+    "key": "2A5A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑或带中竖"
+      }
+    },
+    "key": "2A5B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑与水平短线"
+      }
+    },
+    "key": "2A5C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑或水平短线"
+      }
+    },
+    "key": "2A5D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑与双上横线"
+      }
+    },
+    "key": "2A5E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑与带下横线"
+      }
+    },
+    "key": "2A5F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑与双下横线"
+      }
+    },
+    "key": "2A60"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型逻辑或带下横线"
+      }
+    },
+    "key": "2A61"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑或双上横线"
+      }
+    },
+    "key": "2A62"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逻辑或双下横线"
+      }
+    },
+    "key": "2A63"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z符号域反限制"
+      }
+    },
+    "key": "2A64"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z符号值域反限制"
+      }
+    },
+    "key": "2A65"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于下点"
+      }
+    },
+    "key": "2A66"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "恒等于上点"
+      }
+    },
+    "key": "2A67"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三横杠双竖线"
+      }
+    },
+    "key": "2A68"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三横杠三竖线"
+      }
+    },
+    "key": "2A69"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪号上点"
+      }
+    },
+    "key": "2A6A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪号上升点"
+      }
+    },
+    "key": "2A6B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "相似减相似"
+      }
+    },
+    "key": "2A6C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全等上点"
+      }
+    },
+    "key": "2A6D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于带星号"
+      }
+    },
+    "key": "2A6E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "近乎等于带尖角"
+      }
+    },
+    "key": "2A6F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "约等或等于"
+      }
+    },
+    "key": "2A70"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于上叠加号"
+      }
+    },
+    "key": "2A71"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号上叠等于"
+      }
+    },
+    "key": "2A72"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于上叠波浪号"
+      }
+    },
+    "key": "2A73"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双冒号等"
+      }
+    },
+    "key": "2A74"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "两个连续等号"
+      }
+    },
+    "key": "2A75"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三个连续等号"
+      }
+    },
+    "key": "2A76"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于上下各两点"
+      }
+    },
+    "key": "2A77"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等价上四点"
+      }
+    },
+    "key": "2A78"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于内圈"
+      }
+    },
+    "key": "2A79"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于内圈"
+      }
+    },
+    "key": "2A7A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于上问号"
+      }
+    },
+    "key": "2A7B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于上问号"
+      }
+    },
+    "key": "2A7C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于或斜等于"
+      }
+    },
+    "key": "2A7D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于或斜等于"
+      }
+    },
+    "key": "2A7E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于或斜等于内点"
+      }
+    },
+    "key": "2A7F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于或斜等于内点"
+      }
+    },
+    "key": "2A80"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于或斜等于上点"
+      }
+    },
+    "key": "2A81"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于或斜等于上点"
+      }
+    },
+    "key": "2A82"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于或斜等于点上偏右"
+      }
+    },
+    "key": "2A83"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于或斜等于点上偏左"
+      }
+    },
+    "key": "2A84"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于或近似"
+      }
+    },
+    "key": "2A85"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于或近似"
+      }
+    },
+    "key": "2A86"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于且单线不等于"
+      }
+    },
+    "key": "2A87"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于且单线不等于"
+      }
+    },
+    "key": "2A88"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于且不近似"
+      }
+    },
+    "key": "2A89"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于且不近似"
+      }
+    },
+    "key": "2A8A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于上叠双线等于上叠大于"
+      }
+    },
+    "key": "2A8B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于上叠双线等于上叠小于"
+      }
+    },
+    "key": "2A8C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于上叠相似或等于"
+      }
+    },
+    "key": "2A8D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于上叠相似或等于"
+      }
+    },
+    "key": "2A8E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于上叠相似上叠大于"
+      }
+    },
+    "key": "2A8F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于上叠相似上叠小于"
+      }
+    },
+    "key": "2A90"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于上叠大于上叠双线等于"
+      }
+    },
+    "key": "2A91"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于上叠小于上叠双线等于"
+      }
+    },
+    "key": "2A92"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于上叠斜等于上叠大于上叠斜等于"
+      }
+    },
+    "key": "2A93"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于上叠斜等于上叠小于上叠斜等于"
+      }
+    },
+    "key": "2A94"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜等于或小于"
+      }
+    },
+    "key": "2A95"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜等于或大于"
+      }
+    },
+    "key": "2A96"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜等于或小于内点"
+      }
+    },
+    "key": "2A97"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜等于或大于内点"
+      }
+    },
+    "key": "2A98"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线等于或小于"
+      }
+    },
+    "key": "2A99"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线等于或大于"
+      }
+    },
+    "key": "2A9A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线斜等于或小于"
+      }
+    },
+    "key": "2A9B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线斜等于或大于"
+      }
+    },
+    "key": "2A9C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "相似或小于"
+      }
+    },
+    "key": "2A9D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "相似或大于"
+      }
+    },
+    "key": "2A9E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "相似上叠小于上叠等于"
+      }
+    },
+    "key": "2A9F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "相似上叠大于上叠等于"
+      }
+    },
+    "key": "2AA0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双套小于"
+      }
+    },
+    "key": "2AA1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双套大于"
+      }
+    },
+    "key": "2AA2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双套小于带下横线"
+      }
+    },
+    "key": "2AA3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于叠小于"
+      }
+    },
+    "key": "2AA4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于旁置小于"
+      }
+    },
+    "key": "2AA5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "曲线封口小于"
+      }
+    },
+    "key": "2AA6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "曲线封口大于"
+      }
+    },
+    "key": "2AA7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "曲线封口小于上叠斜等于"
+      }
+    },
+    "key": "2AA8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "曲线封口大于上叠斜等于"
+      }
+    },
+    "key": "2AA9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "更小于"
+      },
+      "clearspeak": {
+        "default": "更小于"
+      }
+    },
+    "key": "2AAA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "更大于"
+      },
+      "clearspeak": {
+        "default": "更大于"
+      }
+    },
+    "key": "2AAB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "更小于或等于"
+      },
+      "clearspeak": {
+        "default": "更小于或等于"
+      }
+    },
+    "key": "2AAC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "更大于或等于"
+      },
+      "clearspeak": {
+        "default": "更大于或等于"
+      }
+    },
+    "key": "2AAD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于上起伏线"
+      }
+    },
+    "key": "2AAE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前于上叠单线等于"
+      }
+    },
+    "key": "2AAF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后于上叠单线等于"
+      }
+    },
+    "key": "2AB0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前于上叠单线不等于"
+      }
+    },
+    "key": "2AB1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后于上叠单线不等于"
+      }
+    },
+    "key": "2AB2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前于上叠等于"
+      }
+    },
+    "key": "2AB3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后于上叠等于"
+      }
+    },
+    "key": "2AB4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前于上叠不等于"
+      }
+    },
+    "key": "2AB5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后于上叠不等于"
+      }
+    },
+    "key": "2AB6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前于上叠近乎等于"
+      }
+    },
+    "key": "2AB7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后于上叠近乎等于"
+      }
+    },
+    "key": "2AB8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "前于上叠不近乎等于"
+      }
+    },
+    "key": "2AB9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "后于上叠不近乎等于"
+      }
+    },
+    "key": "2ABA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双前于"
+      }
+    },
+    "key": "2ABB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双后于"
+      }
+    },
+    "key": "2ABC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于带点"
+      }
+    },
+    "key": "2ABD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含带点"
+      }
+    },
+    "key": "2ABE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于下加号"
+      }
+    },
+    "key": "2ABF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含下加号"
+      }
+    },
+    "key": "2AC0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于下乘号"
+      }
+    },
+    "key": "2AC1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含下乘号"
+      }
+    },
+    "key": "2AC2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "子集上点"
+      }
+    },
+    "key": "2AC3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "超集上点"
+      }
+    },
+    "key": "2AC4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于上叠等于"
+      },
+      "clearspeak": {
+        "default": "包含于"
+      }
+    },
+    "key": "2AC5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含上叠等于"
+      },
+      "clearspeak": {
+        "default": "包含"
+      }
+    },
+    "key": "2AC6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于上叠波浪号"
+      }
+    },
+    "key": "2AC7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含上叠波浪号"
+      }
+    },
+    "key": "2AC8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于上叠近乎等于"
+      }
+    },
+    "key": "2AC9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含上叠近乎等于"
+      }
+    },
+    "key": "2ACA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于上叠不等于"
+      }
+    },
+    "key": "2ACB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含上叠不等于"
+      }
+    },
+    "key": "2ACC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左开方框"
+      }
+    },
+    "key": "2ACD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右开方框"
+      }
+    },
+    "key": "2ACE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "闭子集"
+      }
+    },
+    "key": "2ACF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "闭超集"
+      }
+    },
+    "key": "2AD0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "闭子集或等于"
+      }
+    },
+    "key": "2AD1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "闭超集或等于"
+      }
+    },
+    "key": "2AD2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于上叠包含"
+      }
+    },
+    "key": "2AD3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含上叠包含于"
+      }
+    },
+    "key": "2AD4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含于上叠包含于"
+      }
+    },
+    "key": "2AD5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含上叠包含"
+      }
+    },
+    "key": "2AD6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含旁置包含于"
+      }
+    },
+    "key": "2AD7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "包含旁接连线包含于"
+      }
+    },
+    "key": "2AD8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "属于下开口"
+      }
+    },
+    "key": "2AD9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "干草叉顶横T"
+      }
+    },
+    "key": "2ADA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "横截交"
+      }
+    },
+    "key": "2ADB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "分叉"
+      }
+    },
+    "key": "2ADC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "不分叉"
+      }
+    },
+    "key": "2ADD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "短左钉符"
+      }
+    },
+    "key": "2ADE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "短下钉符"
+      }
+    },
+    "key": "2ADF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "短上钉符"
+      }
+    },
+    "key": "2AE0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "垂直带s"
+      }
+    },
+    "key": "2AE1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖线三右转置符"
+      }
+    },
+    "key": "2AE2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双竖线左转置符"
+      }
+    },
+    "key": "2AE3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖线双左转置符"
+      }
+    },
+    "key": "2AE4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双竖线双左转置符"
+      }
+    },
+    "key": "2AE5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双竖线左部长划线"
+      }
+    },
+    "key": "2AE6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "短下钉符带上横线"
+      }
+    },
+    "key": "2AE7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "短上钉符带下横线"
+      }
+    },
+    "key": "2AE8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "短上钉符上叠短下钉符"
+      }
+    },
+    "key": "2AE9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双下钉符"
+      }
+    },
+    "key": "2AEA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双上钉符"
+      }
+    },
+    "key": "2AEB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双划非"
+      }
+    },
+    "key": "2AEC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双划反非"
+      }
+    },
+    "key": "2AED"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反向斜线不整除"
+      }
+    },
+    "key": "2AEE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖线上圈"
+      }
+    },
+    "key": "2AEF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖线下圈"
+      }
+    },
+    "key": "2AF0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下钉符下圈"
+      }
+    },
+    "key": "2AF1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "平行带横划"
+      }
+    },
+    "key": "2AF2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "平行带波浪号"
+      }
+    },
+    "key": "2AF3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三竖线"
+      }
+    },
+    "key": "2AF4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三竖线带横划"
+      }
+    },
+    "key": "2AF5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三冒号"
+      }
+    },
+    "key": "2AF6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三套小于"
+      }
+    },
+    "key": "2AF7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三套大于"
+      }
+    },
+    "key": "2AF8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线斜小于或等于"
+      }
+    },
+    "key": "2AF9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双线斜大于或等于"
+      }
+    },
+    "key": "2AFA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三正斜杠"
+      }
+    },
+    "key": "2AFB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大三竖线"
+      }
+    },
+    "key": "2AFC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双正斜杠"
+      }
+    },
+    "key": "2AFD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白竖线"
+      }
+    },
+    "key": "2AFE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "n元白竖线"
+      },
+      "mathspeak": {
+        "default": "白竖线"
+      }
+    },
+    "key": "2AFF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪连字符"
+      }
+    },
+    "key": "301C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排逗号形式"
+      }
+    },
+    "key": "FE10"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排冒号形式"
+      }
+    },
+    "key": "FE13"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排分号形式"
+      }
+    },
+    "key": "FE14"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排感叹号形式"
+      }
+    },
+    "key": "FE15"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排问号形式"
+      }
+    },
+    "key": "FE16"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排水平省略号形式"
+      }
+    },
+    "key": "FE19"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排两点引线字形"
+      }
+    },
+    "key": "FE30"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排全角破折号字形"
+      }
+    },
+    "key": "FE31"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排半角破折号字形"
+      }
+    },
+    "key": "FE32"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排下划线字形"
+      }
+    },
+    "key": "FE33"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排波浪下划线字形"
+      }
+    },
+    "key": "FE34"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "芝麻点"
+      }
+    },
+    "key": "FE45"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "白芝麻点"
+      }
+    },
+    "key": "FE46"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "虚线上划线"
+      }
+    },
+    "key": "FE49"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "划点上划线"
+      }
+    },
+    "key": "FE4A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪上划线"
+      }
+    },
+    "key": "FE4B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双波浪上划线"
+      }
+    },
+    "key": "FE4C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "虚线下划线"
+      }
+    },
+    "key": "FE4D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "划点下划线"
+      }
+    },
+    "key": "FE4E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪下划线"
+      }
+    },
+    "key": "FE4F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型逗号"
+      }
+    },
+    "key": "FE50"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型句号"
+      }
+    },
+    "key": "FE52"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型分号"
+      }
+    },
+    "key": "FE54"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型冒号"
+      }
+    },
+    "key": "FE55"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型问号"
+      }
+    },
+    "key": "FE56"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型感叹号"
+      }
+    },
+    "key": "FE57"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型全角破折号"
+      }
+    },
+    "key": "FE58"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型井号"
+      }
+    },
+    "key": "FE5F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型与号"
+      }
+    },
+    "key": "FE60"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型星号"
+      }
+    },
+    "key": "FE61"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型加号"
+      }
+    },
+    "key": "FE62"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型连字符减号"
+      }
+    },
+    "key": "FE63"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型小于"
+      }
+    },
+    "key": "FE64"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型大于"
+      }
+    },
+    "key": "FE65"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型等于"
+      }
+    },
+    "key": "FE66"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型反斜杠",
+        "alternative": "小型反斜杠"
+      }
+    },
+    "key": "FE68"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型美元"
+      }
+    },
+    "key": "FE69"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型百分号"
+      }
+    },
+    "key": "FE6A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小型商业艾特"
+      }
+    },
+    "key": "FE6B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "感叹号"
+      }
+    },
+    "key": "FF01"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "引号"
+      }
+    },
+    "key": "FF02"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "数字符号"
+      }
+    },
+    "key": "FF03"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "美元符号"
+      }
+    },
+    "key": "FF04"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "百分号"
+      }
+    },
+    "key": "FF05"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "与号"
+      }
+    },
+    "key": "FF06"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "撇号"
+      }
+    },
+    "key": "FF07"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "星号"
+      }
+    },
+    "key": "FF0A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "加号"
+      }
+    },
+    "key": "FF0B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "逗号"
+      }
+    },
+    "key": "FF0C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "连字符减号"
+      }
+    },
+    "key": "FF0D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "句号"
+      }
+    },
+    "key": "FF0E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "斜杠",
+        "alternative": "正斜杠"
+      }
+    },
+    "key": "FF0F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "冒号"
+      }
+    },
+    "key": "FF1A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "分号"
+      }
+    },
+    "key": "FF1B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小于"
+      }
+    },
+    "key": "FF1C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "等于"
+      }
+    },
+    "key": "FF1D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大于"
+      }
+    },
+    "key": "FF1E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "问号"
+      }
+    },
+    "key": "FF1F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "商业艾特"
+      }
+    },
+    "key": "FF20"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反斜杠",
+        "alternative": "反斜杠"
+      }
+    },
+    "key": "FF3C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "插入符",
+        "alternative": "扬抑符"
+      }
+    },
+    "key": "FF3E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "横线",
+        "alternative": "下划线"
+      }
+    },
+    "key": "FF3F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "重音符"
+      }
+    },
+    "key": "FF40"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖线"
+      }
+    },
+    "key": "FF5C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "波浪号"
+      }
+    },
+    "key": "FF5E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "美分符号"
+      }
+    },
+    "key": "FFE0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "英镑符号"
+      }
+    },
+    "key": "FFE1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "非"
+      }
+    },
+    "key": "FFE2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "长音符"
+      },
+      "mathspeak": {
+        "default": "横线"
+      }
+    },
+    "key": "FFE3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "断竖线"
+      }
+    },
+    "key": "FFE4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "日圆符号"
+      }
+    },
+    "key": "FFE5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "韩元符号"
+      }
+    },
+    "key": "FFE6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半角细竖线"
+      }
+    },
+    "key": "FFE8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半角黑方块"
+      }
+    },
+    "key": "FFED"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半角白圈"
+      }
+    },
+    "key": "FFEE"
+  }
+]

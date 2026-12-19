@@ -42,6 +42,7 @@ export class Variables {
     ['nb', 'Bokmål'],
     ['nn', 'Nynorsk'],
     ['sv', 'Swedish'],
+    ['zh', 'Chinese'],
     ['nemeth', 'Nemeth'],
     ['ueb', 'UEB']
   ]);

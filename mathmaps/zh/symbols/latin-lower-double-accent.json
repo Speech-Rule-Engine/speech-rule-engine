@@ -1,0 +1,461 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "key": "01D6",
+    "mappings": {
+      "default": {
+        "default": "带两点和横线的u"
+      }
+    }
+  },
+  {
+    "key": "01D8",
+    "mappings": {
+      "default": {
+        "default": "带两点和扬音符的u"
+      }
+    }
+  },
+  {
+    "key": "01DA",
+    "mappings": {
+      "default": {
+        "default": "带两点和抑扬符的u"
+      }
+    }
+  },
+  {
+    "key": "01DC",
+    "mappings": {
+      "default": {
+        "default": "带两点和抑音符的u"
+      }
+    }
+  },
+  {
+    "key": "01DF",
+    "mappings": {
+      "default": {
+        "default": "带两点和横线的a"
+      }
+    }
+  },
+  {
+    "key": "01E1",
+    "mappings": {
+      "default": {
+        "default": "带上点和横线的a"
+      }
+    }
+  },
+  {
+    "key": "01ED",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符和横线的o"
+      }
+    }
+  },
+  {
+    "key": "01FB",
+    "mappings": {
+      "default": {
+        "default": "带圆圈符和扬音符的a"
+      }
+    }
+  },
+  {
+    "key": "022B",
+    "mappings": {
+      "default": {
+        "default": "带两点和横线的o"
+      }
+    }
+  },
+  {
+    "key": "022D",
+    "mappings": {
+      "default": {
+        "default": "带波浪号和横线的o"
+      }
+    }
+  },
+  {
+    "key": "0231",
+    "mappings": {
+      "default": {
+        "default": "带上点和横线的o"
+      }
+    }
+  },
+  {
+    "key": "1E09",
+    "mappings": {
+      "default": {
+        "default": "带软音符和扬音符的c"
+      }
+    }
+  },
+  {
+    "key": "1E15",
+    "mappings": {
+      "default": {
+        "default": "带横线和抑音符的e"
+      }
+    }
+  },
+  {
+    "key": "1E17",
+    "mappings": {
+      "default": {
+        "default": "带横线和扬音符的e"
+      }
+    }
+  },
+  {
+    "key": "1E1D",
+    "mappings": {
+      "default": {
+        "default": "带软音符和短音符的e"
+      }
+    }
+  },
+  {
+    "key": "1E2F",
+    "mappings": {
+      "default": {
+        "default": "带两点和扬音符的i"
+      }
+    }
+  },
+  {
+    "key": "1E39",
+    "mappings": {
+      "default": {
+        "default": "带下点和横线的l"
+      }
+    }
+  },
+  {
+    "key": "1E4D",
+    "mappings": {
+      "default": {
+        "default": "带波浪号和扬音符的o"
+      }
+    }
+  },
+  {
+    "key": "1E4F",
+    "mappings": {
+      "default": {
+        "default": "带波浪号和两点的o"
+      }
+    }
+  },
+  {
+    "key": "1E51",
+    "mappings": {
+      "default": {
+        "default": "带横线和抑音符的o"
+      }
+    }
+  },
+  {
+    "key": "1E53",
+    "mappings": {
+      "default": {
+        "default": "带横线和扬音符的o"
+      }
+    }
+  },
+  {
+    "key": "1E5D",
+    "mappings": {
+      "default": {
+        "default": "带下点和横线的r"
+      }
+    }
+  },
+  {
+    "key": "1E65",
+    "mappings": {
+      "default": {
+        "default": "带扬音符和点的s"
+      }
+    }
+  },
+  {
+    "key": "1E67",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符和点的s"
+      }
+    }
+  },
+  {
+    "key": "1E69",
+    "mappings": {
+      "default": {
+        "default": "带下点和上点的s"
+      }
+    }
+  },
+  {
+    "key": "1E79",
+    "mappings": {
+      "default": {
+        "default": "带波浪号和扬音符的u"
+      }
+    }
+  },
+  {
+    "key": "1E7B",
+    "mappings": {
+      "default": {
+        "default": "带横线和两点的u"
+      }
+    }
+  },
+  {
+    "key": "1EA5",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和扬音符的a"
+      }
+    }
+  },
+  {
+    "key": "1EA7",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和抑音符的a"
+      }
+    }
+  },
+  {
+    "key": "1EA9",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和钩符的a"
+      }
+    }
+  },
+  {
+    "key": "1EAB",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和波浪号的a"
+      }
+    }
+  },
+  {
+    "key": "1EAD",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和下点的a"
+      }
+    }
+  },
+  {
+    "key": "1EAF",
+    "mappings": {
+      "default": {
+        "default": "带短音符和扬音符的a"
+      }
+    }
+  },
+  {
+    "key": "1EB1",
+    "mappings": {
+      "default": {
+        "default": "带短音符和抑音符的a"
+      }
+    }
+  },
+  {
+    "key": "1EB3",
+    "mappings": {
+      "default": {
+        "default": "带短音符和钩符的a"
+      }
+    }
+  },
+  {
+    "key": "1EB5",
+    "mappings": {
+      "default": {
+        "default": "带短音符和波浪号的a"
+      }
+    }
+  },
+  {
+    "key": "1EB7",
+    "mappings": {
+      "default": {
+        "default": "带短音符和下点的a"
+      }
+    }
+  },
+  {
+    "key": "1EBF",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和扬音符的e"
+      }
+    }
+  },
+  {
+    "key": "1EC1",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和抑音符的e"
+      }
+    }
+  },
+  {
+    "key": "1EC3",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和钩符的e"
+      }
+    }
+  },
+  {
+    "key": "1EC5",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和波浪号的e"
+      }
+    }
+  },
+  {
+    "key": "1EC7",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和下点的e"
+      }
+    }
+  },
+  {
+    "key": "1ED1",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和扬音符的o"
+      }
+    }
+  },
+  {
+    "key": "1ED3",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和抑音符的o"
+      }
+    }
+  },
+  {
+    "key": "1ED5",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和钩符的o"
+      }
+    }
+  },
+  {
+    "key": "1ED7",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和波浪号的o"
+      }
+    }
+  },
+  {
+    "key": "1ED9",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符和下点的o"
+      }
+    }
+  },
+  {
+    "key": "1EDB",
+    "mappings": {
+      "default": {
+        "default": "带扬音符和撇号的o"
+      }
+    }
+  },
+  {
+    "key": "1EDD",
+    "mappings": {
+      "default": {
+        "default": "带抑音符和撇号的o"
+      }
+    }
+  },
+  {
+    "key": "1EDF",
+    "mappings": {
+      "default": {
+        "default": "带钩符和撇号的o"
+      }
+    }
+  },
+  {
+    "key": "1EE1",
+    "mappings": {
+      "default": {
+        "default": "带波浪号和撇号的o"
+      }
+    }
+  },
+  {
+    "key": "1EE3",
+    "mappings": {
+      "default": {
+        "default": "带下点和撇号的o"
+      }
+    }
+  },
+  {
+    "key": "1EE9",
+    "mappings": {
+      "default": {
+        "default": "带扬音符和撇号的u"
+      }
+    }
+  },
+  {
+    "key": "1EEB",
+    "mappings": {
+      "default": {
+        "default": "带抑音符和撇号的u"
+      }
+    }
+  },
+  {
+    "key": "1EED",
+    "mappings": {
+      "default": {
+        "default": "带钩符和撇号的u"
+      }
+    }
+  },
+  {
+    "key": "1EEF",
+    "mappings": {
+      "default": {
+        "default": "带波浪号和撇号的u"
+      }
+    }
+  },
+  {
+    "key": "1EF1",
+    "mappings": {
+      "default": {
+        "default": "带下点和撇号的u"
+      }
+    }
+  }
+]

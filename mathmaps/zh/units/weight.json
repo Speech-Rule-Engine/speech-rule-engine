@@ -1,0 +1,168 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "weight",
+    "mappings": {
+      "default": {
+        "default": "打兰"
+      }
+    },
+    "key": "dram",
+    "names": [
+      "dr",
+      "dr.",
+      "dram",
+      "drams"
+    ]
+  },
+  {
+    "category": "weight",
+    "mappings": {
+      "default": {
+        "default": "盎司"
+      }
+    },
+    "key": "oz",
+    "names": [
+      "oz",
+      "oz.",
+      "ounce",
+      "ounces"
+    ]
+  },
+  {
+    "category": "weight",
+    "mappings": {
+      "default": {
+        "default": "磅"
+      }
+    },
+    "key": "lb",
+    "names": [
+      "lb",
+      "lb.",
+      "pound",
+      "pounds"
+    ]
+  },
+  {
+    "category": "weight",
+    "mappings": {
+      "default": {
+        "default": "斯通"
+      }
+    },
+    "key": "st",
+    "names": [
+      "st",
+      "st.",
+      "stone",
+      "stones"
+    ]
+  },
+  {
+    "category": "weight",
+    "mappings": {
+      "default": {
+        "default": "夸特"
+      }
+    },
+    "key": "qtr",
+    "names": [
+      "qtr",
+      "qtr.",
+      "quarter",
+      "quarters"
+    ]
+  },
+  {
+    "category": "weight",
+    "mappings": {
+      "default": {
+        "default": "英担"
+      }
+    },
+    "key": "cwt",
+    "names": [
+      "cwt",
+      "cwt.",
+      "hundredweight",
+      "hundredweights"
+    ]
+  },
+  {
+    "category": "weight",
+    "mappings": {
+      "default": {
+        "default": "长吨"
+      }
+    },
+    "key": "LT",
+    "names": [
+      "LT",
+      "L.T.",
+      "long ton",
+      "long tons"
+    ]
+  },
+  {
+    "category": "weight",
+    "mappings": {
+      "default": {
+        "default": "克"
+      }
+    },
+    "key": "gr",
+    "names": [
+      "gr",
+      "gram",
+      "grams"
+    ]
+  },
+  {
+    "category": "weight",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "克"
+      }
+    },
+    "key": "g",
+    "names": [
+      "g",
+      "gram",
+      "grams"
+    ]
+  },
+  {
+    "category": "weight",
+    "mappings": {
+      "default": {
+        "default": "微克"
+      }
+    },
+    "key": "mcg",
+    "names": [
+      "mcg",
+      "microgram",
+      "micrograms"
+    ]
+  },
+  {
+    "category": "weight",
+    "mappings": {
+      "default": {
+        "default": "吨"
+      }
+    },
+    "key": "t",
+    "names": [
+      "t",
+      "T",
+      "ton",
+      "tons"
+    ]
+  }
+]

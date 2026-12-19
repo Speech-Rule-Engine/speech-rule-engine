@@ -1,0 +1,2488 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "key": "00E0",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的a"
+      },
+      "mathspeak": {
+        "default": "带抑音符的a",
+        "brief": "带抑音符的a",
+        "sbrief": "带抑音符的a"
+      }
+    }
+  },
+  {
+    "key": "00E1",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的a"
+      },
+      "mathspeak": {
+        "default": "带扬音符的a",
+        "brief": "带扬音符的a",
+        "sbrief": "带扬音符的a"
+      }
+    }
+  },
+  {
+    "key": "00E2",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的a"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的a",
+        "brief": "带扬抑符的a",
+        "sbrief": "带扬抑符的a"
+      }
+    }
+  },
+  {
+    "key": "00E3",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的a"
+      },
+      "mathspeak": {
+        "default": "带波浪号的a",
+        "brief": "带波浪号的a",
+        "sbrief": "带波浪号的a"
+      }
+    }
+  },
+  {
+    "key": "00E4",
+    "mappings": {
+      "default": {
+        "default": "带分音符的a"
+      },
+      "mathspeak": {
+        "default": "带分音符的a",
+        "brief": "带分音符的a",
+        "sbrief": "带分音符的a"
+      }
+    }
+  },
+  {
+    "key": "00E5",
+    "mappings": {
+      "default": {
+        "default": "带圆圈符的a"
+      },
+      "mathspeak": {
+        "default": "带圆圈符的a",
+        "brief": "带圆圈符的a",
+        "sbrief": "带圆圈符的a"
+      }
+    }
+  },
+  {
+    "key": "00E7",
+    "mappings": {
+      "default": {
+        "default": "带软音符的c"
+      },
+      "mathspeak": {
+        "default": "带软音符的c",
+        "brief": "带软音符的c",
+        "sbrief": "带软音符的c"
+      }
+    }
+  },
+  {
+    "key": "00E8",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的e"
+      },
+      "mathspeak": {
+        "default": "带抑音符的e",
+        "brief": "带抑音符的e",
+        "sbrief": "带抑音符的e"
+      }
+    }
+  },
+  {
+    "key": "00E9",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的e"
+      },
+      "mathspeak": {
+        "default": "带扬音符的e",
+        "brief": "带扬音符的e",
+        "sbrief": "带扬音符的e"
+      }
+    }
+  },
+  {
+    "key": "00EA",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的e"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的e",
+        "brief": "带扬抑符的e",
+        "sbrief": "带扬抑符的e"
+      }
+    }
+  },
+  {
+    "key": "00EB",
+    "mappings": {
+      "default": {
+        "default": "带分音符的e"
+      },
+      "mathspeak": {
+        "default": "带分音符的e",
+        "brief": "带分音符的e",
+        "sbrief": "带分音符的e"
+      }
+    }
+  },
+  {
+    "key": "00EC",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的i"
+      },
+      "mathspeak": {
+        "default": "带抑音符的i",
+        "brief": "带抑音符的i",
+        "sbrief": "带抑音符的i"
+      }
+    }
+  },
+  {
+    "key": "00ED",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的i"
+      },
+      "mathspeak": {
+        "default": "带扬音符的i",
+        "brief": "带扬音符的i",
+        "sbrief": "带扬音符的i"
+      }
+    }
+  },
+  {
+    "key": "00EE",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的i"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的i",
+        "brief": "带扬抑符的i",
+        "sbrief": "带扬抑符的i"
+      }
+    }
+  },
+  {
+    "key": "00EF",
+    "mappings": {
+      "default": {
+        "default": "带分音符的i"
+      },
+      "mathspeak": {
+        "default": "带分音符的i",
+        "brief": "带分音符的i",
+        "sbrief": "带分音符的i"
+      }
+    }
+  },
+  {
+    "key": "00F1",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的n"
+      },
+      "mathspeak": {
+        "default": "带波浪号的n",
+        "brief": "带波浪号的n",
+        "sbrief": "带波浪号的n"
+      }
+    }
+  },
+  {
+    "key": "00F2",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的o"
+      },
+      "mathspeak": {
+        "default": "带抑音符的o",
+        "brief": "带抑音符的o",
+        "sbrief": "带抑音符的o"
+      }
+    }
+  },
+  {
+    "key": "00F3",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的o"
+      },
+      "mathspeak": {
+        "default": "带扬音符的o",
+        "brief": "带扬音符的o",
+        "sbrief": "带扬音符的o"
+      }
+    }
+  },
+  {
+    "key": "00F4",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的o"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的o",
+        "brief": "带扬抑符的o",
+        "sbrief": "带扬抑符的o"
+      }
+    }
+  },
+  {
+    "key": "00F5",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的o"
+      },
+      "mathspeak": {
+        "default": "带波浪号的o",
+        "brief": "带波浪号的o",
+        "sbrief": "带波浪号的o"
+      }
+    }
+  },
+  {
+    "key": "00F6",
+    "mappings": {
+      "default": {
+        "default": "带分音符的o"
+      },
+      "mathspeak": {
+        "default": "带分音符的o",
+        "brief": "带分音符的o",
+        "sbrief": "带分音符的o"
+      }
+    }
+  },
+  {
+    "key": "00F9",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的u"
+      },
+      "mathspeak": {
+        "default": "带抑音符的u",
+        "brief": "带抑音符的u",
+        "sbrief": "带抑音符的u"
+      }
+    }
+  },
+  {
+    "key": "00FA",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的u"
+      },
+      "mathspeak": {
+        "default": "带扬音符的u",
+        "brief": "带扬音符的u",
+        "sbrief": "带扬音符的u"
+      }
+    }
+  },
+  {
+    "key": "00FB",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的u"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的u",
+        "brief": "带扬抑符的u",
+        "sbrief": "带扬抑符的u"
+      }
+    }
+  },
+  {
+    "key": "00FC",
+    "mappings": {
+      "default": {
+        "default": "带分音符的u"
+      },
+      "mathspeak": {
+        "default": "带分音符的u",
+        "brief": "带分音符的u",
+        "sbrief": "带分音符的u"
+      }
+    }
+  },
+  {
+    "key": "00FD",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的y"
+      },
+      "mathspeak": {
+        "default": "带扬音符的y",
+        "brief": "带扬音符的y",
+        "sbrief": "带扬音符的y"
+      }
+    }
+  },
+  {
+    "key": "00FF",
+    "mappings": {
+      "default": {
+        "default": "带分音符的y"
+      },
+      "mathspeak": {
+        "default": "带分音符的y",
+        "brief": "带分音符的y",
+        "sbrief": "带分音符的y"
+      }
+    }
+  },
+  {
+    "key": "0101",
+    "mappings": {
+      "default": {
+        "default": "带横线的a"
+      },
+      "mathspeak": {
+        "default": "带横线的a",
+        "brief": "带横线的a",
+        "sbrief": "带横线的a"
+      }
+    }
+  },
+  {
+    "key": "0103",
+    "mappings": {
+      "default": {
+        "default": "带短音符的a"
+      },
+      "mathspeak": {
+        "default": "带短音符的a",
+        "brief": "带短音符的a",
+        "sbrief": "带短音符的a"
+      }
+    }
+  },
+  {
+    "key": "0105",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符的a"
+      },
+      "mathspeak": {
+        "default": "带鼻音符的a",
+        "brief": "带鼻音符的a",
+        "sbrief": "带鼻音符的a"
+      }
+    }
+  },
+  {
+    "key": "0107",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的c"
+      },
+      "mathspeak": {
+        "default": "带扬音符的c",
+        "brief": "带扬音符的c",
+        "sbrief": "带扬音符的c"
+      }
+    }
+  },
+  {
+    "key": "0109",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的c"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的c",
+        "brief": "带扬抑符的c",
+        "sbrief": "带扬抑符的c"
+      }
+    }
+  },
+  {
+    "key": "010B",
+    "mappings": {
+      "default": {
+        "default": "带上点的c"
+      },
+      "mathspeak": {
+        "default": "带上点的c",
+        "brief": "带上点的c",
+        "sbrief": "带上点的c"
+      }
+    }
+  },
+  {
+    "key": "010D",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的c"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的c",
+        "brief": "带抑扬符的c",
+        "sbrief": "带抑扬符的c"
+      }
+    }
+  },
+  {
+    "key": "010F",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的d"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的d",
+        "brief": "带抑扬符的d",
+        "sbrief": "带抑扬符的d"
+      }
+    }
+  },
+  {
+    "key": "0113",
+    "mappings": {
+      "default": {
+        "default": "带横线的e"
+      },
+      "mathspeak": {
+        "default": "带横线的e",
+        "brief": "带横线的e",
+        "sbrief": "带横线的e"
+      }
+    }
+  },
+  {
+    "key": "0115",
+    "mappings": {
+      "default": {
+        "default": "带短音符的e"
+      },
+      "mathspeak": {
+        "default": "带短音符的e",
+        "brief": "带短音符的e",
+        "sbrief": "带短音符的e"
+      }
+    }
+  },
+  {
+    "key": "0117",
+    "mappings": {
+      "default": {
+        "default": "带上点的e"
+      },
+      "mathspeak": {
+        "default": "带上点的e",
+        "brief": "带上点的e",
+        "sbrief": "带上点的e"
+      }
+    }
+  },
+  {
+    "key": "0119",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符的e"
+      },
+      "mathspeak": {
+        "default": "带鼻音符的e",
+        "brief": "带鼻音符的e",
+        "sbrief": "带鼻音符的e"
+      }
+    }
+  },
+  {
+    "key": "011B",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的e"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的e",
+        "brief": "带抑扬符的e",
+        "sbrief": "带抑扬符的e"
+      }
+    }
+  },
+  {
+    "key": "011D",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的g"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的g",
+        "brief": "带扬抑符的g",
+        "sbrief": "带扬抑符的g"
+      }
+    }
+  },
+  {
+    "key": "011F",
+    "mappings": {
+      "default": {
+        "default": "带短音符的g"
+      },
+      "mathspeak": {
+        "default": "带短音符的g",
+        "brief": "带短音符的g",
+        "sbrief": "带短音符的g"
+      }
+    }
+  },
+  {
+    "key": "0121",
+    "mappings": {
+      "default": {
+        "default": "带上点的g"
+      },
+      "mathspeak": {
+        "default": "带上点的g",
+        "brief": "带上点的g",
+        "sbrief": "带上点的g"
+      }
+    }
+  },
+  {
+    "key": "0123",
+    "mappings": {
+      "default": {
+        "default": "带软音符的g"
+      },
+      "mathspeak": {
+        "default": "带软音符的g",
+        "brief": "带软音符的g",
+        "sbrief": "带软音符的g"
+      }
+    }
+  },
+  {
+    "key": "0125",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的h"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的h",
+        "brief": "带扬抑符的h",
+        "sbrief": "带扬抑符的h"
+      }
+    }
+  },
+  {
+    "key": "0129",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的i"
+      },
+      "mathspeak": {
+        "default": "带波浪号的i",
+        "brief": "带波浪号的i",
+        "sbrief": "带波浪号的i"
+      }
+    }
+  },
+  {
+    "key": "012B",
+    "mappings": {
+      "default": {
+        "default": "带横线的i"
+      },
+      "mathspeak": {
+        "default": "带横线的i",
+        "brief": "带横线的i",
+        "sbrief": "带横线的i"
+      }
+    }
+  },
+  {
+    "key": "012D",
+    "mappings": {
+      "default": {
+        "default": "带短音符的i"
+      },
+      "mathspeak": {
+        "default": "带短音符的i",
+        "brief": "带短音符的i",
+        "sbrief": "带短音符的i"
+      }
+    }
+  },
+  {
+    "key": "012F",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符的i"
+      },
+      "mathspeak": {
+        "default": "带鼻音符的i",
+        "brief": "带鼻音符的i",
+        "sbrief": "带鼻音符的i"
+      }
+    }
+  },
+  {
+    "key": "0131",
+    "mappings": {
+      "default": {
+        "default": "无点的i"
+      },
+      "mathspeak": {
+        "default": "无点的i",
+        "brief": "无点的i",
+        "sbrief": "无点的i"
+      }
+    }
+  },
+  {
+    "key": "0135",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的j"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的j",
+        "brief": "带扬抑符的j",
+        "sbrief": "带扬抑符的j"
+      }
+    }
+  },
+  {
+    "key": "0137",
+    "mappings": {
+      "default": {
+        "default": "带软音符的k"
+      },
+      "mathspeak": {
+        "default": "带软音符的k",
+        "brief": "带软音符的k",
+        "sbrief": "带软音符的k"
+      }
+    }
+  },
+  {
+    "key": "013A",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的l"
+      },
+      "mathspeak": {
+        "default": "带扬音符的l",
+        "brief": "带扬音符的l",
+        "sbrief": "带扬音符的l"
+      }
+    }
+  },
+  {
+    "key": "013C",
+    "mappings": {
+      "default": {
+        "default": "带软音符的l"
+      },
+      "mathspeak": {
+        "default": "带软音符的l",
+        "brief": "带软音符的l",
+        "sbrief": "带软音符的l"
+      }
+    }
+  },
+  {
+    "key": "013E",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的l"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的l",
+        "brief": "带抑扬符的l",
+        "sbrief": "带抑扬符的l"
+      }
+    }
+  },
+  {
+    "key": "0140",
+    "mappings": {
+      "default": {
+        "default": "带中点的l"
+      },
+      "mathspeak": {
+        "default": "带中点的l",
+        "brief": "带中点的l",
+        "sbrief": "带中点的l"
+      }
+    }
+  },
+  {
+    "key": "0144",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的n"
+      },
+      "mathspeak": {
+        "default": "带扬音符的n",
+        "brief": "带扬音符的n",
+        "sbrief": "带扬音符的n"
+      }
+    }
+  },
+  {
+    "key": "0146",
+    "mappings": {
+      "default": {
+        "default": "带软音符的n"
+      },
+      "mathspeak": {
+        "default": "带软音符的n",
+        "brief": "带软音符的n",
+        "sbrief": "带软音符的n"
+      }
+    }
+  },
+  {
+    "key": "0148",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的n"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的n",
+        "brief": "带抑扬符的n",
+        "sbrief": "带抑扬符的n"
+      }
+    }
+  },
+  {
+    "key": "014D",
+    "mappings": {
+      "default": {
+        "default": "带横线的o"
+      },
+      "mathspeak": {
+        "default": "带横线的o",
+        "brief": "带横线的o",
+        "sbrief": "带横线的o"
+      }
+    }
+  },
+  {
+    "key": "014F",
+    "mappings": {
+      "default": {
+        "default": "带短音符的o"
+      },
+      "mathspeak": {
+        "default": "带短音符的o",
+        "brief": "带短音符的o",
+        "sbrief": "带短音符的o"
+      }
+    }
+  },
+  {
+    "key": "0151",
+    "mappings": {
+      "default": {
+        "default": "带双扬音符的o"
+      },
+      "mathspeak": {
+        "default": "带双扬音符的o",
+        "brief": "带双扬音符的o",
+        "sbrief": "带双扬音符的o"
+      }
+    }
+  },
+  {
+    "key": "0155",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的r"
+      },
+      "mathspeak": {
+        "default": "带扬音符的r",
+        "brief": "带扬音符的r",
+        "sbrief": "带扬音符的r"
+      }
+    }
+  },
+  {
+    "key": "0157",
+    "mappings": {
+      "default": {
+        "default": "带软音符的r"
+      },
+      "mathspeak": {
+        "default": "带软音符的r",
+        "brief": "带软音符的r",
+        "sbrief": "带软音符的r"
+      }
+    }
+  },
+  {
+    "key": "0159",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的r"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的r",
+        "brief": "带抑扬符的r",
+        "sbrief": "带抑扬符的r"
+      }
+    }
+  },
+  {
+    "key": "015B",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的s"
+      },
+      "mathspeak": {
+        "default": "带扬音符的s",
+        "brief": "带扬音符的s",
+        "sbrief": "带扬音符的s"
+      }
+    }
+  },
+  {
+    "key": "015D",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的s"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的s",
+        "brief": "带扬抑符的s",
+        "sbrief": "带扬抑符的s"
+      }
+    }
+  },
+  {
+    "key": "015F",
+    "mappings": {
+      "default": {
+        "default": "带软音符的s"
+      },
+      "mathspeak": {
+        "default": "带软音符的s",
+        "brief": "带软音符的s",
+        "sbrief": "带软音符的s"
+      }
+    }
+  },
+  {
+    "key": "0161",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的s"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的s",
+        "brief": "带抑扬符的s",
+        "sbrief": "带抑扬符的s"
+      }
+    }
+  },
+  {
+    "key": "0163",
+    "mappings": {
+      "default": {
+        "default": "带软音符的t"
+      },
+      "mathspeak": {
+        "default": "带软音符的t",
+        "brief": "带软音符的t",
+        "sbrief": "带软音符的t"
+      }
+    }
+  },
+  {
+    "key": "0165",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的t"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的t",
+        "brief": "带抑扬符的t",
+        "sbrief": "带抑扬符的t"
+      }
+    }
+  },
+  {
+    "key": "0169",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的u"
+      },
+      "mathspeak": {
+        "default": "带波浪号的u",
+        "brief": "带波浪号的u",
+        "sbrief": "带波浪号的u"
+      }
+    }
+  },
+  {
+    "key": "016B",
+    "mappings": {
+      "default": {
+        "default": "带横线的u"
+      },
+      "mathspeak": {
+        "default": "带横线的u",
+        "brief": "带横线的u",
+        "sbrief": "带横线的u"
+      }
+    }
+  },
+  {
+    "key": "016D",
+    "mappings": {
+      "default": {
+        "default": "带短音符的u"
+      },
+      "mathspeak": {
+        "default": "带短音符的u",
+        "brief": "带短音符的u",
+        "sbrief": "带短音符的u"
+      }
+    }
+  },
+  {
+    "key": "016F",
+    "mappings": {
+      "default": {
+        "default": "带圆圈符的u"
+      },
+      "mathspeak": {
+        "default": "带圆圈符的u",
+        "brief": "带圆圈符的u",
+        "sbrief": "带圆圈符的u"
+      }
+    }
+  },
+  {
+    "key": "0171",
+    "mappings": {
+      "default": {
+        "default": "带双扬音符的u"
+      },
+      "mathspeak": {
+        "default": "带双扬音符的u",
+        "brief": "带双扬音符的u",
+        "sbrief": "带双扬音符的u"
+      }
+    }
+  },
+  {
+    "key": "0173",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符的u"
+      },
+      "mathspeak": {
+        "default": "带鼻音符的u",
+        "brief": "带鼻音符的u",
+        "sbrief": "带鼻音符的u"
+      }
+    }
+  },
+  {
+    "key": "0175",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的w"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的w",
+        "brief": "带扬抑符的w",
+        "sbrief": "带扬抑符的w"
+      }
+    }
+  },
+  {
+    "key": "0177",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的y"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的y",
+        "brief": "带扬抑符的y",
+        "sbrief": "带扬抑符的y"
+      }
+    }
+  },
+  {
+    "key": "017A",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的z"
+      },
+      "mathspeak": {
+        "default": "带扬音符的z",
+        "brief": "带扬音符的z",
+        "sbrief": "带扬音符的z"
+      }
+    }
+  },
+  {
+    "key": "017C",
+    "mappings": {
+      "default": {
+        "default": "带上点的z"
+      },
+      "mathspeak": {
+        "default": "带上点的z",
+        "brief": "带上点的z",
+        "sbrief": "带上点的z"
+      }
+    }
+  },
+  {
+    "key": "017E",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的z"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的z",
+        "brief": "带抑扬符的z",
+        "sbrief": "带抑扬符的z"
+      }
+    }
+  },
+  {
+    "key": "01CE",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的a"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的a",
+        "brief": "带抑扬符的a",
+        "sbrief": "带抑扬符的a"
+      }
+    }
+  },
+  {
+    "key": "01D0",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的i"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的i",
+        "brief": "带抑扬符的i",
+        "sbrief": "带抑扬符的i"
+      }
+    }
+  },
+  {
+    "key": "01D2",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的o"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的o",
+        "brief": "带抑扬符的o",
+        "sbrief": "带抑扬符的o"
+      }
+    }
+  },
+  {
+    "key": "01D4",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的u"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的u",
+        "brief": "带抑扬符的u",
+        "sbrief": "带抑扬符的u"
+      }
+    }
+  },
+  {
+    "key": "01E7",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的g"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的g",
+        "brief": "带抑扬符的g",
+        "sbrief": "带抑扬符的g"
+      }
+    }
+  },
+  {
+    "key": "01E9",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的k"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的k",
+        "brief": "带抑扬符的k",
+        "sbrief": "带抑扬符的k"
+      }
+    }
+  },
+  {
+    "key": "01EB",
+    "mappings": {
+      "default": {
+        "default": "带鼻音符的o"
+      },
+      "mathspeak": {
+        "default": "带鼻音符的o",
+        "brief": "带鼻音符的o",
+        "sbrief": "带鼻音符的o"
+      }
+    }
+  },
+  {
+    "key": "01F0",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的j"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的j",
+        "brief": "带抑扬符的j",
+        "sbrief": "带抑扬符的j"
+      }
+    }
+  },
+  {
+    "key": "01F5",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的g"
+      },
+      "mathspeak": {
+        "default": "带扬音符的g",
+        "brief": "带扬音符的g",
+        "sbrief": "带扬音符的g"
+      }
+    }
+  },
+  {
+    "key": "01F9",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的n"
+      },
+      "mathspeak": {
+        "default": "带抑音符的n",
+        "brief": "带抑音符的n",
+        "sbrief": "带抑音符的n"
+      }
+    }
+  },
+  {
+    "key": "0201",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的a"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的a",
+        "brief": "带双抑音符的a",
+        "sbrief": "带双抑音符的a"
+      }
+    }
+  },
+  {
+    "key": "0203",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的a"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的a",
+        "brief": "带倒短音符的a",
+        "sbrief": "带倒短音符的a"
+      }
+    }
+  },
+  {
+    "key": "0205",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的e"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的e",
+        "brief": "带双抑音符的e",
+        "sbrief": "带双抑音符的e"
+      }
+    }
+  },
+  {
+    "key": "0207",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的e"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的e",
+        "brief": "带倒短音符的e",
+        "sbrief": "带倒短音符的e"
+      }
+    }
+  },
+  {
+    "key": "0209",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的i"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的i",
+        "brief": "带双抑音符的i",
+        "sbrief": "带双抑音符的i"
+      }
+    }
+  },
+  {
+    "key": "020B",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的i"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的i",
+        "brief": "带倒短音符的i",
+        "sbrief": "带倒短音符的i"
+      }
+    }
+  },
+  {
+    "key": "020D",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的o"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的o",
+        "brief": "带双抑音符的o",
+        "sbrief": "带双抑音符的o"
+      }
+    }
+  },
+  {
+    "key": "020F",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的o"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的o",
+        "brief": "带倒短音符的o",
+        "sbrief": "带倒短音符的o"
+      }
+    }
+  },
+  {
+    "key": "0211",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的r"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的r",
+        "brief": "带双抑音符的r",
+        "sbrief": "带双抑音符的r"
+      }
+    }
+  },
+  {
+    "key": "0213",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的r"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的r",
+        "brief": "带倒短音符的r",
+        "sbrief": "带倒短音符的r"
+      }
+    }
+  },
+  {
+    "key": "0215",
+    "mappings": {
+      "default": {
+        "default": "带双抑音符的u"
+      },
+      "mathspeak": {
+        "default": "带双抑音符的u",
+        "brief": "带双抑音符的u",
+        "sbrief": "带双抑音符的u"
+      }
+    }
+  },
+  {
+    "key": "0217",
+    "mappings": {
+      "default": {
+        "default": "带倒短音符的u"
+      },
+      "mathspeak": {
+        "default": "带倒短音符的u",
+        "brief": "带倒短音符的u",
+        "sbrief": "带倒短音符的u"
+      }
+    }
+  },
+  {
+    "key": "0219",
+    "mappings": {
+      "default": {
+        "default": "带下逗号的s"
+      },
+      "mathspeak": {
+        "default": "带下逗号的s",
+        "brief": "带下逗号的s",
+        "sbrief": "带下逗号的s"
+      }
+    }
+  },
+  {
+    "key": "021B",
+    "mappings": {
+      "default": {
+        "default": "带下逗号的t"
+      },
+      "mathspeak": {
+        "default": "带下逗号的t",
+        "brief": "带下逗号的t",
+        "sbrief": "带下逗号的t"
+      }
+    }
+  },
+  {
+    "key": "021F",
+    "mappings": {
+      "default": {
+        "default": "带抑扬符的h"
+      },
+      "mathspeak": {
+        "default": "带抑扬符的h",
+        "brief": "带抑扬符的h",
+        "sbrief": "带抑扬符的h"
+      }
+    }
+  },
+  {
+    "key": "0227",
+    "mappings": {
+      "default": {
+        "default": "带上点的a"
+      },
+      "mathspeak": {
+        "default": "带上点的a",
+        "brief": "带上点的a",
+        "sbrief": "带上点的a"
+      }
+    }
+  },
+  {
+    "key": "0229",
+    "mappings": {
+      "default": {
+        "default": "带软音符的e"
+      },
+      "mathspeak": {
+        "default": "带软音符的e",
+        "brief": "带软音符的e",
+        "sbrief": "带软音符的e"
+      }
+    }
+  },
+  {
+    "key": "022F",
+    "mappings": {
+      "default": {
+        "default": "带上点的o"
+      },
+      "mathspeak": {
+        "default": "带上点的o",
+        "brief": "带上点的o",
+        "sbrief": "带上点的o"
+      }
+    }
+  },
+  {
+    "key": "0233",
+    "mappings": {
+      "default": {
+        "default": "带横线的y"
+      },
+      "mathspeak": {
+        "default": "带横线的y",
+        "brief": "带横线的y",
+        "sbrief": "带横线的y"
+      }
+    }
+  },
+  {
+    "key": "0237",
+    "mappings": {
+      "default": {
+        "default": "无点的j"
+      },
+      "mathspeak": {
+        "default": "无点的j",
+        "brief": "无点的j",
+        "sbrief": "无点的j"
+      }
+    }
+  },
+  {
+    "key": "1E01",
+    "mappings": {
+      "default": {
+        "default": "带下圆圈符的a"
+      },
+      "mathspeak": {
+        "default": "带下圆圈符的a",
+        "brief": "带下圆圈符的a",
+        "sbrief": "带下圆圈符的a"
+      }
+    }
+  },
+  {
+    "key": "1E03",
+    "mappings": {
+      "default": {
+        "default": "带上点的b"
+      },
+      "mathspeak": {
+        "default": "带上点的b",
+        "brief": "带上点的b",
+        "sbrief": "带上点的b"
+      }
+    }
+  },
+  {
+    "key": "1E05",
+    "mappings": {
+      "default": {
+        "default": "带下点的b"
+      },
+      "mathspeak": {
+        "default": "带下点的b",
+        "brief": "带下点的b",
+        "sbrief": "带下点的b"
+      }
+    }
+  },
+  {
+    "key": "1E07",
+    "mappings": {
+      "default": {
+        "default": "带下横线的b"
+      },
+      "mathspeak": {
+        "default": "带下横线的b",
+        "brief": "带下横线的b",
+        "sbrief": "带下横线的b"
+      }
+    }
+  },
+  {
+    "key": "1E0B",
+    "mappings": {
+      "default": {
+        "default": "带上点的d"
+      },
+      "mathspeak": {
+        "default": "带上点的d",
+        "brief": "带上点的d",
+        "sbrief": "带上点的d"
+      }
+    }
+  },
+  {
+    "key": "1E0D",
+    "mappings": {
+      "default": {
+        "default": "带下点的d"
+      },
+      "mathspeak": {
+        "default": "带下点的d",
+        "brief": "带下点的d",
+        "sbrief": "带下点的d"
+      }
+    }
+  },
+  {
+    "key": "1E0F",
+    "mappings": {
+      "default": {
+        "default": "带下横线的d"
+      },
+      "mathspeak": {
+        "default": "带下横线的d",
+        "brief": "带下横线的d",
+        "sbrief": "带下横线的d"
+      }
+    }
+  },
+  {
+    "key": "1E11",
+    "mappings": {
+      "default": {
+        "default": "带软音符的d"
+      },
+      "mathspeak": {
+        "default": "带软音符的d",
+        "brief": "带软音符的d",
+        "sbrief": "带软音符的d"
+      }
+    }
+  },
+  {
+    "key": "1E13",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的d"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的d",
+        "brief": "带下扬抑符的d",
+        "sbrief": "带下扬抑符的d"
+      }
+    }
+  },
+  {
+    "key": "1E19",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的e"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的e",
+        "brief": "带下扬抑符的e",
+        "sbrief": "带下扬抑符的e"
+      }
+    }
+  },
+  {
+    "key": "1E1B",
+    "mappings": {
+      "default": {
+        "default": "带下波浪号的e"
+      },
+      "mathspeak": {
+        "default": "带下波浪号的e",
+        "brief": "带下波浪号的e",
+        "sbrief": "带下波浪号的e"
+      }
+    }
+  },
+  {
+    "key": "1E1F",
+    "mappings": {
+      "default": {
+        "default": "带上点的f"
+      },
+      "mathspeak": {
+        "default": "带上点的f",
+        "brief": "带上点的f",
+        "sbrief": "带上点的f"
+      }
+    }
+  },
+  {
+    "key": "1E21",
+    "mappings": {
+      "default": {
+        "default": "带横线的g"
+      },
+      "mathspeak": {
+        "default": "带横线的g",
+        "brief": "带横线的g",
+        "sbrief": "带横线的g"
+      }
+    }
+  },
+  {
+    "key": "1E23",
+    "mappings": {
+      "default": {
+        "default": "带上点的h"
+      },
+      "mathspeak": {
+        "default": "带上点的h",
+        "brief": "带上点的h",
+        "sbrief": "带上点的h"
+      }
+    }
+  },
+  {
+    "key": "1E25",
+    "mappings": {
+      "default": {
+        "default": "带下点的h"
+      },
+      "mathspeak": {
+        "default": "带下点的h",
+        "brief": "带下点的h",
+        "sbrief": "带下点的h"
+      }
+    }
+  },
+  {
+    "key": "1E27",
+    "mappings": {
+      "default": {
+        "default": "带分音符的h"
+      },
+      "mathspeak": {
+        "default": "带分音符的h",
+        "brief": "带分音符的h",
+        "sbrief": "带分音符的h"
+      }
+    }
+  },
+  {
+    "key": "1E29",
+    "mappings": {
+      "default": {
+        "default": "带软音符的h"
+      },
+      "mathspeak": {
+        "default": "带软音符的h",
+        "brief": "带软音符的h",
+        "sbrief": "带软音符的h"
+      }
+    }
+  },
+  {
+    "key": "1E2B",
+    "mappings": {
+      "default": {
+        "default": "带下短音符的h"
+      },
+      "mathspeak": {
+        "default": "带下短音符的h",
+        "brief": "带下短音符的h",
+        "sbrief": "带下短音符的h"
+      }
+    }
+  },
+  {
+    "key": "1E2D",
+    "mappings": {
+      "default": {
+        "default": "带下波浪号的i"
+      },
+      "mathspeak": {
+        "default": "带下波浪号的i",
+        "brief": "带下波浪号的i",
+        "sbrief": "带下波浪号的i"
+      }
+    }
+  },
+  {
+    "key": "1E31",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的k"
+      },
+      "mathspeak": {
+        "default": "带扬音符的k",
+        "brief": "带扬音符的k",
+        "sbrief": "带扬音符的k"
+      }
+    }
+  },
+  {
+    "key": "1E33",
+    "mappings": {
+      "default": {
+        "default": "带下点的k"
+      },
+      "mathspeak": {
+        "default": "带下点的k",
+        "brief": "带下点的k",
+        "sbrief": "带下点的k"
+      }
+    }
+  },
+  {
+    "key": "1E35",
+    "mappings": {
+      "default": {
+        "default": "带下横线的k"
+      },
+      "mathspeak": {
+        "default": "带下横线的k",
+        "brief": "带下横线的k",
+        "sbrief": "带下横线的k"
+      }
+    }
+  },
+  {
+    "key": "1E37",
+    "mappings": {
+      "default": {
+        "default": "带下点的l"
+      },
+      "mathspeak": {
+        "default": "带下点的l",
+        "brief": "带下点的l",
+        "sbrief": "带下点的l"
+      }
+    }
+  },
+  {
+    "key": "1E3B",
+    "mappings": {
+      "default": {
+        "default": "带下横线的l"
+      },
+      "mathspeak": {
+        "default": "带下横线的l",
+        "brief": "带下横线的l",
+        "sbrief": "带下横线的l"
+      }
+    }
+  },
+  {
+    "key": "1E3D",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的l"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的l",
+        "brief": "带下扬抑符的l",
+        "sbrief": "带下扬抑符的l"
+      }
+    }
+  },
+  {
+    "key": "1E3F",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的m"
+      },
+      "mathspeak": {
+        "default": "带扬音符的m",
+        "brief": "带扬音符的m",
+        "sbrief": "带扬音符的m"
+      }
+    }
+  },
+  {
+    "key": "1E41",
+    "mappings": {
+      "default": {
+        "default": "带上点的m"
+      },
+      "mathspeak": {
+        "default": "带上点的m",
+        "brief": "带上点的m",
+        "sbrief": "带上点的m"
+      }
+    }
+  },
+  {
+    "key": "1E43",
+    "mappings": {
+      "default": {
+        "default": "带下点的m"
+      },
+      "mathspeak": {
+        "default": "带下点的m",
+        "brief": "带下点的m",
+        "sbrief": "带下点的m"
+      }
+    }
+  },
+  {
+    "key": "1E45",
+    "mappings": {
+      "default": {
+        "default": "带上点的n"
+      },
+      "mathspeak": {
+        "default": "带上点的n",
+        "brief": "带上点的n",
+        "sbrief": "带上点的n"
+      }
+    }
+  },
+  {
+    "key": "1E47",
+    "mappings": {
+      "default": {
+        "default": "带下点的n"
+      },
+      "mathspeak": {
+        "default": "带下点的n",
+        "brief": "带下点的n",
+        "sbrief": "带下点的n"
+      }
+    }
+  },
+  {
+    "key": "1E49",
+    "mappings": {
+      "default": {
+        "default": "带下横线的n"
+      },
+      "mathspeak": {
+        "default": "带下横线的n",
+        "brief": "带下横线的n",
+        "sbrief": "带下横线的n"
+      }
+    }
+  },
+  {
+    "key": "1E4B",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的n"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的n",
+        "brief": "带下扬抑符的n",
+        "sbrief": "带下扬抑符的n"
+      }
+    }
+  },
+  {
+    "key": "1E55",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的p"
+      },
+      "mathspeak": {
+        "default": "带扬音符的p",
+        "brief": "带扬音符的p",
+        "sbrief": "带扬音符的p"
+      }
+    }
+  },
+  {
+    "key": "1E57",
+    "mappings": {
+      "default": {
+        "default": "带上点的p"
+      },
+      "mathspeak": {
+        "default": "带上点的p",
+        "brief": "带上点的p",
+        "sbrief": "带上点的p"
+      }
+    }
+  },
+  {
+    "key": "1E59",
+    "mappings": {
+      "default": {
+        "default": "带上点的r"
+      },
+      "mathspeak": {
+        "default": "带上点的r",
+        "brief": "带上点的r",
+        "sbrief": "带上点的r"
+      }
+    }
+  },
+  {
+    "key": "1E5B",
+    "mappings": {
+      "default": {
+        "default": "带下点的r"
+      },
+      "mathspeak": {
+        "default": "带下点的r",
+        "brief": "带下点的r",
+        "sbrief": "带下点的r"
+      }
+    }
+  },
+  {
+    "key": "1E5F",
+    "mappings": {
+      "default": {
+        "default": "带下横线的r"
+      },
+      "mathspeak": {
+        "default": "带下横线的r",
+        "brief": "带下横线的r",
+        "sbrief": "带下横线的r"
+      }
+    }
+  },
+  {
+    "key": "1E61",
+    "mappings": {
+      "default": {
+        "default": "带上点的s"
+      },
+      "mathspeak": {
+        "default": "带上点的s",
+        "brief": "带上点的s",
+        "sbrief": "带上点的s"
+      }
+    }
+  },
+  {
+    "key": "1E63",
+    "mappings": {
+      "default": {
+        "default": "带下点的s"
+      },
+      "mathspeak": {
+        "default": "带下点的s",
+        "brief": "带下点的s",
+        "sbrief": "带下点的s"
+      }
+    }
+  },
+  {
+    "key": "1E6B",
+    "mappings": {
+      "default": {
+        "default": "带上点的t"
+      },
+      "mathspeak": {
+        "default": "带上点的t",
+        "brief": "带上点的t",
+        "sbrief": "带上点的t"
+      }
+    }
+  },
+  {
+    "key": "1E6D",
+    "mappings": {
+      "default": {
+        "default": "带下点的t"
+      },
+      "mathspeak": {
+        "default": "带下点的t",
+        "brief": "带下点的t",
+        "sbrief": "带下点的t"
+      }
+    }
+  },
+  {
+    "key": "1E6F",
+    "mappings": {
+      "default": {
+        "default": "带下横线的t"
+      },
+      "mathspeak": {
+        "default": "带下横线的t",
+        "brief": "带下横线的t",
+        "sbrief": "带下横线的t"
+      }
+    }
+  },
+  {
+    "key": "1E71",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的t"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的t",
+        "brief": "带下扬抑符的t",
+        "sbrief": "带下扬抑符的t"
+      }
+    }
+  },
+  {
+    "key": "1E73",
+    "mappings": {
+      "default": {
+        "default": "带下分音符的u"
+      },
+      "mathspeak": {
+        "default": "带下分音符的u",
+        "brief": "带下分音符的u",
+        "sbrief": "带下分音符的u"
+      }
+    }
+  },
+  {
+    "key": "1E75",
+    "mappings": {
+      "default": {
+        "default": "带下波浪号的u"
+      },
+      "mathspeak": {
+        "default": "带下波浪号的u",
+        "brief": "带下波浪号的u",
+        "sbrief": "带下波浪号的u"
+      }
+    }
+  },
+  {
+    "key": "1E77",
+    "mappings": {
+      "default": {
+        "default": "带下扬抑符的u"
+      },
+      "mathspeak": {
+        "default": "带下扬抑符的u",
+        "brief": "带下扬抑符的u",
+        "sbrief": "带下扬抑符的u"
+      }
+    }
+  },
+  {
+    "key": "1E7D",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的v"
+      },
+      "mathspeak": {
+        "default": "带波浪号的v",
+        "brief": "带波浪号的v",
+        "sbrief": "带波浪号的v"
+      }
+    }
+  },
+  {
+    "key": "1E7F",
+    "mappings": {
+      "default": {
+        "default": "带下点的v"
+      },
+      "mathspeak": {
+        "default": "带下点的v",
+        "brief": "带下点的v",
+        "sbrief": "带下点的v"
+      }
+    }
+  },
+  {
+    "key": "1E81",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的w"
+      },
+      "mathspeak": {
+        "default": "带抑音符的w",
+        "brief": "带抑音符的w",
+        "sbrief": "带抑音符的w"
+      }
+    }
+  },
+  {
+    "key": "1E83",
+    "mappings": {
+      "default": {
+        "default": "带扬音符的w"
+      },
+      "mathspeak": {
+        "default": "带扬音符的w",
+        "brief": "带扬音符的w",
+        "sbrief": "带扬音符的w"
+      }
+    }
+  },
+  {
+    "key": "1E85",
+    "mappings": {
+      "default": {
+        "default": "带分音符的w"
+      },
+      "mathspeak": {
+        "default": "带分音符的w",
+        "brief": "带分音符的w",
+        "sbrief": "带分音符的w"
+      }
+    }
+  },
+  {
+    "key": "1E87",
+    "mappings": {
+      "default": {
+        "default": "带上点的w"
+      },
+      "mathspeak": {
+        "default": "带上点的w",
+        "brief": "带上点的w",
+        "sbrief": "带上点的w"
+      }
+    }
+  },
+  {
+    "key": "1E89",
+    "mappings": {
+      "default": {
+        "default": "带下点的w"
+      },
+      "mathspeak": {
+        "default": "带下点的w",
+        "brief": "带下点的w",
+        "sbrief": "带下点的w"
+      }
+    }
+  },
+  {
+    "key": "1E8B",
+    "mappings": {
+      "default": {
+        "default": "带上点的x"
+      },
+      "mathspeak": {
+        "default": "带上点的x",
+        "brief": "带上点的x",
+        "sbrief": "带上点的x"
+      }
+    }
+  },
+  {
+    "key": "1E8D",
+    "mappings": {
+      "default": {
+        "default": "带分音符的x"
+      },
+      "mathspeak": {
+        "default": "带分音符的x",
+        "brief": "带分音符的x",
+        "sbrief": "带分音符的x"
+      }
+    }
+  },
+  {
+    "key": "1E8F",
+    "mappings": {
+      "default": {
+        "default": "带上点的y"
+      },
+      "mathspeak": {
+        "default": "带上点的y",
+        "brief": "带上点的y",
+        "sbrief": "带上点的y"
+      }
+    }
+  },
+  {
+    "key": "1E91",
+    "mappings": {
+      "default": {
+        "default": "带扬抑符的z"
+      },
+      "mathspeak": {
+        "default": "带扬抑符的z",
+        "brief": "带扬抑符的z",
+        "sbrief": "带扬抑符的z"
+      }
+    }
+  },
+  {
+    "key": "1E93",
+    "mappings": {
+      "default": {
+        "default": "带下点的z"
+      },
+      "mathspeak": {
+        "default": "带下点的z",
+        "brief": "带下点的z",
+        "sbrief": "带下点的z"
+      }
+    }
+  },
+  {
+    "key": "1E95",
+    "mappings": {
+      "default": {
+        "default": "带下横线的z"
+      },
+      "mathspeak": {
+        "default": "带下横线的z",
+        "brief": "带下横线的z",
+        "sbrief": "带下横线的z"
+      }
+    }
+  },
+  {
+    "key": "1E96",
+    "mappings": {
+      "default": {
+        "default": "带下横线的h"
+      },
+      "mathspeak": {
+        "default": "带下横线的h",
+        "brief": "带下横线的h",
+        "sbrief": "带下横线的h"
+      }
+    }
+  },
+  {
+    "key": "1E97",
+    "mappings": {
+      "default": {
+        "default": "带分音符的t"
+      },
+      "mathspeak": {
+        "default": "带分音符的t",
+        "brief": "带分音符的t",
+        "sbrief": "带分音符的t"
+      }
+    }
+  },
+  {
+    "key": "1E98",
+    "mappings": {
+      "default": {
+        "default": "带圆圈符的w"
+      },
+      "mathspeak": {
+        "default": "带圆圈符的w",
+        "brief": "带圆圈符的w",
+        "sbrief": "带圆圈符的w"
+      }
+    }
+  },
+  {
+    "key": "1E99",
+    "mappings": {
+      "default": {
+        "default": "带圆圈符的y"
+      },
+      "mathspeak": {
+        "default": "带圆圈符的y",
+        "brief": "带圆圈符的y",
+        "sbrief": "带圆圈符的y"
+      }
+    }
+  },
+  {
+    "key": "1E9A",
+    "mappings": {
+      "default": {
+        "default": "带右半圈的a"
+      },
+      "mathspeak": {
+        "default": "带右半圈的a",
+        "brief": "带右半圈的a",
+        "sbrief": "带右半圈的a"
+      }
+    }
+  },
+  {
+    "key": "1EA1",
+    "mappings": {
+      "default": {
+        "default": "带下点的a"
+      },
+      "mathspeak": {
+        "default": "带下点的a",
+        "brief": "带下点的a",
+        "sbrief": "带下点的a"
+      }
+    }
+  },
+  {
+    "key": "1EA3",
+    "mappings": {
+      "default": {
+        "default": "带钩符的a"
+      },
+      "mathspeak": {
+        "default": "带钩符的a",
+        "brief": "带钩符的a",
+        "sbrief": "带钩符的a"
+      }
+    }
+  },
+  {
+    "key": "1EB9",
+    "mappings": {
+      "default": {
+        "default": "带下点的e"
+      },
+      "mathspeak": {
+        "default": "带下点的e",
+        "brief": "带下点的e",
+        "sbrief": "带下点的e"
+      }
+    }
+  },
+  {
+    "key": "1EBB",
+    "mappings": {
+      "default": {
+        "default": "带钩符的e"
+      },
+      "mathspeak": {
+        "default": "带钩符的e",
+        "brief": "带钩符的e",
+        "sbrief": "带钩符的e"
+      }
+    }
+  },
+  {
+    "key": "1EBD",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的e"
+      },
+      "mathspeak": {
+        "default": "带波浪号的e",
+        "brief": "带波浪号的e",
+        "sbrief": "带波浪号的e"
+      }
+    }
+  },
+  {
+    "key": "1EC9",
+    "mappings": {
+      "default": {
+        "default": "带钩符的i"
+      },
+      "mathspeak": {
+        "default": "带钩符的i",
+        "brief": "带钩符的i",
+        "sbrief": "带钩符的i"
+      }
+    }
+  },
+  {
+    "key": "1ECB",
+    "mappings": {
+      "default": {
+        "default": "带下点的i"
+      },
+      "mathspeak": {
+        "default": "带下点的i",
+        "brief": "带下点的i",
+        "sbrief": "带下点的i"
+      }
+    }
+  },
+  {
+    "key": "1ECD",
+    "mappings": {
+      "default": {
+        "default": "带下点的o"
+      },
+      "mathspeak": {
+        "default": "带下点的o",
+        "brief": "带下点的o",
+        "sbrief": "带下点的o"
+      }
+    }
+  },
+  {
+    "key": "1ECF",
+    "mappings": {
+      "default": {
+        "default": "带钩符的o"
+      },
+      "mathspeak": {
+        "default": "带钩符的o",
+        "brief": "带钩符的o",
+        "sbrief": "带钩符的o"
+      }
+    }
+  },
+  {
+    "key": "1EE5",
+    "mappings": {
+      "default": {
+        "default": "带下点的u"
+      },
+      "mathspeak": {
+        "default": "带下点的u",
+        "brief": "带下点的u",
+        "sbrief": "带下点的u"
+      }
+    }
+  },
+  {
+    "key": "1EE7",
+    "mappings": {
+      "default": {
+        "default": "带钩符的u"
+      },
+      "mathspeak": {
+        "default": "带钩符的u",
+        "brief": "带钩符的u",
+        "sbrief": "带钩符的u"
+      }
+    }
+  },
+  {
+    "key": "1EF3",
+    "mappings": {
+      "default": {
+        "default": "带抑音符的y"
+      },
+      "mathspeak": {
+        "default": "带抑音符的y",
+        "brief": "带抑音符的y",
+        "sbrief": "带抑音符的y"
+      }
+    }
+  },
+  {
+    "key": "1EF5",
+    "mappings": {
+      "default": {
+        "default": "带下点的y"
+      },
+      "mathspeak": {
+        "default": "带下点的y",
+        "brief": "带下点的y",
+        "sbrief": "带下点的y"
+      }
+    }
+  },
+  {
+    "key": "1EF7",
+    "mappings": {
+      "default": {
+        "default": "带钩符的y"
+      },
+      "mathspeak": {
+        "default": "带钩符的y",
+        "brief": "带钩符的y",
+        "sbrief": "带钩符的y"
+      }
+    }
+  },
+  {
+    "key": "1EF9",
+    "mappings": {
+      "default": {
+        "default": "带波浪号的y"
+      },
+      "mathspeak": {
+        "default": "带波浪号的y",
+        "brief": "带波浪号的y",
+        "sbrief": "带波浪号的y"
+      }
+    }
+  }
+]

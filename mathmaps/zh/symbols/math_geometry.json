@@ -1,0 +1,2373 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细水平线"
+      }
+    },
+    "key": "2500"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗水平线"
+      }
+    },
+    "key": "2501"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细垂直线"
+      }
+    },
+    "key": "2502"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗垂直线"
+      }
+    },
+    "key": "2503"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细三虚线水平线"
+      }
+    },
+    "key": "2504"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗三虚线水平线"
+      }
+    },
+    "key": "2505"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细三虚线垂直线"
+      }
+    },
+    "key": "2506"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗三虚线垂直线"
+      }
+    },
+    "key": "2507"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细四虚线水平线"
+      }
+    },
+    "key": "2508"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗四虚线水平线"
+      }
+    },
+    "key": "2509"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细四虚线垂直线"
+      }
+    },
+    "key": "250A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗四虚线垂直线"
+      }
+    },
+    "key": "250B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细下和右"
+      }
+    },
+    "key": "250C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下细线和右粗线"
+      }
+    },
+    "key": "250D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下粗线和右细线"
+      }
+    },
+    "key": "250E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗下和右"
+      }
+    },
+    "key": "250F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细下和左"
+      }
+    },
+    "key": "2510"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下细线和左粗线"
+      }
+    },
+    "key": "2511"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下粗线和左细线"
+      }
+    },
+    "key": "2512"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗下和左"
+      }
+    },
+    "key": "2513"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细上和右"
+      }
+    },
+    "key": "2514"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上细线和右粗线"
+      }
+    },
+    "key": "2515"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上粗线和右细线"
+      }
+    },
+    "key": "2516"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗上和右"
+      }
+    },
+    "key": "2517"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细上和左"
+      }
+    },
+    "key": "2518"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上细线和左粗线"
+      }
+    },
+    "key": "2519"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上粗线和左细线"
+      }
+    },
+    "key": "251A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗上和左"
+      }
+    },
+    "key": "251B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细垂直线和右"
+      }
+    },
+    "key": "251C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直细线和右粗线"
+      }
+    },
+    "key": "251D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上粗线和右下细线"
+      }
+    },
+    "key": "251E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下粗线和右上细线"
+      }
+    },
+    "key": "251F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直粗线和右细线"
+      }
+    },
+    "key": "2520"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下细线和右上粗线"
+      }
+    },
+    "key": "2521"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上细线和右下粗线"
+      }
+    },
+    "key": "2522"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗垂直线和右"
+      }
+    },
+    "key": "2523"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细垂直线和左"
+      }
+    },
+    "key": "2524"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直细线和左粗线"
+      }
+    },
+    "key": "2525"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上粗线和左下细线"
+      }
+    },
+    "key": "2526"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下粗线和左上细线"
+      }
+    },
+    "key": "2527"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直粗线和左细线"
+      }
+    },
+    "key": "2528"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下细线和左上粗线"
+      }
+    },
+    "key": "2529"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上细线和左下粗线"
+      }
+    },
+    "key": "252A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗垂直线和左"
+      }
+    },
+    "key": "252B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细下和水平线"
+      }
+    },
+    "key": "252C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符左粗线和右下细线"
+      }
+    },
+    "key": "252D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符右粗线和左下细线"
+      }
+    },
+    "key": "252E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下细线和水平粗线"
+      }
+    },
+    "key": "252F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下粗线和水平细线"
+      }
+    },
+    "key": "2530"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符右细线和左下粗线"
+      }
+    },
+    "key": "2531"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符左细线和右下粗线"
+      }
+    },
+    "key": "2532"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗下和水平线"
+      }
+    },
+    "key": "2533"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细上和水平线"
+      }
+    },
+    "key": "2534"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符左粗线和右上细线"
+      }
+    },
+    "key": "2535"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符右粗线和左上细线"
+      }
+    },
+    "key": "2536"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上细线和水平粗线"
+      }
+    },
+    "key": "2537"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上粗线和水平细线"
+      }
+    },
+    "key": "2538"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符右细线和左上粗线"
+      }
+    },
+    "key": "2539"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符左细线和右上粗线"
+      }
+    },
+    "key": "253A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗上和水平线"
+      }
+    },
+    "key": "253B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细垂直线和水平线"
+      }
+    },
+    "key": "253C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符左粗线和右垂直细线"
+      }
+    },
+    "key": "253D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符右粗线和左垂直细线"
+      }
+    },
+    "key": "253E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直细线和水平粗线"
+      }
+    },
+    "key": "253F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上粗线和下水平细线"
+      }
+    },
+    "key": "2540"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下粗线和上水平细线"
+      }
+    },
+    "key": "2541"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直粗线和水平细线"
+      }
+    },
+    "key": "2542"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符左上粗线和右下细线"
+      }
+    },
+    "key": "2543"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符右上粗线和左下细线"
+      }
+    },
+    "key": "2544"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符左下粗线和右上细线"
+      }
+    },
+    "key": "2545"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符右下粗线和左上细线"
+      }
+    },
+    "key": "2546"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下细线和上水平粗线"
+      }
+    },
+    "key": "2547"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上细线和下水平粗线"
+      }
+    },
+    "key": "2548"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符右细线和左垂直粗线"
+      }
+    },
+    "key": "2549"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符左细线和右垂直粗线"
+      }
+    },
+    "key": "254A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗垂直线和水平线"
+      }
+    },
+    "key": "254B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细双虚线水平线"
+      }
+    },
+    "key": "254C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗双虚线水平线"
+      }
+    },
+    "key": "254D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细双虚线垂直线"
+      }
+    },
+    "key": "254E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗双虚线垂直线"
+      }
+    },
+    "key": "254F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双水平线"
+      }
+    },
+    "key": "2550"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双垂直线"
+      }
+    },
+    "key": "2551"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下单线和右双线"
+      }
+    },
+    "key": "2552"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下双线和右单线"
+      }
+    },
+    "key": "2553"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双下和右"
+      }
+    },
+    "key": "2554"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下单线和左双线"
+      }
+    },
+    "key": "2555"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下双线和左单线"
+      }
+    },
+    "key": "2556"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双下和左"
+      }
+    },
+    "key": "2557"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上单线和右双线"
+      }
+    },
+    "key": "2558"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上双线和右单线"
+      }
+    },
+    "key": "2559"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双上和右"
+      }
+    },
+    "key": "255A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上单线和左双线"
+      }
+    },
+    "key": "255B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上双线和左单线"
+      }
+    },
+    "key": "255C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双上和左"
+      }
+    },
+    "key": "255D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直单线和右双线"
+      }
+    },
+    "key": "255E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直双线和右单线"
+      }
+    },
+    "key": "255F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双垂直线和右"
+      }
+    },
+    "key": "2560"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直单线和左双线"
+      }
+    },
+    "key": "2561"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直双线和左单线"
+      }
+    },
+    "key": "2562"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双垂直线和左"
+      }
+    },
+    "key": "2563"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下单线和水平双线"
+      }
+    },
+    "key": "2564"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符下双线和水平单线"
+      }
+    },
+    "key": "2565"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双下和水平线"
+      }
+    },
+    "key": "2566"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上单线和水平双线"
+      }
+    },
+    "key": "2567"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上双线和水平单线"
+      }
+    },
+    "key": "2568"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双上和水平线"
+      }
+    },
+    "key": "2569"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直单线和水平双线"
+      }
+    },
+    "key": "256A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符垂直双线和水平单线"
+      }
+    },
+    "key": "256B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符双垂直线和水平线"
+      }
+    },
+    "key": "256C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细下右弧"
+      }
+    },
+    "key": "256D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细下左弧"
+      }
+    },
+    "key": "256E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细上左弧"
+      }
+    },
+    "key": "256F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细上右弧"
+      }
+    },
+    "key": "2570"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细对角右上到左下"
+      }
+    },
+    "key": "2571"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细对角左上到右下"
+      }
+    },
+    "key": "2572"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细对角交叉"
+      }
+    },
+    "key": "2573"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细左"
+      }
+    },
+    "key": "2574"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细上"
+      }
+    },
+    "key": "2575"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细右"
+      }
+    },
+    "key": "2576"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符细下"
+      }
+    },
+    "key": "2577"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗左"
+      }
+    },
+    "key": "2578"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗上"
+      }
+    },
+    "key": "2579"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗右"
+      }
+    },
+    "key": "257A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符粗下"
+      }
+    },
+    "key": "257B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符左细线和右粗线"
+      }
+    },
+    "key": "257C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上细线和下粗线"
+      }
+    },
+    "key": "257D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符左粗线和右细线"
+      }
+    },
+    "key": "257E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "制表符上粗线和下细线"
+      }
+    },
+    "key": "257F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上半块"
+      }
+    },
+    "key": "2580"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下八分之一块"
+      }
+    },
+    "key": "2581"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下四分之一块"
+      }
+    },
+    "key": "2582"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下八分之三块"
+      }
+    },
+    "key": "2583"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下半块"
+      }
+    },
+    "key": "2584"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下八分之五块"
+      }
+    },
+    "key": "2585"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下四分之三块"
+      }
+    },
+    "key": "2586"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下八分之七块"
+      }
+    },
+    "key": "2587"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心块"
+      }
+    },
+    "key": "2588"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左八分之七块"
+      }
+    },
+    "key": "2589"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左四分之三块"
+      }
+    },
+    "key": "258A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左八分之五块"
+      }
+    },
+    "key": "258B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左半块"
+      }
+    },
+    "key": "258C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左八分之三块"
+      }
+    },
+    "key": "258D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左四分之一块"
+      }
+    },
+    "key": "258E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左八分之一块"
+      }
+    },
+    "key": "258F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右半块"
+      }
+    },
+    "key": "2590"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "浅阴影"
+      }
+    },
+    "key": "2591"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中阴影"
+      }
+    },
+    "key": "2592"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "深阴影"
+      }
+    },
+    "key": "2593"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上八分之一块"
+      }
+    },
+    "key": "2594"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右八分之一块"
+      }
+    },
+    "key": "2595"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左下象限"
+      }
+    },
+    "key": "2596"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右下象限"
+      }
+    },
+    "key": "2597"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上象限"
+      }
+    },
+    "key": "2598"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上左下和右下象限"
+      }
+    },
+    "key": "2599"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上和右下象限"
+      }
+    },
+    "key": "259A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上右上和左下象限"
+      }
+    },
+    "key": "259B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上右上和右下象限"
+      }
+    },
+    "key": "259C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上象限"
+      }
+    },
+    "key": "259D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上和左下象限"
+      }
+    },
+    "key": "259E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上左下和右下象限"
+      }
+    },
+    "key": "259F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心正方形"
+      }
+    },
+    "key": "25A0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心正方形"
+      }
+    },
+    "key": "25A1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "圆角空心正方形"
+      }
+    },
+    "key": "25A2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心正方形含小实心正方形"
+      }
+    },
+    "key": "25A3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形水平填充"
+      }
+    },
+    "key": "25A4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形垂直填充"
+      }
+    },
+    "key": "25A5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形正交交叉填充"
+      }
+    },
+    "key": "25A6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形左上到右下斜线填充"
+      }
+    },
+    "key": "25A7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形右上到左下斜线填充"
+      }
+    },
+    "key": "25A8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形斜交叉填充"
+      }
+    },
+    "key": "25A9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心小正方形"
+      }
+    },
+    "key": "25AA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心小正方形"
+      }
+    },
+    "key": "25AB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心矩形"
+      }
+    },
+    "key": "25AC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心矩形"
+      }
+    },
+    "key": "25AD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心垂直矩形"
+      }
+    },
+    "key": "25AE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心垂直矩形"
+      }
+    },
+    "key": "25AF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心平行四边形"
+      }
+    },
+    "key": "25B0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心平行四边形"
+      }
+    },
+    "key": "25B1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向上三角形"
+      }
+    },
+    "key": "25B2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向上三角形"
+      }
+    },
+    "key": "25B3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向上小三角形"
+      }
+    },
+    "key": "25B4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向上小三角形"
+      }
+    },
+    "key": "25B5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向右三角形"
+      }
+    },
+    "key": "25B6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向右三角形"
+      }
+    },
+    "key": "25B7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向右小三角形"
+      }
+    },
+    "key": "25B8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向右小三角形"
+      }
+    },
+    "key": "25B9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向右指针"
+      }
+    },
+    "key": "25BA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向右指针"
+      }
+    },
+    "key": "25BB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向下三角形"
+      }
+    },
+    "key": "25BC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向下三角形"
+      }
+    },
+    "key": "25BD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向下小三角形"
+      }
+    },
+    "key": "25BE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向下小三角形"
+      }
+    },
+    "key": "25BF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向左三角形"
+      }
+    },
+    "key": "25C0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向左三角形"
+      }
+    },
+    "key": "25C1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向左小三角形"
+      }
+    },
+    "key": "25C2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向左小三角形"
+      }
+    },
+    "key": "25C3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向左指针"
+      }
+    },
+    "key": "25C4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向左指针"
+      }
+    },
+    "key": "25C5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心菱形"
+      }
+    },
+    "key": "25C6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心菱形"
+      }
+    },
+    "key": "25C7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心菱形含小实心菱形"
+      }
+    },
+    "key": "25C8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "鱼眼圆"
+      }
+    },
+    "key": "25C9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "菱形"
+      }
+    },
+    "key": "25CA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心圆"
+      }
+    },
+    "key": "25CB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "点线圆"
+      }
+    },
+    "key": "25CC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "垂直填充圆"
+      }
+    },
+    "key": "25CD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "同心圆"
+      }
+    },
+    "key": "25CE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心圆"
+      }
+    },
+    "key": "25CF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左半实心圆"
+      }
+    },
+    "key": "25D0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右半实心圆"
+      }
+    },
+    "key": "25D1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下半实心圆"
+      }
+    },
+    "key": "25D2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上半实心圆"
+      }
+    },
+    "key": "25D3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上象限实心圆"
+      }
+    },
+    "key": "25D4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "除左上象限外实心圆"
+      }
+    },
+    "key": "25D5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左半实心圆"
+      }
+    },
+    "key": "25D6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右半实心圆"
+      }
+    },
+    "key": "25D7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反色项目符号"
+      }
+    },
+    "key": "25D8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反色空心圆"
+      }
+    },
+    "key": "25D9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上半反色空心圆"
+      }
+    },
+    "key": "25DA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下半反色空心圆"
+      }
+    },
+    "key": "25DB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上四分之一圆弧"
+      }
+    },
+    "key": "25DC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上四分之一圆弧"
+      }
+    },
+    "key": "25DD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右下四分之一圆弧"
+      }
+    },
+    "key": "25DE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左下四分之一圆弧"
+      }
+    },
+    "key": "25DF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上半圆"
+      }
+    },
+    "key": "25E0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下半圆"
+      }
+    },
+    "key": "25E1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心右下三角形"
+      }
+    },
+    "key": "25E2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心左下三角形"
+      }
+    },
+    "key": "25E3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心左上三角形"
+      }
+    },
+    "key": "25E4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心右上三角形"
+      }
+    },
+    "key": "25E5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心项目符号"
+      }
+    },
+    "key": "25E6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形左半实心"
+      }
+    },
+    "key": "25E7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形右半实心"
+      }
+    },
+    "key": "25E8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形左上对角半实心"
+      }
+    },
+    "key": "25E9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形右下对角半实心"
+      }
+    },
+    "key": "25EA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心正方形加垂直平分线"
+      }
+    },
+    "key": "25EB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向上三角形带点"
+      }
+    },
+    "key": "25EC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "向上三角形左半实心"
+      }
+    },
+    "key": "25ED"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "向上三角形右半实心"
+      }
+    },
+    "key": "25EE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "大圆"
+      }
+    },
+    "key": "25EF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心正方形含左上象限"
+      }
+    },
+    "key": "25F0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心正方形含左下象限"
+      }
+    },
+    "key": "25F1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心正方形含右下象限"
+      }
+    },
+    "key": "25F2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心正方形含右上象限"
+      }
+    },
+    "key": "25F3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心圆含左上象限"
+      }
+    },
+    "key": "25F4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心圆含左下象限"
+      }
+    },
+    "key": "25F5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心圆含右下象限"
+      }
+    },
+    "key": "25F6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心圆含右上象限"
+      }
+    },
+    "key": "25F7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上三角形"
+      }
+    },
+    "key": "25F8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上三角形"
+      }
+    },
+    "key": "25F9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左下三角形"
+      }
+    },
+    "key": "25FA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心中等正方形"
+      }
+    },
+    "key": "25FB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心中等正方形"
+      }
+    },
+    "key": "25FC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心中小正方形"
+      }
+    },
+    "key": "25FD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心中小正方形"
+      }
+    },
+    "key": "25FE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右下三角形"
+      }
+    },
+    "key": "25FF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形上半实心"
+      }
+    },
+    "key": "2B12"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形下半实心"
+      }
+    },
+    "key": "2B13"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形右上对角半实心"
+      }
+    },
+    "key": "2B14"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "正方形左下对角半实心"
+      }
+    },
+    "key": "2B15"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "菱形左半实心"
+      }
+    },
+    "key": "2B16"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "菱形右半实心"
+      }
+    },
+    "key": "2B17"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "菱形上半实心"
+      }
+    },
+    "key": "2B18"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "菱形下半实心"
+      }
+    },
+    "key": "2B19"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "点线正方形"
+      }
+    },
+    "key": "2B1A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心大正方形"
+      }
+    },
+    "key": "2B1B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心大正方形"
+      }
+    },
+    "key": "2B1C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心极小正方形"
+      }
+    },
+    "key": "2B1D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心极小正方形"
+      }
+    },
+    "key": "2B1E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心五边形"
+      }
+    },
+    "key": "2B1F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心五边形"
+      }
+    },
+    "key": "2B20"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心六边形"
+      }
+    },
+    "key": "2B21"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心六边形"
+      }
+    },
+    "key": "2B22"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "水平实心六边形"
+      }
+    },
+    "key": "2B23"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心大圆"
+      }
+    },
+    "key": "2B24"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心中等菱形"
+      }
+    },
+    "key": "2B25"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心中等菱形"
+      }
+    },
+    "key": "2B26"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心中等菱形"
+      }
+    },
+    "key": "2B27"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心中等菱形"
+      }
+    },
+    "key": "2B28"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心小菱形"
+      }
+    },
+    "key": "2B29"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心小菱形"
+      }
+    },
+    "key": "2B2A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心小菱形"
+      }
+    },
+    "key": "2B2B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心水平椭圆"
+      }
+    },
+    "key": "2B2C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心水平椭圆"
+      }
+    },
+    "key": "2B2D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心垂直椭圆"
+      }
+    },
+    "key": "2B2E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心垂直椭圆"
+      }
+    },
+    "key": "2B2F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心中等星形"
+      }
+    },
+    "key": "2B50"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心小星形"
+      }
+    },
+    "key": "2B51"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心小星形"
+      }
+    },
+    "key": "2B52"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "实心向右五边形"
+      }
+    },
+    "key": "2B53"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心向右五边形"
+      }
+    },
+    "key": "2B54"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗线大圆"
+      }
+    },
+    "key": "2B55"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗椭圆内含椭圆"
+      }
+    },
+    "key": "2B56"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗线圈内含圆"
+      }
+    },
+    "key": "2B57"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗线圆"
+      }
+    },
+    "key": "2B58"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗线圈叉形"
+      }
+    },
+    "key": "2B59"
+  }
+]

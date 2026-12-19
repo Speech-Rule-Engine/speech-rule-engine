@@ -1,0 +1,31 @@
+{
+  "locale": "zh",
+  "factory": "clearspeak",
+  "information": "Chinese Clearspeak Roots tests (lightweight core).",
+  "tests": {
+    "Root001": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><msqrt><mn>2</mn></msqrt></mrow>",
+      "expected": "根号 2"
+    },
+    "Root002": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mn>3</mn><mo>+</mo><msqrt><mn>2</mn></msqrt></mrow>",
+      "expected": "3 加号 根号 2"
+    },
+    "RootCube": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mroot><mi>x</mi><mn>3</mn></mroot></mrow>",
+      "expected": "立方根 x"
+    },
+    "RootFifth": {
+      "test": true,
+      "preference": "default",
+      "input": "<mrow><mroot><mi>x</mi><mn>5</mn></mroot></mrow>",
+      "expected": "5 次方根 x"
+    }
+  }
+}

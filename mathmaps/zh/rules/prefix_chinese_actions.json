@@ -1,0 +1,173 @@
+{
+  "modality": "prefix",
+  "domain": "default",
+  "locale": "zh",
+  "kind": "actions",
+  "rules": [
+    [
+      "Action",
+      "numerator",
+      "[t] \"分子\" (pause:200)"
+    ],
+    [
+      "Action",
+      "denominator",
+      "[t] \"分母\" (pause:200)"
+    ],
+    [
+      "Action",
+      "base",
+      "[t] \"底\" (pause:200)"
+    ],
+    [
+      "Action",
+      "exponent",
+      "[t] \"指数\" (pause:200)"
+    ],
+    [
+      "Action",
+      "subscript",
+      "[t] \"下标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "overscript",
+      "[t] \"上标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "underscript",
+      "[t] \"下标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "radicand",
+      "[t] \"被开方数\" (pause:200)"
+    ],
+    [
+      "Action",
+      "index",
+      "[t] \"根指数\" (pause:200)"
+    ],
+    [
+      "Action",
+      "leftsub",
+      "[t] \"左下标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "leftsub-counted",
+      "[t] CSFordinalPosition; [t] \"左下标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "leftsuper",
+      "[t] \"左上标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "leftsuper-counted",
+      "[t] CSFordinalPosition; [t] \"左上标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "rightsub",
+      "[t] \"右下标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "rightsub-counted",
+      "[t] CSFordinalPosition; [t] \"右下标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "rightsuper",
+      "[t] \"右上标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "rightsuper-counted",
+      "[t] CSFordinalPosition; [t] \"右上标\" (pause:200)"
+    ],
+    [
+      "Action",
+      "choice",
+      "[t] \"组合式\" (pause:200)"
+    ],
+    [
+      "Action",
+      "select",
+      "[t] \"选择式\" (pause:200)"
+    ],
+    [
+      "Action",
+      "row",
+      "[t] CSFordinalPosition; [t] \"行\" (pause:200)"
+    ],
+    [
+      "Action",
+      "cell",
+      "[n] ../..; [t] CSFordinalPosition; [t] \"列\" (pause:200)"
+    ],
+    [
+      "Action",
+      "cell-simple",
+      "[t] CSFordinalPosition; [t] \"列\" (pause:200)"
+    ],
+    [
+      "Action",
+      "label",
+      "[t] \"标签\" (pause:200)"
+    ],
+    [
+      "Action",
+      "cases-case",
+      "[t] \"分段\"; [t] count(preceding-sibling::*)+1 (pause:200)"
+    ],
+    [
+      "Action",
+      "row-line",
+      "[t] count(preceding-sibling::*)+1 (join:\"\"); [t] \"行\" (pause:200)"
+    ],
+    [
+      "Action",
+      "row-case",
+      "[t] \"分段\"; [t] count(preceding-sibling::*)+1 (pause:200)"
+    ],
+    [
+      "Action",
+      "row-equation",
+      "[t] \"方程\"; [t] count(preceding-sibling::*)+1 (pause:200)"
+    ],
+    [
+      "Action",
+      "row-step",
+      "[t] count(preceding-sibling::*)+1 (join:\"\"); [t] \"步骤\" (pause:200)"
+    ],
+    [
+      "Action",
+      "row-row",
+      "[t] count(preceding-sibling::*)+1 (join:\"\"); [t] \"行\" (pause:200)"
+    ],
+    [
+      "Action",
+      "row-constraint",
+      "[t] \"条件\"; [t] count(preceding-sibling::*)+1 (pause:200)"
+    ],
+    [
+      "Action",
+      "cell-simple-short",
+      "[t] count(preceding-sibling::*)+1 (join:\"\"); [t] \"列\" (pause:200)"
+    ],
+    [
+      "Action",
+      "cell-short",
+      "[n] ../..; [t] count(preceding-sibling::*)+1 (join:\"\"); [t] \"列\" (pause:200)"
+    ],
+    [
+      "Action",
+      "matrix-row",
+      "[t] count(preceding-sibling::*)+1 (join:\"\"); [t] \"行\" (pause:200)"
+    ]
+  ]
+}

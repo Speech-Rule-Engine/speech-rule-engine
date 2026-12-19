@@ -1,0 +1,48 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "memory",
+    "mappings": {
+      "default": {
+        "default": "比特"
+      }
+    },
+    "key": "b",
+    "names": [
+      "b",
+      "bit",
+      "bits"
+    ]
+  },
+  {
+    "category": "memory",
+    "si": true,
+    "mappings": {
+      "default": {
+        "default": "字节"
+      }
+    },
+    "key": "B",
+    "names": [
+      "B",
+      "byte",
+      "bytes"
+    ]
+  },
+  {
+    "category": "memory",
+    "mappings": {
+      "default": {
+        "default": "千字节"
+      }
+    },
+    "key": "KB",
+    "names": [
+      "KB",
+      "kilobyte",
+      "kilobytes"
+    ]
+  }
+]

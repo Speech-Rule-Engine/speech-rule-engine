@@ -1,0 +1,47 @@
+{
+  "locale": "zh",
+  "factory": "clearspeak",
+  "information": "Chinese Clearspeak quality regression (ceiling/floor, set membership, relations, divides).",
+  "tests": {
+    "Ceiling": {
+      "test": true,
+      "input": "<mrow><mo>⌈</mo><mi>x</mi><mo>⌉</mo></mrow>",
+      "expected": "上取整 x"
+    },
+    "Floor": {
+      "test": true,
+      "input": "<mrow><mo>⌊</mo><mi>x</mi><mo>⌋</mo></mrow>",
+      "expected": "下取整 x"
+    },
+    "MemberIn": {
+      "test": true,
+      "input": "<mrow><mi>x</mi><mo>∈</mo><mi>A</mi></mrow>",
+      "expected": "x 属于 A"
+    },
+    "MemberNotIn": {
+      "test": true,
+      "input": "<mrow><mi>x</mi><mo>∉</mo><mi>A</mi></mrow>",
+      "expected": "x 不属于 A"
+    },
+    "SetContains": {
+      "test": true,
+      "input": "<mrow><mi>A</mi><mo>∋</mo><mi>x</mi></mrow>",
+      "expected": "A 含有元素 x"
+    },
+    "Leq": {
+      "test": true,
+      "input": "<mrow><mi>a</mi><mo>≤</mo><mi>b</mi></mrow>",
+      "expected": "a 小于等于 b"
+    },
+    "Divides": {
+      "test": true,
+      "input": "<mrow><mi>a</mi><mo>∣</mo><mi>b</mi></mrow>",
+      "expected": "a 整除 b"
+    },
+    "Underline": {
+      "test": true,
+      "input": "<mrow><munder accentunder=\"true\"><mi>x</mi><mo>‾</mo></munder></mrow>",
+      "expected": "x 下方带 上划线"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "locale": "zh",
+  "factory": "number",
+  "kind": "numberToWords",
+  "information": "Chinese Number word tests (lightweight core).",
+  "tests": {
+    "N0": {
+      "test": true,
+      "input": "0",
+      "expected": "零"
+    },
+    "N1": {
+      "test": true,
+      "input": "1",
+      "expected": "一"
+    },
+    "N2": {
+      "test": true,
+      "input": "2",
+      "expected": "二"
+    },
+    "N10": {
+      "test": true,
+      "input": "10",
+      "expected": "十"
+    },
+    "N11": {
+      "test": true,
+      "input": "11",
+      "expected": "十一"
+    },
+    "N20": {
+      "test": true,
+      "input": "20",
+      "expected": "二十"
+    },
+    "N100": {
+      "test": true,
+      "input": "100",
+      "expected": "一百"
+    },
+    "N101": {
+      "test": true,
+      "input": "101",
+      "expected": "一百零一"
+    },
+    "N1001": {
+      "test": true,
+      "input": "1001",
+      "expected": "一千零一"
+    },
+    "N10000": {
+      "test": true,
+      "input": "10000",
+      "expected": "一万"
+    },
+    "N10001": {
+      "test": true,
+      "input": "10001",
+      "expected": "一万零一"
+    },
+    "N123456789": {
+      "test": true,
+      "input": "123456789",
+      "expected": "一亿二千三百四十五万六千七百八十九"
+    }
+  }
+}

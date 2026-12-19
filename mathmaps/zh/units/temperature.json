@@ -1,0 +1,50 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "temperature",
+    "mappings": {
+      "default": {
+        "default": "华氏度"
+      }
+    },
+    "key": "F",
+    "names": [
+      "F",
+      "F.",
+      "°F",
+      "Fahrenheit"
+    ]
+  },
+  {
+    "category": "temperature",
+    "mappings": {
+      "default": {
+        "default": "摄氏度",
+        "alternative": "摄氏度"
+      }
+    },
+    "key": "C",
+    "names": [
+      "C",
+      "°C",
+      "Celsius",
+      "Centigrade"
+    ]
+  },
+  {
+    "category": "temperature",
+    "mappings": {
+      "default": {
+        "default": "开尔文"
+      }
+    },
+    "key": "K",
+    "names": [
+      "K",
+      "°K",
+      "Kelvin"
+    ]
+  }
+]

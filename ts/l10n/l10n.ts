@@ -37,6 +37,7 @@ import { nb } from './locales/locale_nb.js';
 import { nemeth } from './locales/locale_nemeth.js';
 import { nn } from './locales/locale_nn.js';
 import { sv } from './locales/locale_sv.js';
+import { zh } from './locales/locale_zh.js';
 import { ueb } from './locales/locale_ueb.js';
 import { Locale, LOCALE } from './locale.js';
 
@@ -55,6 +56,7 @@ export const locales: { [key: string]: () => Locale } = {
   nb: nb,
   nn: nn,
   sv: sv,
+  zh: zh,
   nemeth: nemeth,
   ueb: ueb
 };

@@ -1,0 +1,257 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "平方"
+      },
+      "mathspeak": {
+        "default": "平方"
+      },
+      "clearspeak": {
+        "default": "平方"
+      }
+    },
+    "key": "00B2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "立方"
+      },
+      "mathspeak": {
+        "default": "立方"
+      },
+      "clearspeak": {
+        "default": "立方"
+      }
+    },
+    "key": "00B3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四分之一"
+      }
+    },
+    "key": "00BC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "二分之一"
+      }
+    },
+    "key": "00BD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "四分之三"
+      }
+    },
+    "key": "00BE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "七分之一"
+      }
+    },
+    "key": "2150"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "九分之一"
+      }
+    },
+    "key": "2151"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "十分之一"
+      }
+    },
+    "key": "2152"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三分之一"
+      }
+    },
+    "key": "2153"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三分之二"
+      }
+    },
+    "key": "2154"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "五分之一"
+      }
+    },
+    "key": "2155"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "五分之二"
+      }
+    },
+    "key": "2156"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "五分之三"
+      }
+    },
+    "key": "2157"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "五分之四"
+      }
+    },
+    "key": "2158"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "六分之一"
+      }
+    },
+    "key": "2159"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "六分之五"
+      }
+    },
+    "key": "215A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "八分之一"
+      }
+    },
+    "key": "215B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "八分之三"
+      }
+    },
+    "key": "215C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "八分之五"
+      }
+    },
+    "key": "215D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "八分之七"
+      }
+    },
+    "key": "215E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "分子一"
+      }
+    },
+    "key": "215F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "三倍零"
+      }
+    },
+    "key": "2189"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑方块带圈十"
+      }
+    },
+    "key": "3248"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑方块带圈二十"
+      }
+    },
+    "key": "3249"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑方块带圈三十"
+      }
+    },
+    "key": "324A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑方块带圈四十"
+      }
+    },
+    "key": "324B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑方块带圈五十"
+      }
+    },
+    "key": "324C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑方块带圈六十"
+      }
+    },
+    "key": "324D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑方块带圈七十"
+      }
+    },
+    "key": "324E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "黑方块带圈八十"
+      }
+    },
+    "key": "324F"
+  }
+]

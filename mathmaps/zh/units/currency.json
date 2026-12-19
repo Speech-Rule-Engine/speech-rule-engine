@@ -1,0 +1,388 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "currency",
+    "key": "$",
+    "mappings": {
+      "default": {
+        "default": "美元"
+      }
+    },
+    "names": [
+      "$",
+      "💲",
+      "＄",
+      "﹩",
+      "USD"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "£",
+    "mappings": {
+      "default": {
+        "default": "英镑"
+      }
+    },
+    "names": [
+      "£",
+      "￡",
+      "GBP"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "¥",
+    "mappings": {
+      "default": {
+        "default": "日元"
+      }
+    },
+    "names": [
+      "¥",
+      "￥",
+      "JPY"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "€",
+    "mappings": {
+      "default": {
+        "default": "欧元"
+      }
+    },
+    "names": [
+      "€",
+      "EUR"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₡",
+    "mappings": {
+      "default": {
+        "default": "科隆"
+      }
+    },
+    "names": [
+      "₡",
+      "CRC"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₢",
+    "mappings": {
+      "default": {
+        "default": "克鲁塞罗"
+      }
+    },
+    "names": [
+      "₢"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₣",
+    "mappings": {
+      "default": {
+        "default": "法郎"
+      }
+    },
+    "names": [
+      "₣"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₤",
+    "mappings": {
+      "default": {
+        "default": "里拉"
+      }
+    },
+    "names": [
+      "₤"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₥",
+    "mappings": {
+      "default": {
+        "default": "米尔"
+      }
+    },
+    "names": [
+      "₥"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₦",
+    "mappings": {
+      "default": {
+        "default": "奈拉"
+      }
+    },
+    "names": [
+      "₦",
+      "NGN"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₧",
+    "mappings": {
+      "default": {
+        "default": "比塞塔"
+      }
+    },
+    "names": [
+      "₧"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₨",
+    "mappings": {
+      "default": {
+        "default": "卢比"
+      }
+    },
+    "names": [
+      "₨",
+      "₹",
+      "INR",
+      "NPR",
+      "PKR",
+      "LKR"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₩",
+    "mappings": {
+      "default": {
+        "default": "韩元"
+      }
+    },
+    "names": [
+      "₩",
+      "￦",
+      "KRW"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₪",
+    "mappings": {
+      "default": {
+        "default": "舍客勒"
+      }
+    },
+    "names": [
+      "₪"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₫",
+    "mappings": {
+      "default": {
+        "default": "盾"
+      }
+    },
+    "names": [
+      "₫"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₭",
+    "mappings": {
+      "default": {
+        "default": "基普"
+      }
+    },
+    "names": [
+      "₭"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₮",
+    "mappings": {
+      "default": {
+        "default": "图格里克"
+      }
+    },
+    "names": [
+      "₮"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₯",
+    "mappings": {
+      "default": {
+        "default": "德拉克马"
+      }
+    },
+    "names": [
+      "₯"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₰",
+    "mappings": {
+      "default": {
+        "default": "芬尼"
+      }
+    },
+    "names": [
+      "₰"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₱",
+    "mappings": {
+      "default": {
+        "default": "比索"
+      }
+    },
+    "names": [
+      "₱"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₲",
+    "mappings": {
+      "default": {
+        "default": "瓜拉尼"
+      }
+    },
+    "names": [
+      "₲"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₳",
+    "mappings": {
+      "default": {
+        "default": "奥斯特拉尔"
+      }
+    },
+    "names": [
+      "₳"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₴",
+    "mappings": {
+      "default": {
+        "default": "格里夫纳"
+      }
+    },
+    "names": [
+      "₴",
+      "UAH"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₵",
+    "mappings": {
+      "default": {
+        "default": "塞地"
+      }
+    },
+    "names": [
+      "₵",
+      "GHS"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₶",
+    "mappings": {
+      "default": {
+        "default": "图尔里弗"
+      }
+    },
+    "names": [
+      "₶"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₷",
+    "mappings": {
+      "default": {
+        "default": "斯佩斯米洛"
+      }
+    },
+    "names": [
+      "₷"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₸",
+    "mappings": {
+      "default": {
+        "default": "坚戈"
+      }
+    },
+    "names": [
+      "₸",
+      "KZT"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "₺",
+    "mappings": {
+      "default": {
+        "default": "土耳其里拉"
+      }
+    },
+    "names": [
+      "₺",
+      "TRY"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "元",
+    "mappings": {
+      "default": {
+        "default": "元"
+      }
+    },
+    "names": [
+      "元"
+    ]
+  },
+  {
+    "category": "currency",
+    "key": "¢",
+    "mappings": {
+      "default": {
+        "default": "美分"
+      }
+    },
+    "names": [
+      "￠",
+      "¢"
+    ]
+  }
+]

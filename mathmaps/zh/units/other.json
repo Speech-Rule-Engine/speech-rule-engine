@@ -1,0 +1,21 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "category": "other",
+    "mappings": {
+      "default": {
+        "default": "打"
+      }
+    },
+    "key": "doz",
+    "names": [
+      "doz",
+      "doz.",
+      "dz",
+      "dz.",
+      "dozen"
+    ]
+  }
+]

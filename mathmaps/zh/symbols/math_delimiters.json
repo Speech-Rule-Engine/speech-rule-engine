@@ -1,0 +1,1787 @@
+[
+  {
+    "locale": "zh"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左圆括号"
+      },
+      "mathspeak": {
+        "brief": "左圆括号",
+        "sbrief": "左圆括号"
+      },
+      "clearspeak": {
+        "default": "开圆括号"
+      }
+    },
+    "key": "0028"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右圆括号"
+      },
+      "mathspeak": {
+        "brief": "右圆括号",
+        "sbrief": "右圆括号"
+      },
+      "clearspeak": {
+        "default": "闭圆括号"
+      }
+    },
+    "key": "0029"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左方括号"
+      },
+      "mathspeak": {
+        "brief": "左方括号",
+        "sbrief": "左方括号"
+      },
+      "clearspeak": {
+        "default": "开方括号"
+      }
+    },
+    "key": "005B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右方括号"
+      },
+      "mathspeak": {
+        "brief": "右方括号",
+        "sbrief": "右方括号"
+      },
+      "clearspeak": {
+        "default": "闭方括号"
+      }
+    },
+    "key": "005D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左花括号"
+      },
+      "mathspeak": {
+        "sbrief": "左花括号"
+      },
+      "clearspeak": {
+        "default": "开花括号"
+      }
+    },
+    "key": "007B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右花括号"
+      },
+      "mathspeak": {
+        "sbrief": "右花括号"
+      },
+      "clearspeak": {
+        "default": "闭花括号"
+      }
+    },
+    "key": "007D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带羽左方括号"
+      },
+      "mathspeak": {
+        "brief": "带羽左方括号",
+        "sbrief": "带羽左方括号"
+      }
+    },
+    "key": "2045"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带羽右方括号"
+      },
+      "mathspeak": {
+        "brief": "带羽右方括号",
+        "sbrief": "带羽右方括号"
+      }
+    },
+    "key": "2046"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上取整括号"
+      }
+    },
+    "key": "2308"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上取整括号"
+      }
+    },
+    "key": "2309"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左下取整括号"
+      }
+    },
+    "key": "230A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右下取整括号"
+      }
+    },
+    "key": "230B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下右裁切"
+      }
+    },
+    "key": "230C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下左裁切"
+      }
+    },
+    "key": "230D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上右裁切"
+      }
+    },
+    "key": "230E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上左裁切"
+      }
+    },
+    "key": "230F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上左角"
+      }
+    },
+    "key": "231C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上右角"
+      }
+    },
+    "key": "231D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下左角"
+      }
+    },
+    "key": "231E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下右角"
+      }
+    },
+    "key": "231F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上半积分号"
+      }
+    },
+    "key": "2320"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下半积分号"
+      }
+    },
+    "key": "2321"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左指角括号",
+        "physics": "左矢"
+      }
+    },
+    "key": "2329"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右指角括号",
+        "physics": "右矢"
+      }
+    },
+    "key": "232A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左圆括号上钩"
+      },
+      "mathspeak": {
+        "brief": "左圆括号上钩",
+        "sbrief": "左圆括号上钩"
+      }
+    },
+    "key": "239B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左圆括号延伸"
+      },
+      "mathspeak": {
+        "brief": "左圆括号延伸",
+        "sbrief": "左圆括号延伸"
+      }
+    },
+    "key": "239C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左圆括号下钩"
+      },
+      "mathspeak": {
+        "brief": "左圆括号下钩",
+        "sbrief": "左圆括号下钩"
+      }
+    },
+    "key": "239D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右圆括号上钩"
+      },
+      "mathspeak": {
+        "brief": "右圆括号上钩",
+        "sbrief": "右圆括号上钩"
+      }
+    },
+    "key": "239E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右圆括号延伸"
+      },
+      "mathspeak": {
+        "brief": "右圆括号延伸",
+        "sbrief": "右圆括号延伸"
+      }
+    },
+    "key": "239F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右圆括号下钩"
+      },
+      "mathspeak": {
+        "brief": "右圆括号下钩",
+        "sbrief": "右圆括号下钩"
+      }
+    },
+    "key": "23A0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左方括号上角"
+      },
+      "mathspeak": {
+        "brief": "左方括号上角",
+        "sbrief": "左方括号上角"
+      }
+    },
+    "key": "23A1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左方括号延伸"
+      },
+      "mathspeak": {
+        "brief": "左方括号延伸",
+        "sbrief": "左方括号延伸"
+      }
+    },
+    "key": "23A2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左方括号下角"
+      },
+      "mathspeak": {
+        "brief": "左方括号下角",
+        "sbrief": "左方括号下角"
+      }
+    },
+    "key": "23A3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右方括号上角"
+      },
+      "mathspeak": {
+        "brief": "右方括号上角",
+        "sbrief": "右方括号上角"
+      }
+    },
+    "key": "23A4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右方括号延伸"
+      },
+      "mathspeak": {
+        "brief": "右方括号延伸",
+        "sbrief": "右方括号延伸"
+      }
+    },
+    "key": "23A5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右方括号下角"
+      },
+      "mathspeak": {
+        "brief": "右方括号下角",
+        "sbrief": "右方括号下角"
+      }
+    },
+    "key": "23A6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左花括号上钩"
+      },
+      "mathspeak": {
+        "sbrief": "左花括号上钩"
+      }
+    },
+    "key": "23A7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左花括号中段"
+      },
+      "mathspeak": {
+        "sbrief": "左花括号中段"
+      }
+    },
+    "key": "23A8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左花括号下钩"
+      },
+      "mathspeak": {
+        "sbrief": "左花括号下钩"
+      }
+    },
+    "key": "23A9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "花括号延伸"
+      }
+    },
+    "key": "23AA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右花括号上钩"
+      },
+      "mathspeak": {
+        "sbrief": "右花括号上钩"
+      }
+    },
+    "key": "23AB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右花括号中段"
+      },
+      "mathspeak": {
+        "sbrief": "右花括号中段"
+      }
+    },
+    "key": "23AC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右花括号下钩"
+      },
+      "mathspeak": {
+        "sbrief": "右花括号下钩"
+      }
+    },
+    "key": "23AD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "积分号延伸"
+      }
+    },
+    "key": "23AE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "横线延伸"
+      }
+    },
+    "key": "23AF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上或右下花括号节段"
+      }
+    },
+    "key": "23B0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上或左下花括号节段"
+      }
+    },
+    "key": "23B1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "求和顶部"
+      }
+    },
+    "key": "23B2"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "求和底部"
+      }
+    },
+    "key": "23B3"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上方括号"
+      },
+      "mathspeak": {
+        "brief": "上方括号",
+        "sbrief": "上方括号"
+      }
+    },
+    "key": "23B4"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下方括号"
+      },
+      "mathspeak": {
+        "brief": "下方括号",
+        "sbrief": "下方括号"
+      }
+    },
+    "key": "23B5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下括号叠上括号"
+      },
+      "mathspeak": {
+        "brief": "下括号叠上括号",
+        "sbrief": "下括号叠上括号"
+      }
+    },
+    "key": "23B6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "根号底部"
+      }
+    },
+    "key": "23B7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框左竖线"
+      }
+    },
+    "key": "23B8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "方框右竖线"
+      }
+    },
+    "key": "23B9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上圆括号"
+      },
+      "mathspeak": {
+        "brief": "上圆括号",
+        "sbrief": "上圆括号"
+      }
+    },
+    "key": "23DC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下圆括号"
+      },
+      "mathspeak": {
+        "brief": "下圆括号",
+        "sbrief": "下圆括号"
+      }
+    },
+    "key": "23DD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上花括号"
+      },
+      "mathspeak": {
+        "sbrief": "上花括号"
+      }
+    },
+    "key": "23DE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下花括号"
+      },
+      "mathspeak": {
+        "sbrief": "下花括号"
+      }
+    },
+    "key": "23DF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上龟壳括号"
+      }
+    },
+    "key": "23E0"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下龟壳括号"
+      }
+    },
+    "key": "23E1"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中型左圆括号装饰"
+      },
+      "mathspeak": {
+        "brief": "中型左圆括号装饰",
+        "sbrief": "中型左圆括号装饰"
+      }
+    },
+    "key": "2768"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中型右圆括号装饰"
+      },
+      "mathspeak": {
+        "brief": "中型右圆括号装饰",
+        "sbrief": "中型右圆括号装饰"
+      }
+    },
+    "key": "2769"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中型扁平左圆括号装饰"
+      },
+      "mathspeak": {
+        "brief": "中型扁平左圆括号装饰",
+        "sbrief": "中型扁平左圆括号装饰"
+      }
+    },
+    "key": "276A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中型扁平右圆括号装饰"
+      },
+      "mathspeak": {
+        "brief": "中型扁平右圆括号装饰",
+        "sbrief": "中型扁平右圆括号装饰"
+      }
+    },
+    "key": "276B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中型左指角括号装饰"
+      }
+    },
+    "key": "276C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中型右指角括号装饰"
+      }
+    },
+    "key": "276D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗型左指角引号装饰"
+      }
+    },
+    "key": "276E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗型右指角引号装饰"
+      }
+    },
+    "key": "276F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗型左指角括号装饰"
+      }
+    },
+    "key": "2770"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "粗型右指角括号装饰"
+      }
+    },
+    "key": "2771"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "细型左龟壳括号装饰"
+      }
+    },
+    "key": "2772"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "细型右龟壳括号装饰"
+      }
+    },
+    "key": "2773"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中型左花括号装饰"
+      },
+      "mathspeak": {
+        "sbrief": "中型左花括号装饰"
+      }
+    },
+    "key": "2774"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "中型右花括号装饰"
+      },
+      "mathspeak": {
+        "sbrief": "中型右花括号装饰"
+      }
+    },
+    "key": "2775"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左S形袋状定界符"
+      }
+    },
+    "key": "27C5"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右S形袋状定界符"
+      }
+    },
+    "key": "27C6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左空心方括号"
+      }
+    },
+    "key": "27E6"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右空心方括号"
+      }
+    },
+    "key": "27E7"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左角括号"
+      },
+      "mathspeak": {
+        "sbrief": "左角括号"
+      }
+    },
+    "key": "27E8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右角括号"
+      },
+      "mathspeak": {
+        "sbrief": "右角括号"
+      }
+    },
+    "key": "27E9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左双角括号"
+      }
+    },
+    "key": "27EA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右双角括号"
+      }
+    },
+    "key": "27EB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左空心龟壳括号"
+      }
+    },
+    "key": "27EC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右空心龟壳括号"
+      }
+    },
+    "key": "27ED"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "扁平左圆括号"
+      },
+      "mathspeak": {
+        "brief": "扁平左圆括号",
+        "sbrief": "扁平左圆括号"
+      }
+    },
+    "key": "27EE"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "扁平右圆括号"
+      },
+      "mathspeak": {
+        "brief": "扁平右圆括号",
+        "sbrief": "扁平右圆括号"
+      }
+    },
+    "key": "27EF"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左空心花括号"
+      }
+    },
+    "key": "2983"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右空心花括号"
+      }
+    },
+    "key": "2984"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心左圆括号"
+      },
+      "mathspeak": {
+        "brief": "空心左圆括号",
+        "sbrief": "空心左圆括号"
+      }
+    },
+    "key": "2985"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "空心右圆括号"
+      },
+      "mathspeak": {
+        "brief": "空心右圆括号",
+        "sbrief": "空心右圆括号"
+      }
+    },
+    "key": "2986"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z演算左像括号"
+      }
+    },
+    "key": "2987"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z演算右像括号"
+      }
+    },
+    "key": "2988"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z演算左约束括号"
+      }
+    },
+    "key": "2989"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "Z演算右约束括号"
+      }
+    },
+    "key": "298A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带下划线左方括号"
+      },
+      "mathspeak": {
+        "brief": "带下划线左方括号",
+        "sbrief": "带下划线左方括号"
+      }
+    },
+    "key": "298B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "带下划线右方括号"
+      },
+      "mathspeak": {
+        "brief": "带下划线右方括号",
+        "sbrief": "带下划线右方括号"
+      }
+    },
+    "key": "298C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左上角带撇方括号"
+      },
+      "mathspeak": {
+        "brief": "左上角带撇方括号",
+        "sbrief": "左上角带撇方括号"
+      }
+    },
+    "key": "298D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右下角带撇方括号"
+      },
+      "mathspeak": {
+        "brief": "右下角带撇方括号",
+        "sbrief": "右下角带撇方括号"
+      }
+    },
+    "key": "298E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左下角带撇方括号"
+      },
+      "mathspeak": {
+        "brief": "左下角带撇方括号",
+        "sbrief": "左下角带撇方括号"
+      }
+    },
+    "key": "298F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右上角带撇方括号"
+      },
+      "mathspeak": {
+        "brief": "右上角带撇方括号",
+        "sbrief": "右上角带撇方括号"
+      }
+    },
+    "key": "2990"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左角括号带点"
+      },
+      "mathspeak": {
+        "sbrief": "左角括号带点"
+      }
+    },
+    "key": "2991"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右角括号带点"
+      },
+      "mathspeak": {
+        "sbrief": "右角括号带点"
+      }
+    },
+    "key": "2992"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左弧形小于括号"
+      }
+    },
+    "key": "2993"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右弧形大于括号"
+      }
+    },
+    "key": "2994"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双左弧形大于括号"
+      }
+    },
+    "key": "2995"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双右弧形小于括号"
+      }
+    },
+    "key": "2996"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左实心龟壳括号"
+      }
+    },
+    "key": "2997"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右实心龟壳括号"
+      }
+    },
+    "key": "2998"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左波浪围栏"
+      }
+    },
+    "key": "29D8"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右波浪围栏"
+      }
+    },
+    "key": "29D9"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左双波浪围栏"
+      }
+    },
+    "key": "29DA"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右双波浪围栏"
+      }
+    },
+    "key": "29DB"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左指弯曲角括号"
+      }
+    },
+    "key": "29FC"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右指弯曲角括号"
+      }
+    },
+    "key": "29FD"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上半左方括号"
+      },
+      "mathspeak": {
+        "brief": "上半左方括号",
+        "sbrief": "上半左方括号"
+      }
+    },
+    "key": "2E22"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "上半右方括号"
+      },
+      "mathspeak": {
+        "brief": "上半右方括号",
+        "sbrief": "上半右方括号"
+      }
+    },
+    "key": "2E23"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下半左方括号"
+      },
+      "mathspeak": {
+        "brief": "下半左方括号",
+        "sbrief": "下半左方括号"
+      }
+    },
+    "key": "2E24"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "下半右方括号"
+      },
+      "mathspeak": {
+        "brief": "下半右方括号",
+        "sbrief": "下半右方括号"
+      }
+    },
+    "key": "2E25"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左横向U方括号"
+      }
+    },
+    "key": "2E26"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右横向U方括号"
+      }
+    },
+    "key": "2E27"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双左圆括号"
+      },
+      "mathspeak": {
+        "brief": "双左圆括号",
+        "sbrief": "双左圆括号"
+      }
+    },
+    "key": "2E28"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双右圆括号"
+      },
+      "mathspeak": {
+        "brief": "双右圆括号",
+        "sbrief": "双右圆括号"
+      }
+    },
+    "key": "2E29"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左角括号"
+      },
+      "mathspeak": {
+        "sbrief": "左角括号"
+      }
+    },
+    "key": "3008"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右角括号"
+      },
+      "mathspeak": {
+        "sbrief": "右角括号"
+      }
+    },
+    "key": "3009"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左双角括号"
+      }
+    },
+    "key": "300A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右双角括号"
+      }
+    },
+    "key": "300B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左折角括号"
+      }
+    },
+    "key": "300C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右折角括号"
+      }
+    },
+    "key": "300D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左空心折角括号"
+      }
+    },
+    "key": "300E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右空心折角括号"
+      }
+    },
+    "key": "300F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左实心透镜括号"
+      }
+    },
+    "key": "3010"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右实心透镜括号"
+      }
+    },
+    "key": "3011"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左龟壳括号"
+      }
+    },
+    "key": "3014"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右龟壳括号"
+      }
+    },
+    "key": "3015"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左空心透镜括号"
+      }
+    },
+    "key": "3016"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右空心透镜括号"
+      }
+    },
+    "key": "3017"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左空心龟壳括号"
+      }
+    },
+    "key": "3018"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右空心龟壳括号"
+      }
+    },
+    "key": "3019"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "左空心方括号"
+      }
+    },
+    "key": "301A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "右空心方括号"
+      }
+    },
+    "key": "301B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "反转双撇引号"
+      }
+    },
+    "key": "301D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "双撇引号"
+      }
+    },
+    "key": "301E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "低双撇引号"
+      }
+    },
+    "key": "301F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "华丽左圆括号"
+      },
+      "mathspeak": {
+        "brief": "华丽左圆括号",
+        "sbrief": "华丽左圆括号"
+      }
+    },
+    "key": "FD3E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "华丽右圆括号"
+      },
+      "mathspeak": {
+        "brief": "华丽右圆括号",
+        "sbrief": "华丽右圆括号"
+      }
+    },
+    "key": "FD3F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排左空心透镜括号"
+      }
+    },
+    "key": "FE17"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排右空心透镜括号"
+      }
+    },
+    "key": "FE18"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排左圆括号"
+      },
+      "mathspeak": {
+        "brief": "竖排左圆括号",
+        "sbrief": "竖排左圆括号"
+      }
+    },
+    "key": "FE35"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排右圆括号"
+      },
+      "mathspeak": {
+        "brief": "竖排右圆括号",
+        "sbrief": "竖排右圆括号"
+      }
+    },
+    "key": "FE36"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排左花括号"
+      },
+      "mathspeak": {
+        "sbrief": "竖排左花括号"
+      }
+    },
+    "key": "FE37"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排右花括号"
+      },
+      "mathspeak": {
+        "sbrief": "竖排右花括号"
+      }
+    },
+    "key": "FE38"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排左龟壳括号"
+      }
+    },
+    "key": "FE39"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排右龟壳括号"
+      }
+    },
+    "key": "FE3A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排左实心透镜括号"
+      }
+    },
+    "key": "FE3B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排右实心透镜括号"
+      }
+    },
+    "key": "FE3C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排左双角括号"
+      }
+    },
+    "key": "FE3D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排右双角括号"
+      }
+    },
+    "key": "FE3E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排左角括号"
+      },
+      "mathspeak": {
+        "sbrief": "竖排左角括号"
+      }
+    },
+    "key": "FE3F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排右角括号"
+      },
+      "mathspeak": {
+        "sbrief": "竖排右角括号"
+      }
+    },
+    "key": "FE40"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排左折角括号"
+      }
+    },
+    "key": "FE41"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排右折角括号"
+      }
+    },
+    "key": "FE42"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排左空心折角括号"
+      }
+    },
+    "key": "FE43"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排右空心折角括号"
+      }
+    },
+    "key": "FE44"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排左方括号"
+      },
+      "mathspeak": {
+        "brief": "竖排左方括号",
+        "sbrief": "竖排左方括号"
+      }
+    },
+    "key": "FE47"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "竖排右方括号"
+      },
+      "mathspeak": {
+        "brief": "竖排右方括号",
+        "sbrief": "竖排右方括号"
+      }
+    },
+    "key": "FE48"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小左圆括号"
+      },
+      "mathspeak": {
+        "brief": "小左圆括号",
+        "sbrief": "小左圆括号"
+      }
+    },
+    "key": "FE59"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小右圆括号"
+      },
+      "mathspeak": {
+        "brief": "小右圆括号",
+        "sbrief": "小右圆括号"
+      }
+    },
+    "key": "FE5A"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小左花括号"
+      },
+      "mathspeak": {
+        "sbrief": "小左花括号"
+      }
+    },
+    "key": "FE5B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小右花括号"
+      },
+      "mathspeak": {
+        "sbrief": "小右花括号"
+      }
+    },
+    "key": "FE5C"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小左龟壳括号"
+      }
+    },
+    "key": "FE5D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "小右龟壳括号"
+      }
+    },
+    "key": "FE5E"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角左圆括号"
+      },
+      "mathspeak": {
+        "brief": "全角左圆括号",
+        "sbrief": "全角左圆括号"
+      }
+    },
+    "key": "FF08"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角右圆括号"
+      },
+      "mathspeak": {
+        "brief": "全角右圆括号",
+        "sbrief": "全角右圆括号"
+      }
+    },
+    "key": "FF09"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角左方括号"
+      },
+      "mathspeak": {
+        "brief": "全角左方括号",
+        "sbrief": "全角左方括号"
+      }
+    },
+    "key": "FF3B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角右方括号"
+      },
+      "mathspeak": {
+        "brief": "全角右方括号",
+        "sbrief": "全角右方括号"
+      }
+    },
+    "key": "FF3D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角左花括号"
+      },
+      "mathspeak": {
+        "sbrief": "全角左花括号"
+      }
+    },
+    "key": "FF5B"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角右花括号"
+      },
+      "mathspeak": {
+        "sbrief": "全角右花括号"
+      }
+    },
+    "key": "FF5D"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角空心左圆括号"
+      },
+      "mathspeak": {
+        "brief": "全角空心左圆括号",
+        "sbrief": "全角空心左圆括号"
+      }
+    },
+    "key": "FF5F"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "全角空心右圆括号"
+      },
+      "mathspeak": {
+        "brief": "全角空心右圆括号",
+        "sbrief": "全角空心右圆括号"
+      }
+    },
+    "key": "FF60"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半角左折角括号"
+      }
+    },
+    "key": "FF62"
+  },
+  {
+    "mappings": {
+      "default": {
+        "default": "半角右折角括号"
+      }
+    },
+    "key": "FF63"
+  }
+]

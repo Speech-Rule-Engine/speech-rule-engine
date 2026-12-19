@@ -1,0 +1,1433 @@
+{
+  "domain": "clearspeak",
+  "locale": "zh",
+  "modality": "speech",
+  "kind": "actions",
+  "rules": [
+    [
+      "Action",
+      "collapsed",
+      "[t] \"折叠\"; [n] . (engine:modality=summary, grammar:?collapsed)"
+    ],
+    [
+      "Action",
+      "font",
+      "[t] @font (grammar:localFont); [n] . (pause:short, grammar:ignoreFont=@font)"
+    ],
+    [
+      "Action",
+      "german-font",
+      "[t] \"哥特体\"; [n] . (grammar:ignoreFont=@font)"
+    ],
+    [
+      "Action",
+      "german-font-bold",
+      "[t] \"粗哥特体\"; [n] . (grammar:ignoreFont=@font)"
+    ],
+    [
+      "Action",
+      "ellipsis",
+      "[t] \"点点点\""
+    ],
+    [
+      "Action",
+      "ellipsis-andsoon",
+      "[t] \"点点点\""
+    ],
+    [
+      "Action",
+      "vbar-evaluated",
+      "[n] children/*[1] (pause:short); [t] \"条件\"; [n] content/*[1]/children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "vbar-evaluated-both",
+      "[n] children/*[1] (pause:short); [t] \"在\"; [n] content/*[1]/children/*[2] (pause:short); [t] \"处的值\"; [t] \"减去相同式子\"; [t] \"在\"; [n] content/*[1]/children/*[1]/children/*[2] (pause:short); [t] \"处的值\""
+    ],
+    [
+      "Action",
+      "vbar-such-that",
+      "[t] \"满足以下条件\""
+    ],
+    [
+      "Action",
+      "vbar-divides",
+      "[n] children/*[1]; [t] \"整除\"; [n] children/*[3]"
+    ],
+    [
+      "Action",
+      "vbar-always-divides",
+      "[n] children/*[1]; [t] \"整除\"; [n] children/*[3]"
+    ],
+    [
+      "Action",
+      "vbar-given",
+      "[t] \"已知\""
+    ],
+    [
+      "Action",
+      "member",
+      "[t] \"是以下元素\""
+    ],
+    [
+      "Action",
+      "member-member",
+      "[t] \"是以下元素\""
+    ],
+    [
+      "Action",
+      "member-element",
+      "[t] \"是以下元素\""
+    ],
+    [
+      "Action",
+      "member-in",
+      "[t] \"包含于\""
+    ],
+    [
+      "Action",
+      "member-belongs",
+      "[t] \"属于\""
+    ],
+    [
+      "Action",
+      "not-member",
+      "[t] \"不是以下元素\""
+    ],
+    [
+      "Action",
+      "not-member-member",
+      "[t] \"不是以下元素\""
+    ],
+    [
+      "Action",
+      "not-member-element",
+      "[t] \"不是以下元素\""
+    ],
+    [
+      "Action",
+      "not-member-in",
+      "[t] \"不包含于\""
+    ],
+    [
+      "Action",
+      "not-member-belongs",
+      "[t] \"不属于\""
+    ],
+    [
+      "Action",
+      "set-member",
+      ""
+    ],
+    [
+      "Action",
+      "set-member-parent",
+      "[n] children/*[2]; [t] \"的元素\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "set-member-member",
+      ""
+    ],
+    [
+      "Action",
+      "set-member-member-parent",
+      "[n] children/*[2]; [t] \"的元素\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "set-member-element",
+      ""
+    ],
+    [
+      "Action",
+      "set-member-element-parent",
+      "[n] children/*[2]; [t] \"的元素\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "set-member-in",
+      ""
+    ],
+    [
+      "Action",
+      "set-member-in-parent",
+      "[n] children/*[2]; [t] \"包含的元素\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "set-member-belongs",
+      ""
+    ],
+    [
+      "Action",
+      "set-member-belongs-parent",
+      "[n] children/*[2]; [t] \"中的元素\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "set-not-member",
+      ""
+    ],
+    [
+      "Action",
+      "set-not-member-parent",
+      "[n] children/*[2]; [t] \"不属于的\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "set-not-member-member",
+      ""
+    ],
+    [
+      "Action",
+      "set-not-member-member-parent",
+      "[n] children/*[2]; [t] \"不属于的\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "set-not-member-element",
+      ""
+    ],
+    [
+      "Action",
+      "set-not-member-element-parent",
+      "[n] children/*[2]; [t] \"不属于的\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "set-not-member-in",
+      ""
+    ],
+    [
+      "Action",
+      "set-not-member-in-parent",
+      "[n] children/*[2]; [t] \"不包含的元素\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "set-not-member-belongs",
+      ""
+    ],
+    [
+      "Action",
+      "set-not-member-belongs-parent",
+      "[n] children/*[2]; [t] \"中不属于的元素\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "article",
+      ""
+    ],
+    [
+      "Action",
+      "appl",
+      "[n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "appl-simple",
+      "[n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "appl-simple-fenced",
+      "[n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "appl-times",
+      "[p] (pause:short); [n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-prefix",
+      "[n] children/*[1]; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "function-prefix-simple-arg",
+      "[n] children/*[1]; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "function-prefix-embell",
+      "[p] (pause:short); [n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-prefix-fenced-or-frac-arg",
+      "[p] (pause:short); [n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-prefix-subscript",
+      "[p] (pause:short); [n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-ln",
+      "[n] children/*[1]; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "function-ln-pause",
+      "[n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-ln-of",
+      "[n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-prefix-as-exp",
+      "[n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-prefix-subscript-as-exp",
+      "[n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-prefix-hyper",
+      "[p] (pause:short); [n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-prefix-inverse",
+      "[p] (pause:short); [n] children/*[1]/children/*[1]; [t] \"的反函数\"; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "appl-triginverse",
+      "[p] (pause:short); [n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-prefix-arc-simple",
+      "[p] (pause:short); [t] \"反\"; [n] children/*[1]/children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-prefix-arc-simple-fenced",
+      "[p] (pause:short); [t] \"反\"; [n] children/*[1]/children/*[1] (pause:short); [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-prefix-arc",
+      "[p] (pause:short); [t] \"反\"; [n] children/*[1]/children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "function-inverse",
+      "[n] children/*[1]; [t] \"的反函数\""
+    ],
+    [
+      "Action",
+      "superscript-prefix-function",
+      "[n] children/*[2]; [t] \"次方的\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "superscript",
+      "[n] children/*[1]; [t] \"指数开始\" (pause:short); [n] children/*[2] (pause:short); [t] \"指数结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "superscript-simple-exponent",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2]; [t] \"次方\" (pause:short)"
+    ],
+    [
+      "Action",
+      "superscript-simple-exponent-end",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2]; [t] \"次方\""
+    ],
+    [
+      "Action",
+      "superscript-ordinal",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2]; [t] \"次方\" (pause:short)"
+    ],
+    [
+      "Action",
+      "superscript-non-ordinal",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2]; [t] \"次方\" (pause:short)"
+    ],
+    [
+      "Action",
+      "superscript-simple-function",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2]; [t] \"次方\" (pause:short)"
+    ],
+    [
+      "Action",
+      "superscript-simple-function-none",
+      "[n] . (grammar:functions_none)"
+    ],
+    [
+      "Action",
+      "superscript-ordinal-number",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2] (pause:short); [t] \"次方\""
+    ],
+    [
+      "Action",
+      "superscript-ordinal-negative",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2] (pause:short); [t] \"次方\""
+    ],
+    [
+      "Action",
+      "superscript-ordinal-default",
+      "[n] children/*[1]; [t] \"指数开始\" (pause:short); [n] children/*[2] (pause:short); [t] \"指数结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "superscript-ordinal-power-number",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2]; [t] \"次方\" (pause:short)"
+    ],
+    [
+      "Action",
+      "superscript-ordinal-power-negative",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2]; [t] \"次方\" (pause:short)"
+    ],
+    [
+      "Action",
+      "superscript-ordinal-power-identifier",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2]; [t] \"次方\" (pause:short)"
+    ],
+    [
+      "Action",
+      "superscript-ordinal-power-default",
+      "[n] children/*[1]; [t] \"指数开始\" (pause:short); [n] children/*[2] (pause:short); [t] \"指数结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "superscript-power",
+      "[n] children/*[1]; [t] \"的\"; [n] children/*[2] (pause:short, grammar:afterPower); [t] \"次方\""
+    ],
+    [
+      "Action",
+      "superscript-power-default",
+      "[n] children/*[1]; [t] \"指数开始\" (pause:short); [n] children/*[2] (pause:short); [t] \"指数结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "exponent",
+      "[n] text()"
+    ],
+    [
+      "Action",
+      "exponent-number",
+      "[t] CSFordinalExponent"
+    ],
+    [
+      "Action",
+      "exponent-ordinal",
+      "[t] CSFwordOrdinal"
+    ],
+    [
+      "Action",
+      "exponent-ordinal-zero",
+      "[t] \"零\""
+    ],
+    [
+      "Action",
+      "exponent-ordinalpower",
+      "[t] CSFwordOrdinal"
+    ],
+    [
+      "Action",
+      "exponent-ordinalpower-zero",
+      "[t] \"零\""
+    ],
+    [
+      "Action",
+      "square",
+      "[n] children/*[1]; [t] \"平方\" (span:children/*[2])"
+    ],
+    [
+      "Action",
+      "cube",
+      "[n] children/*[1]; [t] \"立方\" (span:children/*[2])"
+    ],
+    [
+      "Action",
+      "quad",
+      "[n] children/*[1]; [t] \"四次方\" (span:children/*[2])"
+    ],
+    [
+      "Action",
+      "fences-points",
+      "[t] \"坐标\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "fences-metric",
+      "[p] (pause:short); [t] \"度量\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "fences-metric-absend",
+      "[p] (pause:short); [t] \"度量开始\" (span:content/*[1]); [n] children/*[1] (pause:short); [t] \"度量结束\" (span:content/*[2], pause: short)"
+    ],
+    [
+      "Action",
+      "fences-auto-interval",
+      "[n] . (grammar:interval)"
+    ],
+    [
+      "Action",
+      "fences-interval",
+      "[n] . (grammar:interval)"
+    ],
+    [
+      "Action",
+      "interval-open",
+      "[t] \"开区间\"; [n] children/*[1]/children/*[1]; [t] \"到\"; [n] children/*[1]/children/*[3]"
+    ],
+    [
+      "Action",
+      "interval-closed-open",
+      "[t] \"半开区间\"; [n] children/*[1]/children/*[1]; [t] \"到\"; [n] children/*[1]/children/*[3]; [t] \"含\"; [n] children/*[1]/children/*[1]; [t] \"不含\"; [n] children/*[1]/children/*[3]"
+    ],
+    [
+      "Action",
+      "interval-open-closed",
+      "[t] \"半开区间\"; [n] children/*[1]/children/*[1]; [t] \"到\"; [n] children/*[1]/children/*[3]; [t] \"不含\"; [n] children/*[1]/children/*[1]; [t] \"含\"; [n] children/*[1]/children/*[3]"
+    ],
+    [
+      "Action",
+      "interval-closed",
+      "[t] \"闭区间\"; [n] children/*[1]/children/*[1]; [t] \"到\"; [n] children/*[1]/children/*[3]"
+    ],
+    [
+      "Action",
+      "interval-open-inf-r",
+      "[t] \"开区间\"; [n] children/*[1]/children/*[1]; [t] \"到正无穷\""
+    ],
+    [
+      "Action",
+      "interval-open-inf-l",
+      "[t] \"开区间从负无穷到\"; [n] children/*[1]/children/*[3]"
+    ],
+    [
+      "Action",
+      "interval-open-inf-lr",
+      "[t] \"整个数轴\""
+    ],
+    [
+      "Action",
+      "interval-closed-open-inf",
+      "[t] \"闭区间\"; [n] children/*[1]/children/*[1]; [t] \"到正无穷\""
+    ],
+    [
+      "Action",
+      "interval-open-closed-inf",
+      "[t] \"闭区间从负无穷到\"; [n] children/*[1]/children/*[3]"
+    ],
+    [
+      "Action",
+      "set-empty",
+      "[t] \"空集\""
+    ],
+    [
+      "Action",
+      "set-extended",
+      "[n] children/*[1]/children/*[3]; [t] \"满足的所有\"; [n] children/*[1]/children/*[1]; [t] \"的集合\""
+    ],
+    [
+      "Action",
+      "set-collection",
+      "[t] \"集合\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "set-extended-woall",
+      "[n] children/*[1]/children/*[3]; [t] \"满足的\"; [n] children/*[1]/children/*[1]; [t] \"的集合\""
+    ],
+    [
+      "Action",
+      "subscript",
+      "[p] (pause:short); [n] children/*[1]; [t] \"下标\"; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "logarithm-base",
+      "[t] \"以\"; [n] children/*[2]; [t] \"为底的\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "subscript-index",
+      "[n] children/*[1]; [t] \"下标\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "fraction",
+      "[p] (pause:short); [t] \"分母为\"; [n] children/*[2] (pause:short); [t] \"分子为\"; [n] children/*[1] (pause:short); [t] \"的分数\""
+    ],
+    [
+      "Action",
+      "fraction-none",
+      "[p] (pause:short); [t] \"分母为\"; [n] children/*[2] (pause:short); [t] \"分子为\"; [n] children/*[1] (pause:short); [t] \"的分数\""
+    ],
+    [
+      "Action",
+      "simple-fraction",
+      "[p] (pause:short); [n] children/*[2]; [t] \"分之\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "simple-vulgar-fraction",
+      "[p] (pause:short); [n] children/*[2]; [t] \"分之\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "simple-text-fraction",
+      "[p] (pause:short); [n] children/*[2]; [t] \"分之\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "vulgar-fraction",
+      "[n] children/*[2]; [t] \"分之\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "fraction-over",
+      "[p] (pause:short); [n] children/*[2]; [t] \"分之\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "fraction-overendfrac",
+      "[p] (pause:short); [n] children/*[2]; [t] \"分之\"; [n] children/*[1] (pause:short); [t] \"分数结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "fraction-fracover",
+      "[p] (pause:short); [t] \"分数\"; [n] children/*[2]; [t] \"分之\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "fraction-per",
+      "[p] (pause:short); [n] children/*[1]; [t] \"每\"; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "fraction-generalendfrac",
+      "[p] (pause:short); [t] \"分数开始\"; [p] (pause:short); [t] \"分母为\"; [n] children/*[2] (pause:short); [t] \"分子为\"; [n] children/*[1] (pause:short); [t] \"的分数结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "fraction-general",
+      "[p] (pause:short); [t] \"分母为\"; [n] children/*[2] (pause:short); [t] \"分子为\"; [n] children/*[1] (pause:short); [t] \"的分数\" (pause:short)"
+    ],
+    [
+      "Action",
+      "simple-vulgar-fraction-ordinal",
+      "[n] children/*[2]; [t] \"分之\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "fraction-endfrac",
+      "[p] (pause:short); [n] . (grammar:endfrac); [t] \"分数结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "vulgar-fraction-endfrac",
+      "[p] (pause:short); [n] children/*[2]; [t] \"分之\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "simple-vulgar-fraction-endfrac",
+      "[n] children/*[2]; [t] \"分之\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "sqrt",
+      "[t] \"根号\"; [n] children/*[1] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "sqrt-nested",
+      "[p] (pause:short); [t] \"根号\"; [n] children/*[1] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "negative-sqrt",
+      "[t] \"负根号\"; [n] children/*[1]/children/*[1] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "negative-sqrt-default",
+      "[p] (pause:short); [t] \"负根号\"; [n] children/*[1]/children/*[1] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "sqrt-plus-minus",
+      "[t] \"正根号\"; [n] children/*[1] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "sqrt-nested-plus-minus",
+      "[p] (pause:short); [t] \"正根号\"; [n] children/*[1] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "sqrt-plus-minus-posnegsqrootend",
+      "[t] \"正根号\"; [n] children/*[1] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "sqrt-nested-plus-minus-posnegsqrootend",
+      "[p] (pause:short); [t] \"正根号\"; [n] children/*[1] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "sqrt-endroot",
+      "[n] . (grammar:EndRoot); [t] \"根号结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "negative-sqrt-endroot",
+      "[n] . (grammar:EndRoot); [t] \"根号结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "sqrt-posnegsqrootend",
+      "[n] . (grammar:EndRoot); [t] \"根号结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "negative-sqrt-posnegsqrootend",
+      "[n] . (grammar:EndRoot); [t] \"根号结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "cubic",
+      "[t] \"立方根\"; [n] children/*[2] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "cubic-nested",
+      "[p] (pause:short); [t] \"立方根\"; [n] children/*[2] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "quadric",
+      "[t] \"四次方根\"; [n] children/*[2] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "quadric-nested",
+      "[p] (pause:short); [t] \"四次方根\"; [n] children/*[2] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "root",
+      "[n] children/*[1]; [t] \"次方根\"; [n] children/*[2] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "root-nested",
+      "[p] (pause:short); [n] children/*[1]; [t] \"次方根\"; [n] children/*[2] (pause:short, grammar:!EndRoot)"
+    ],
+    [
+      "Action",
+      "root-endroot",
+      "[n] . (grammar:EndRoot); [t] \"根号结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "root-posnegsqrootend",
+      "[n] . (grammar:EndRoot); [t] \"根号结束\" (pause:short)"
+    ],
+    [
+      "Action",
+      "negative",
+      "[t] \"负\" (span:content/*[1]); [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "positive",
+      "[t] \"正\" (span:content/*[1]); [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "angle-measure",
+      "[n] content/*[1]; [n] children/*[2] (grammar:angle); [t] \"的大小\""
+    ],
+    [
+      "Action",
+      "set-prefix-operators",
+      "[n] self::* (grammar:!prefix)"
+    ],
+    [
+      "Action",
+      "division",
+      "[n] children/*[1]; [t] \"除以\" (span:content/*[1]); [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "operators-after-power",
+      "[m] children/* (rate:\"0.5\")"
+    ],
+    [
+      "Action",
+      "natural-numbers",
+      "[t] \"自然数集\""
+    ],
+    [
+      "Action",
+      "integers",
+      "[t] \"整数集\""
+    ],
+    [
+      "Action",
+      "rational-numbers",
+      "[t] \"有理数集\""
+    ],
+    [
+      "Action",
+      "real-numbers",
+      "[t] \"实数集\""
+    ],
+    [
+      "Action",
+      "complex-numbers",
+      "[t] \"复数集\""
+    ],
+    [
+      "Action",
+      "natural-numbers-super",
+      "[n] children/*[2] (grammar:numbers2alpha); [t] \"维自然数集\""
+    ],
+    [
+      "Action",
+      "integers-super",
+      "[n] children/*[2] (grammar:numbers2alpha); [t] \"维整数集\""
+    ],
+    [
+      "Action",
+      "rational-numbers-super",
+      "[n] children/*[2] (grammar:numbers2alpha); [t] \"维有理数集\""
+    ],
+    [
+      "Action",
+      "real-numbers-super",
+      "[n] children/*[2] (grammar:numbers2alpha); [t] \"维实数集\""
+    ],
+    [
+      "Action",
+      "complex-numbers-super",
+      "[n] children/*[2] (grammar:numbers2alpha); [t] \"维复数集\""
+    ],
+    [
+      "Action",
+      "natural-numbers-with-zero",
+      "[t] \"含零的自然数集\""
+    ],
+    [
+      "Action",
+      "positive-integers",
+      "[t] \"正整数集\""
+    ],
+    [
+      "Action",
+      "negative-integers",
+      "[t] \"负整数集\""
+    ],
+    [
+      "Action",
+      "positive-rational-numbers",
+      "[t] \"正有理数集\""
+    ],
+    [
+      "Action",
+      "negative-rational-numbers",
+      "[t] \"负有理数集\""
+    ],
+    [
+      "Action",
+      "fences-neutral",
+      "[p] (pause:short); [t] \"绝对值\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "fences-neutral-absend",
+      "[p] (pause:short); [t] \"绝对值开始\" (span:content/*[1]); [n] children/*[1] (pause:short); [t] \"绝对值结束\"  (span:content/*[2], pause: short)"
+    ],
+    [
+      "Action",
+      "fences-neutral-cardinality",
+      "[p] (pause:short); [n] children/*[1]; [t] \"的基数\"; [p] (pause:short)"
+    ],
+    [
+      "Action",
+      "fences-neutral-determinant",
+      "[p] (pause:short); [t] \"行列式\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "matrix",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\" (pause:long); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"-行:\", pause:long)"
+    ],
+    [
+      "Action",
+      "matrix-simple",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\" (pause:long); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"-行:\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "matrix-trivial",
+      "[t] \"1行1列的矩阵\"; [n] children/*[1] (pause:long)"
+    ],
+    [
+      "Action",
+      "determinant",
+      "[t] \"行列式\"; [t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\" (pause:long); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"-行:\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "determinant-simple",
+      "[t] \"行列式\"; [t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\" (pause:long); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"-行:\", pause:long)"
+    ],
+    [
+      "Action",
+      "matrix-vector",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\" (pause:long); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"-行:\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "matrix-vector-simple",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\" (pause:long); [m] children/* (sepFunc:CTFpauseSeparator, separator:\"short\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "matrix-vector-simple-silentcolnum",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\" (pause:long); [m] children/* (sepFunc:CTFpauseSeparator, separator:\"short\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "matrix-row-vector",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\" (pause:long); [m] children/*[1]/children/* (ctxtFunc:CTFnodeCounter, context:\"-列:\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "matrix-row-vector-simple",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\" (pause:long); [m] children/*[1]/children/* (sepFunc:CTFpauseSeparator, separator:\"short\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "matrix-row-vector-simple-silentcolnum",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的矩阵\" (pause:long); [m] children/*[1]/children/* (sepFunc:CTFpauseSeparator, separator:\"short\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "matrix-row",
+      "[m] children/* (ctxtFunc:CTFnodeCounter,context:\"-列,- \", sepFunc:CTFpauseSeparator, separator:\"medium\", pause:long)"
+    ],
+    [
+      "Action",
+      "matrix-end-matrix",
+      "[n] . (grammar:EndMatrix); [t] \"矩阵结束\""
+    ],
+    [
+      "Action",
+      "matrix-end-vector",
+      "[n] . (grammar:EndMatrix); [t] \"矩阵结束\""
+    ],
+    [
+      "Action",
+      "matrix-end-determinant",
+      "[n] . (grammar:EndMatrix); [t] \"行列式结束\""
+    ],
+    [
+      "Action",
+      "vector",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的向量\" (pause:long); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"-行:\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "vector-simple",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的向量\" (pause:long); [m] children/* (sepFunc:CTFpauseSeparator, separator:\"short\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "row-vector",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的向量\" (pause:long); [m] children/*[1]/children/* (ctxtFunc:CTFnodeCounter, context:\"-列:\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "row-vector-simple",
+      "[t] count(children/*); [t] \"行\"; [t] count(children/*[1]/children/*); [t] \"列的向量\" (pause:long); [m] children/*[1]/children/* (sepFunc:CTFpauseSeparator, separator:\"short\", pause:long, grammar:simpleDet)"
+    ],
+    [
+      "Action",
+      "vector-end-matrix",
+      "[n] . (grammar:EndMatrix); [t] \"矩阵结束\""
+    ],
+    [
+      "Action",
+      "vector-end-vector",
+      "[n] . (grammar:EndMatrix); [t] \"向量结束\""
+    ],
+    [
+      "Action",
+      "vector-end-vector-endvector",
+      "[n] . (grammar:EndMatrix); [t] \"向量结束\""
+    ],
+    [
+      "Action",
+      "vector-end-determinant",
+      "[n] . (grammar:EndMatrix); [t] \"行列式结束\""
+    ],
+    [
+      "Action",
+      "binomial",
+      "[t] \"组合数\"; [n] children/*[1]/children/*[1]; [t] \"选\"; [n] children/*[2]/children/*[1]"
+    ],
+    [
+      "Action",
+      "lines-summary",
+      "[p] (pause:short); [t] \"总行数\"; [t] count(children/*); [n] . (grammar:layoutSummary)"
+    ],
+    [
+      "Action",
+      "cases-summary",
+      "[p] (pause:short); [t] \"分段函数总数\"; [t] count(children/*); [n] . (grammar:layoutSummary)"
+    ],
+    [
+      "Action",
+      "lines",
+      "[p] (pause:short); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"-行:\", sepFunc:CTFpauseSeparator, separator:\"long\", pause:long)"
+    ],
+    [
+      "Action",
+      "blank-cell",
+      "[t] \"空格\""
+    ],
+    [
+      "Action",
+      "blank-line",
+      "[t] \"空格\""
+    ],
+    [
+      "Action",
+      "blank-cell-empty",
+      "[t] \"空格\""
+    ],
+    [
+      "Action",
+      "blank-line-empty",
+      "[t] \"空格\""
+    ],
+    [
+      "Action",
+      "cases",
+      "[p] (pause:short); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"分段-:\", sepFunc:CTFpauseSeparator, separator:\"long\", pause:long)"
+    ],
+    [
+      "Action",
+      "lines-cases-summary",
+      "[p] (pause:short); [t] \"分段函数总数\"; [t] count(children/*); [n] . (grammar:layoutSummary)"
+    ],
+    [
+      "Action",
+      "lines-cases",
+      "[p] (pause:short); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"分段-:\", sepFunc:CTFpauseSeparator, separator:\"long\", pause:long)"
+    ],
+    [
+      "Action",
+      "lines-equations-summary",
+      "[p] (pause:short); [t] \"方程总数\"; [t] count(children/*); [n] . (grammar:layoutSummary)"
+    ],
+    [
+      "Action",
+      "lines-equations",
+      "[p] (pause:short); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"方程-:\", sepFunc:CTFpauseSeparator, separator:\"long\", pause:long)"
+    ],
+    [
+      "Action",
+      "lines-steps-summary",
+      "[p] (pause:short); [t] \"步骤总数\"; [t] count(children/*); [n] . (grammar:layoutSummary)"
+    ],
+    [
+      "Action",
+      "lines-steps",
+      "[p] (pause:short); [m] children/* (ctxtFunc:CTFnodeCounter,context:\"-步骤:\", sepFunc:CTFpauseSeparator, separator:\"long\", pause:long)"
+    ],
+    [
+      "Action",
+      "lines-rows-summary",
+      "[p] (pause:short); [t] \"共\"; [t] count(children/*); [t] \"行\"; [n] . (grammar:layoutSummary)"
+    ],
+    [
+      "Action",
+      "lines-rows",
+      "[p] (pause:short); [m] children/* (ctxtFunc:CTFnodeCounter,context:\"-行:\", sepFunc:CTFpauseSeparator, separator:\"long\", pause:long)"
+    ],
+    [
+      "Action",
+      "lines-constraints-summary",
+      "[p] (pause:short); [t] \"条件式总数\"; [t] count(children/*); [n] . (grammar:layoutSummary)"
+    ],
+    [
+      "Action",
+      "lines-constraints",
+      "[p] (pause:short); [m] children/* (ctxtFunc:CTFnodeCounter, context:\"约束-:\", sepFunc:CTFpauseSeparator, separator:\"long\", pause:long)"
+    ],
+    [
+      "Action",
+      "bigop",
+      "[n] children/*[1]; [n] children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "limboth",
+      "[t] \"从\"; [n] children/*[2]; [t] \"到\"; [n] children/*[3]; [t] \"的\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "limlower",
+      "[t] \"当\"; [n] children/*[2]; [t] \"时的\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "limupper",
+      "[t] \"到\"; [n] children/*[2]; [t] \"的\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "integral",
+      "[n] children/*[1]; [n] children/*[2] (pause:short); [n] children/*[3] (pause:short)"
+    ],
+    [
+      "Action",
+      "overscript",
+      "[n] children/*[1]; [t] \"上方\"; [n] children/*[2]; [p] (pause:short)"
+    ],
+    [
+      "Action",
+      "overscript-limits",
+      "[t] \"到\"; [n] children/*[2]; [t] \"的\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "underscript",
+      "[n] children/*[1]; [t] \"下方带\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "underscript-limits",
+      "[t] \"从\"; [n] children/*[2]; [t] \"的\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "mixed-number",
+      "[n] children/*[1]; [t] \"又\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "number-with-chars",
+      "[t] \"数\"; [m] CQFspaceoutNumber (grammar:protected)"
+    ],
+    [
+      "Action",
+      "decimal-period",
+      "[t] \"循环小数\"; [n] children/*[1] (grammar:spaceout); [t] \"点后循环节\"; [n] children/*[3]/children/*[1] (grammar:spaceout)"
+    ],
+    [
+      "Action",
+      "decimal-period-float",
+      "[t] \"循环小数\"; [n] children/*[1] (grammar:spaceout); [t] \"循环节\"; [n] children/*[2]/children/*[1] (grammar:spaceout)"
+    ],
+    [
+      "Action",
+      "decimal-period-singular",
+      "[t] \"循环小数\"; [n] children/*[1] (grammar:spaceout); [t] \"点后循环节\"; [n] children/*[3]/children/*[1] (grammar:spaceout)"
+    ],
+    [
+      "Action",
+      "decimal-period-singular-float",
+      "[t] \"循环小数\"; [n] children/*[1] (grammar:spaceout); [t] \"循环节\"; [n] children/*[2]/children/*[1] (grammar:spaceout)"
+    ],
+    [
+      "Action",
+      "decimal-point",
+      "[t] \"点\""
+    ],
+    [
+      "Action",
+      "line-segment",
+      "[t] \"线段\"; [n] children/*[1]/children/*[1]; [n] children/*[1]/children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "conjugate",
+      "[t] \"共轭复数\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "defined-by",
+      "[t] \"定义为\""
+    ],
+    [
+      "Action",
+      "adorned-sign",
+      "[n] children/*[1]; [t] \"上方带符号\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "factorial",
+      "[t] \"阶乘\""
+    ],
+    [
+      "Action",
+      "left-super",
+      "[t] \"左上标\"; [n] text()"
+    ],
+    [
+      "Action",
+      "left-super-list",
+      "[t] \"左上标\"; [m] children/*"
+    ],
+    [
+      "Action",
+      "left-sub",
+      "[t] \"左下标\"; [n] text()"
+    ],
+    [
+      "Action",
+      "left-sub-list",
+      "[t] \"左下标\"; [m] children/*"
+    ],
+    [
+      "Action",
+      "right-super",
+      "[t] \"右上标\"; [n] text()"
+    ],
+    [
+      "Action",
+      "right-super-list",
+      "[t] \"右上标\"; [m] children/*"
+    ],
+    [
+      "Action",
+      "right-sub",
+      "[t] \"右下标\"; [n] text()"
+    ],
+    [
+      "Action",
+      "right-sub-list",
+      "[t] \"右下标\"; [m] children/*"
+    ],
+    [
+      "Action",
+      "choose",
+      "[t] \"组合数\"; [n] children/*[2] (grammar:combinatorics); [t] \"选\"; [n] children/*[4] (grammar:combinatorics)"
+    ],
+    [
+      "Action",
+      "permute",
+      "[t] \"排列\"; [n] children/*[2] (grammar:combinatorics); [t] \"排\"; [n] children/*[4] (grammar:combinatorics)"
+    ],
+    [
+      "Action",
+      "unit-square",
+      "[t] \"平方\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "unit-cubic",
+      "[t] \"立方\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "unit-quad",
+      "[t] \"四次方\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "unit-reciprocal",
+      "[t] \"倒数\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "unit-reciprocal-singular",
+      "[t] \"每\"; [n] children/*[1] (grammar:singular)"
+    ],
+    [
+      "Action",
+      "unit-divide",
+      "[n] children/*[1]; [t] \"每\"; [n] children/*[2] (grammar:singular)"
+    ],
+    [
+      "Action",
+      "overbar",
+      "[n] children/*[1]; [t] \"上划线\""
+    ],
+    [
+      "Action",
+      "underbar",
+      "[n] children/*[1]; [t] \"下划线\""
+    ],
+    [
+      "Action",
+      "leftbar",
+      "[t] \"竖线\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "rightbar",
+      "[n] children/*[1]; [t] \"竖线\""
+    ],
+    [
+      "Action",
+      "crossout",
+      "[t] \"被消去\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "crossout-end",
+      "[t] \"消去开始\"; [n] children/*[1]; [t] \"消去结束\""
+    ],
+    [
+      "Action",
+      "cancel-over",
+      "[n] children/*[1]/children/*[1]; [n] children/*[2]; [t] \"消去\""
+    ],
+    [
+      "Action",
+      "cancel-under",
+      "[n] children/*[2]/children/*[1]; [n] children/*[1]; [t] \"消去\""
+    ],
+    [
+      "Action",
+      "cancel-over-end",
+      "[n] children/*[1]/children/*[1]; [n] children/*[2]; [t] \"消去\""
+    ],
+    [
+      "Action",
+      "cancel-under-end",
+      "[n] children/*[2]/children/*[1]; [n] children/*[1]; [t] \"消去\""
+    ],
+    [
+      "Action",
+      "equality",
+      "[n] children/*[1]; [n] content/*[1]; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "not-equal-to",
+      "[n] children/*[1]; [n] children/*[2]; [t] \"不等于\""
+    ],
+    [
+      "Action",
+      "simple-relseq",
+      "[n] children/*[1]; [n] content/*[1]; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "simple-member-set",
+      "[n] children/*[1]; [t] \"属于\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "simple-set-member",
+      "[n] children/*[1]; [t] \"含有元素\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "simple-not-member-set",
+      "[n] children/*[1]; [t] \"不属于\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "simple-not-set-member",
+      "[n] children/*[1]; [t] \"不含有元素\"; [n] children/*[2]"
+    ],
+    [
+      "Action",
+      "simple-relset",
+      "[n] children/*[1]; [n] children/*[2]; [t] \"的\"; [n] content/*[1]; [t] \"关系成立\""
+    ],
+    [
+      "Action",
+      "simple-parallel",
+      "[n] children/*[1]; [n] children/*[3]; [t] \"平行\""
+    ],
+    [
+      "Action",
+      "simple-vertical",
+      "[n] children/*[1]; [n] children/*[2]; [t] \"垂直\""
+    ],
+    [
+      "Action",
+      "simple-condition",
+      "[n] children/*[1]; [n] children/*[2]; [t] \"成立的条件是\"; [n] content/*[1]"
+    ],
+    [
+      "Action",
+      "line-segment",
+      "[t] \"线段\"; [n] children/*[1]/children/*[1]; [n] children/*[1]/children/*[2] (pause:short)"
+    ],
+    [
+      "Action",
+      "multi-inference",
+      "[t] \"推理规则\"; [m] content/*; [t] \"结论是\"; [n] children/*[1]; [t] \"前提有\"; [t] count(children/*[2]/children/*); [t] \"个\""
+    ],
+    [
+      "Action",
+      "inference",
+      "[t] \"推理规则\"; [m] content/*; [t] \"结论是\"; [n] children/*[1]; [t] \"前提有\"; [t] count(children/*[2]/children/*); [t] \"个\""
+    ],
+    [
+      "Action",
+      "premise",
+      "[m] children/* (ctxtFunc:CTFwordCounter,context:\"前提 \")"
+    ],
+    [
+      "Action",
+      "conclusion",
+      "[n] children/*[1]"
+    ],
+    [
+      "Action",
+      "label",
+      "[t] \"标签\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "axiom",
+      "[t] \"公理\"; [m] children/*[1]"
+    ],
+    [
+      "Action",
+      "empty-axiom",
+      "[t] \"空公理\""
+    ],
+    [
+      "Action",
+      "enclose",
+      "[t] \"用\"; [t] @role (grammar:localEnclose); [t] \"围起来\"; [n] children/*[1]"
+    ],
+    [
+      "Action",
+      "enclose-end",
+      "[t] \"用\"; [t] @role (grammar:localEnclose); [t] \"围起来\"; [n] children/*[1]; [t] \"围框结束\""
+    ],
+    [
+      "Action",
+      "ceiling",
+      "[t] \"上取整\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "floor",
+      "[t] \"下取整\"; [n] children/*[1] (pause:short)"
+    ],
+    [
+      "Action",
+      "integral-novar",
+      "[n] children/*[1]; [n] children/*[2] (pause:short)"
+    ]
+  ]
+}
