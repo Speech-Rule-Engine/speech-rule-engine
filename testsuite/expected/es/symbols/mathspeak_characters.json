@@ -11716,28 +11716,28 @@
       "expected": "mayor que con interrogante"
     },
     "⩽": {
-      "expected": "estrictamente menor que"
+      "expected": "menor o igual que"
     },
     "⩾": {
-      "expected": "estrictamente mayor que"
+      "expected": "mayor o igual que"
     },
     "⩿": {
-      "expected": "estrictamente menor que con punto interior"
+      "expected": "menor o igual que con punto interior"
     },
     "⪀": {
-      "expected": "estrictamente mayor que con punto interior"
+      "expected": "mayor o igual que con punto interior"
     },
     "⪁": {
-      "expected": "estrictamente menor que con punto"
+      "expected": "menor o igual que con punto"
     },
     "⪂": {
-      "expected": "estrictamente mayor que con punto"
+      "expected": "mayor o igual que con punto"
     },
     "⪃": {
-      "expected": "estrictamente menor que con punto"
+      "expected": "menor o igual que con punto"
     },
     "⪄": {
-      "expected": "estrictamente mayor que con punto"
+      "expected": "mayor o igual que con punto"
     },
     "⪅": {
       "expected": "menor que o aproximado"
@@ -11782,10 +11782,10 @@
       "expected": "mayor, menor o igual a"
     },
     "⪓": {
-      "expected": "estrictamente menor o mayor que"
+      "expected": "menor, mayor o igual a"
     },
     "⪔": {
-      "expected": "estrictamente mayor o menor que"
+      "expected": "mayor, menor o igual a"
     },
     "⪕": {
       "expected": "inclinado igual o menor que"
@@ -11794,10 +11794,10 @@
       "expected": "inclinado igual o mayor que"
     },
     "⪗": {
-      "expected": "estrictamente menor que con punto interior"
+      "expected": "menor o igual que con punto interior"
     },
     "⪘": {
-      "expected": "estrictamente mayor que con punto interior"
+      "expected": "mayor o igual que con punto interior"
     },
     "⪙": {
       "expected": "menor o igual a"
@@ -11845,10 +11845,10 @@
       "expected": "mayor que cerrado con curva"
     },
     "⪨": {
-      "expected": "estrictamente menor que cerrado con curva"
+      "expected": "menor o igual que cerrado con curva"
     },
     "⪩": {
-      "expected": "estrictamente mayor que cerrado con curva"
+      "expected": "mayor o igual que cerrado con curva"
     },
     "⪪": {
       "expected": "más reducido que"
