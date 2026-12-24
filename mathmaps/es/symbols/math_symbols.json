@@ -5177,7 +5177,7 @@
     "key": "2A7D",
     "mappings": {
       "default": {
-        "default": "estrictamente menor que"
+        "default": "menor o igual que"
       }
     }
   },
@@ -5185,7 +5185,7 @@
     "key": "2A7E",
     "mappings": {
       "default": {
-        "default": "estrictamente mayor que"
+        "default": "mayor o igual que"
       }
     }
   },
@@ -5193,7 +5193,7 @@
     "key": "2A7F",
     "mappings": {
       "default": {
-        "default": "estrictamente menor que con punto interior"
+        "default": "menor o igual que con punto interior"
       }
     }
   },
@@ -5201,7 +5201,7 @@
     "key": "2A80",
     "mappings": {
       "default": {
-        "default": "estrictamente mayor que con punto interior"
+        "default": "mayor o igual que con punto interior"
       }
     }
   },
@@ -5209,7 +5209,7 @@
     "key": "2A81",
     "mappings": {
       "default": {
-        "default": "estrictamente menor que con punto"
+        "default": "menor o igual que con punto"
       }
     }
   },
@@ -5217,7 +5217,7 @@
     "key": "2A82",
     "mappings": {
       "default": {
-        "default": "estrictamente mayor que con punto"
+        "default": "mayor o igual que con punto"
       }
     }
   },
@@ -5225,7 +5225,7 @@
     "key": "2A83",
     "mappings": {
       "default": {
-        "default": "estrictamente menor que con punto"
+        "default": "menor o igual que con punto"
       }
     }
   },
@@ -5233,7 +5233,7 @@
     "key": "2A84",
     "mappings": {
       "default": {
-        "default": "estrictamente mayor que con punto"
+        "default": "mayor o igual que con punto"
       }
     }
   },
@@ -5353,7 +5353,7 @@
     "key": "2A93",
     "mappings": {
       "default": {
-        "default": "estrictamente menor o mayor que"
+        "default": "menor, mayor o igual a"
       }
     }
   },
@@ -5361,7 +5361,7 @@
     "key": "2A94",
     "mappings": {
       "default": {
-        "default": "estrictamente mayor o menor que"
+        "default": "mayor, menor o igual a"
       }
     }
   },
@@ -5385,7 +5385,7 @@
     "key": "2A97",
     "mappings": {
       "default": {
-        "default": "estrictamente menor que con punto interior"
+        "default": "menor o igual que con punto interior"
       }
     }
   },
@@ -5393,7 +5393,7 @@
     "key": "2A98",
     "mappings": {
       "default": {
-        "default": "estrictamente mayor que con punto interior"
+        "default": "mayor o igual que con punto interior"
       }
     }
   },
@@ -5521,7 +5521,7 @@
     "key": "2AA8",
     "mappings": {
       "default": {
-        "default": "estrictamente menor que cerrado con curva"
+        "default": "menor o igual que cerrado con curva"
       }
     }
   },
@@ -5529,7 +5529,7 @@
     "key": "2AA9",
     "mappings": {
       "default": {
-        "default": "estrictamente mayor que cerrado con curva"
+        "default": "mayor o igual que cerrado con curva"
       }
     }
   },
