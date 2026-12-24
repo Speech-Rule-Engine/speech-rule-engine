@@ -1039,7 +1039,7 @@
     "key": "207A",
     "mappings": {
       "default": {
-        "default": "superscript Plus Sign"
+        "default": "superíndice más"
       }
     }
   },
@@ -1055,7 +1055,7 @@
     "key": "207C",
     "mappings": {
       "default": {
-        "default": "superscript Equals Sign"
+        "default": "superíndice igual"
       }
     }
   },

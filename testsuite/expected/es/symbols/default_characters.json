@@ -4684,55 +4684,55 @@
       "expected": "tres cuartos"
     },
     "⅐": {
-      "expected": "Vulgar Fracción Un Séptimo"
+      "expected": "un séptimo"
     },
     "⅑": {
-      "expected": "Vulgar Fracción Un Noveno"
+      "expected": "un noveno"
     },
     "⅒": {
-      "expected": "Vulgar Fracción Un Décimo"
+      "expected": "un décimo"
     },
     "⅓": {
-      "expected": "Vulgar Fracción Un Tercero"
+      "expected": "un tercio"
     },
     "⅔": {
-      "expected": "Fracción vulgar dos tercios"
+      "expected": "dos tercios"
     },
     "⅕": {
-      "expected": "Vulgar Fraction One Fifth"
+      "expected": "un quinto"
     },
     "⅖": {
-      "expected": "Fracción vulgar dos quintos"
+      "expected": "dos quintos"
     },
     "⅗": {
-      "expected": "Fracción vulgar tres quintos"
+      "expected": "tres quintos"
     },
     "⅘": {
-      "expected": "Fracción vulgar cuatro quintos"
+      "expected": "cuatro quintos"
     },
     "⅙": {
-      "expected": "Vulgar Fracción Un Sexto"
+      "expected": "un sexto"
     },
     "⅚": {
-      "expected": "Vulgar fracción cinco sextos"
+      "expected": "cinco sextos"
     },
     "⅛": {
-      "expected": "Vulgar Fracción Un Octavo"
+      "expected": "un octavo"
     },
     "⅜": {
-      "expected": "Fracción vulgar tres octavos"
+      "expected": "tres octavos"
     },
     "⅝": {
-      "expected": "Fracción vulgar cinco octavos"
+      "expected": "cinco octavos"
     },
     "⅞": {
-      "expected": "Fracción vulgar siete octavos"
+      "expected": "siete octavos"
     },
     "⅟": {
-      "expected": "Numerador de fracciones uno"
+      "expected": "numerador uno"
     },
     "↉": {
-      "expected": "Vulgar Fraction Zero Thirds"
+      "expected": "cero tercios"
     },
     "㉈": {
       "expected": "Número diez en un círculo en la Plaza Negra"
@@ -10165,13 +10165,13 @@
       "expected": "cuatro puntos verticales"
     },
     "⁺": {
-      "expected": "superscript Plus Sign"
+      "expected": "superíndice más"
     },
     "⁻": {
       "expected": "superíndice menos"
     },
     "⁼": {
-      "expected": "superscript Equals Sign"
+      "expected": "superíndice igual"
     },
     "⁽": {
       "expected": "paréntesis izquierdo superíndice"

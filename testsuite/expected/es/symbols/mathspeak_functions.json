@@ -217,7 +217,7 @@
       "expected": "cosecante"
     },
     "sec": {
-      "expected": "secant"
+      "expected": "secante"
     },
     "sin": {
       "expected": "seno"

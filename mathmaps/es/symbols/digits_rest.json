@@ -58,7 +58,7 @@
     "key": "2150",
     "mappings": {
       "default": {
-        "default": "Vulgar Fracción Un Séptimo"
+        "default": "un séptimo"
       }
     }
   },
@@ -66,7 +66,7 @@
     "key": "2151",
     "mappings": {
       "default": {
-        "default": "Vulgar Fracción Un Noveno"
+        "default": "un noveno"
       }
     }
   },
@@ -74,7 +74,7 @@
     "key": "2152",
     "mappings": {
       "default": {
-        "default": "Vulgar Fracción Un Décimo"
+        "default": "un décimo"
       }
     }
   },
@@ -82,7 +82,7 @@
     "key": "2153",
     "mappings": {
       "default": {
-        "default": "Vulgar Fracción Un Tercero"
+        "default": "un tercio"
       }
     }
   },
@@ -90,7 +90,7 @@
     "key": "2154",
     "mappings": {
       "default": {
-        "default": "Fracción vulgar dos tercios"
+        "default": "dos tercios"
       }
     }
   },
@@ -98,7 +98,7 @@
     "key": "2155",
     "mappings": {
       "default": {
-        "default": "Vulgar Fraction One Fifth"
+        "default": "un quinto"
       }
     }
   },
@@ -106,7 +106,7 @@
     "key": "2156",
     "mappings": {
       "default": {
-        "default": "Fracción vulgar dos quintos"
+        "default": "dos quintos"
       }
     }
   },
@@ -114,7 +114,7 @@
     "key": "2157",
     "mappings": {
       "default": {
-        "default": "Fracción vulgar tres quintos"
+        "default": "tres quintos"
       }
     }
   },
@@ -122,7 +122,7 @@
     "key": "2158",
     "mappings": {
       "default": {
-        "default": "Fracción vulgar cuatro quintos"
+        "default": "cuatro quintos"
       }
     }
   },
@@ -130,7 +130,7 @@
     "key": "2159",
     "mappings": {
       "default": {
-        "default": "Vulgar Fracción Un Sexto"
+        "default": "un sexto"
       }
     }
   },
@@ -138,7 +138,7 @@
     "key": "215A",
     "mappings": {
       "default": {
-        "default": "Vulgar fracción cinco sextos"
+        "default": "cinco sextos"
       }
     }
   },
@@ -146,7 +146,7 @@
     "key": "215B",
     "mappings": {
       "default": {
-        "default": "Vulgar Fracción Un Octavo"
+        "default": "un octavo"
       }
     }
   },
@@ -154,7 +154,7 @@
     "key": "215C",
     "mappings": {
       "default": {
-        "default": "Fracción vulgar tres octavos"
+        "default": "tres octavos"
       }
     }
   },
@@ -162,7 +162,7 @@
     "key": "215D",
     "mappings": {
       "default": {
-        "default": "Fracción vulgar cinco octavos"
+        "default": "cinco octavos"
       }
     }
   },
@@ -170,7 +170,7 @@
     "key": "215E",
     "mappings": {
       "default": {
-        "default": "Fracción vulgar siete octavos"
+        "default": "siete octavos"
       }
     }
   },
@@ -178,7 +178,7 @@
     "key": "215F",
     "mappings": {
       "default": {
-        "default": "Numerador de fracciones uno"
+        "default": "numerador uno"
       }
     }
   },
@@ -186,7 +186,7 @@
     "key": "2189",
     "mappings": {
       "default": {
-        "default": "Vulgar Fraction Zero Thirds"
+        "default": "cero tercios"
       }
     }
   },
