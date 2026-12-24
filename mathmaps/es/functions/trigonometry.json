@@ -30,7 +30,7 @@
     "key": "sec",
     "mappings": {
       "default": {
-        "default": "secant"
+        "default": "secante"
       }
     }
   },
