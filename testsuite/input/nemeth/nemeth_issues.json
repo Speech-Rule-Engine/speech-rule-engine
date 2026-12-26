@@ -2,6 +2,12 @@
   "domain": "default",
   "modality": "braille",
   "tests": {
+    "star_operator": {
+      "input": "<mi>a</mi><mo>⋆</mo><mi>b</mi>"
+    },
+    "star_subscript": {
+      "input": "<msub><mi>f</mi><mo>⋆</mo></msub>"
+    },
     "bar_0": {
       "input": "<mover><mrow><mi>z</mi><mo>+</mo><mi>r</mi></mrow><mo>&#x2015;</mo></mover>"
     },

@@ -9,6 +9,12 @@
   "style": "default",
   "active": "NemethIssues",
   "tests": {
+    "star_operator": {
+      "expected": "⠁⠫⠎⠃"
+    },
+    "star_subscript": {
+      "expected": "⠋⠰⠫⠎"
+    },
     "bar_0": {
       "expected": "⠐⠵⠬⠗⠣⠱⠻"
     },
