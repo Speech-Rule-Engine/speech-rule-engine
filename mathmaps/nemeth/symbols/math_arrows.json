@@ -52,7 +52,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": "⠫⠣⠩⠪⠒⠒⠕"
+        "default": "⠫⠣⠪⠒⠒⠕"
       }
     },
     "key": "2195"
@@ -97,7 +97,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": "⠳⠈⠫⠪⠒⠒⠻"
+        "default": "⠌⠫⠪⠒⠒"
       }
     },
     "key": "219A"
@@ -106,7 +106,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": "⠳⠈⠫⠒⠒⠕⠻"
+        "default": "⠌⠫⠒⠒⠕"
       }
     },
     "key": "219B"
@@ -277,7 +277,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": "⠳⠈⠫⠪⠒⠒⠕"
+        "default": "⠌⠫⠪⠒⠒⠕"
       }
     },
     "key": "21AE"
@@ -430,7 +430,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": "⠫⠚⠒⠒⠫⠚⠒⠒"
+        "default": "⠫⠪⠒⠒⠫⠪⠒⠒"
       }
     },
     "key": "21C7"
@@ -466,7 +466,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": "⠳⠈⠫⠪⠪⠒⠒"
+        "default": "⠌⠫⠪⠶⠶"
       }
     },
     "key": "21CD"
@@ -475,7 +475,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": "⠳⠈⠫⠪⠪⠒⠒⠕⠕"
+        "default": "⠌⠫⠪⠶⠶⠕"
       }
     },
     "key": "21CE"
@@ -484,7 +484,7 @@
     "category": "Sm",
     "mappings": {
       "default": {
-        "default": "⠳⠈⠫⠒⠒⠕⠕"
+        "default": "⠌⠫⠶⠶⠕"
       }
     },
     "key": "21CF"
@@ -520,7 +520,7 @@
     "category": "So",
     "mappings": {
       "default": {
-        "default": "⠫⠣⠶⠶⠕"
+        "default": "⠫⠩⠶⠶⠕"
       }
     },
     "key": "21D3"

@@ -71,6 +71,18 @@
     },
     "nueb_12.6.3_3": {
       "input": "<mover><mrow><mi>r</mi><mo>+</mo><mi>s</mi></mrow><mo>&#x007e;</mo></mover>"
+    },
+    "nemeth_21.9_0": {
+      "input": "<math><mi>a</mi><mo>&#x22DB;</mo><mi>b</mi></math>"
+    },
+    "nemeth_22.4.2_0": {
+      "input": "<math><mi>P</mi><mo>&#x21D3;</mo><mi>Q</mi></math>"
+    },
+    "nemeth_21.9_1": {
+      "input": "<math><mi>A</mi><mo>&#x21CC;</mo><mi>B</mi></math>"
+    },
+    "nemeth_21.1_0": {
+      "input": "<math><mi>P</mi><mo>&#x21CF;</mo><mi>Q</mi></math>"
     }
   }
 }
