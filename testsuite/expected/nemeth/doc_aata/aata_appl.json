@@ -219,7 +219,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-sets.html#QzZ",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">P</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mrow><mrow><mi mathvariant=\"double-struck\">R</mi></mrow></mrow><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb P}({\\mathbb R})",
-      "expected": "⠈⠰⠠⠏⠷⠈⠰⠠⠗⠾",
+      "expected": "⠠⠸⠰⠠⠏⠷⠠⠸⠰⠠⠗⠾",
       "reference": {
         "m-685": "http://abstract.ups.edu/aata/exercises-sets.html#QzZ"
       }
@@ -404,7 +404,7 @@
       "url": "http://abstract.ups.edu/aata/section-groups-define.html#JTc",
       "input": "<math><msub><mrow><mrow><mi mathvariant=\"double-struck\">M</mi></mrow></mrow><mn>2</mn></msub><mo stretchy=\"false\">(</mo><mrow><mrow><mi mathvariant=\"double-struck\">R</mi></mrow></mrow><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb M}_2 ( {\\mathbb R})",
-      "expected": "⠈⠰⠠⠍⠆⠷⠈⠰⠠⠗⠾",
+      "expected": "⠠⠸⠰⠠⠍⠆⠷⠠⠸⠰⠠⠗⠾",
       "reference": {
         "m-1462": "http://abstract.ups.edu/aata/section-groups-define.html#JTc",
         "m-1465": "http://abstract.ups.edu/aata/section-groups-define.html#JTc",
@@ -623,7 +623,7 @@
       "url": "http://abstract.ups.edu/aata/section-linear-codes.html#hnt",
       "input": "<math><msub><mrow><mrow><mi mathvariant=\"double-struck\">M</mi></mrow></mrow><mrow><mi>m</mi><mo>×</mo><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><msub><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mn>2</mn></msub><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb M}_{m \\times n}({\\mathbb Z}_2)",
-      "expected": "⠈⠰⠠⠍⠰⠍⠈⠡⠝⠐⠷⠈⠰⠠⠵⠆⠾",
+      "expected": "⠠⠸⠰⠠⠍⠰⠍⠈⠡⠝⠐⠷⠠⠸⠰⠠⠵⠆⠾",
       "reference": {
         "m-4110": "http://abstract.ups.edu/aata/section-linear-codes.html#hnt",
         "m-4129": "http://abstract.ups.edu/aata/section-linear-codes.html#DMv",
@@ -703,7 +703,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-isomorph.html#AvD",
       "input": "<math><mi>Aut</mi><mo data-mjx-texclass=\"NONE\">⁡</mo><mo stretchy=\"false\">(</mo><msub><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mn>6</mn></msub><mo stretchy=\"false\">)</mo></math>",
       "tex": "\\aut( {\\mathbb Z}_6)",
-      "expected": "⠠⠁⠥⠞⠷⠈⠰⠠⠵⠖⠾",
+      "expected": "⠠⠁⠥⠞⠷⠠⠸⠰⠠⠵⠖⠾",
       "reference": {
         "m-5155": "http://abstract.ups.edu/aata/exercises-isomorph.html#AvD"
       }
@@ -713,7 +713,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-isomorph.html#gCM",
       "input": "<math><mi>Aut</mi><mo data-mjx-texclass=\"NONE\">⁡</mo><mo stretchy=\"false\">(</mo><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">)</mo></math>",
       "tex": "\\aut( {\\mathbb Z})",
-      "expected": "⠠⠁⠥⠞⠷⠈⠰⠠⠵⠾",
+      "expected": "⠠⠁⠥⠞⠷⠠⠸⠰⠠⠵⠾",
       "reference": {
         "m-5158": "http://abstract.ups.edu/aata/exercises-isomorph.html#gCM",
         "m-6230": "http://abstract.ups.edu/aata/homomorph-exercises-automorphisms.html#KeX",
@@ -1011,7 +1011,7 @@
       "url": "http://abstract.ups.edu/aata/section-domains-and-fields.html#baI",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>i</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Z}[ i ]",
-      "expected": "⠈⠰⠠⠵⠈⠷⠊⠈⠾",
+      "expected": "⠠⠸⠰⠠⠵⠈⠷⠊⠈⠾",
       "reference": {
         "m-9069": "http://abstract.ups.edu/aata/section-domains-and-fields.html#baI",
         "m-9611": "http://abstract.ups.edu/aata/exercises-rings.html#vDt",
@@ -1032,7 +1032,7 @@
       "url": "http://abstract.ups.edu/aata/section-domains-and-fields.html#npa",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>2</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt{2}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠆⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠆⠻⠾",
       "reference": {
         "m-9084": "http://abstract.ups.edu/aata/section-domains-and-fields.html#npa",
         "m-9557": "http://abstract.ups.edu/aata/exercises-rings.html#CTx",
@@ -1093,7 +1093,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-rings.html#zaC",
       "input": "<math><msub><mrow><mrow><mi mathvariant=\"double-struck\">M</mi></mrow></mrow><mn>2</mn></msub><mo stretchy=\"false\">(</mo><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb M}_2( {\\mathbb Z} )",
-      "expected": "⠈⠰⠠⠍⠆⠷⠈⠰⠠⠵⠾",
+      "expected": "⠠⠸⠰⠠⠍⠆⠷⠠⠸⠰⠠⠵⠾",
       "reference": {
         "m-9568": "http://abstract.ups.edu/aata/exercises-rings.html#zaC",
         "m-9581": "http://abstract.ups.edu/aata/exercises-rings.html#Iuo"
@@ -1104,7 +1104,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-rings.html#fhL",
       "input": "<math><msub><mrow><mrow><mi mathvariant=\"double-struck\">M</mi></mrow></mrow><mn>2</mn></msub><mo stretchy=\"false\">(</mo><msub><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mn>2</mn></msub><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb M}_2( {\\mathbb Z}_2 )",
-      "expected": "⠈⠰⠠⠍⠆⠷⠈⠰⠠⠵⠆⠾",
+      "expected": "⠠⠸⠰⠠⠍⠆⠷⠠⠸⠰⠠⠵⠆⠾",
       "reference": {
         "m-9571": "http://abstract.ups.edu/aata/exercises-rings.html#fhL"
       }
@@ -1156,7 +1156,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-rings.html#cWZ",
       "input": "<math><mi>Inn</mi><mo data-mjx-texclass=\"NONE\">⁡</mo><mo stretchy=\"false\">(</mo><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">)</mo></math>",
       "tex": "\\inn( {\\mathbb Z})",
-      "expected": "⠠⠊⠝⠝⠷⠈⠰⠠⠵⠾",
+      "expected": "⠠⠊⠝⠝⠷⠠⠸⠰⠠⠵⠾",
       "reference": {
         "m-9757": "http://abstract.ups.edu/aata/exercises-rings.html#cWZ"
       }
@@ -1166,7 +1166,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-rings.html#cWZ",
       "input": "<math><mi>U</mi><mo stretchy=\"false\">(</mo><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">)</mo></math>",
       "tex": "U( {\\mathbb Z})",
-      "expected": "⠠⠥⠷⠈⠰⠠⠵⠾",
+      "expected": "⠠⠥⠷⠠⠸⠰⠠⠵⠾",
       "reference": {
         "m-9758": "http://abstract.ups.edu/aata/exercises-rings.html#cWZ"
       }
@@ -1176,7 +1176,7 @@
       "url": "http://abstract.ups.edu/aata/rings-sage.html#KTv",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">[</mo><msqrt><mi>n</mi></msqrt><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Q}[\\sqrt{n}]",
-      "expected": "⠈⠰⠠⠟⠈⠷⠜⠝⠻⠈⠾",
+      "expected": "⠠⠸⠰⠠⠟⠈⠷⠜⠝⠻⠈⠾",
       "reference": {
         "m-9799": "http://abstract.ups.edu/aata/rings-sage.html#KTv"
       }
@@ -1447,7 +1447,7 @@
       "url": "http://abstract.ups.edu/aata/section-poly-rings.html#hBo",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>x</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Z}[x]",
-      "expected": "⠈⠰⠠⠵⠈⠷⠭⠈⠾",
+      "expected": "⠠⠸⠰⠠⠵⠈⠷⠭⠈⠾",
       "reference": {
         "m-9870": "http://abstract.ups.edu/aata/section-poly-rings.html#hBo",
         "m-10225": "http://abstract.ups.edu/aata/section-irreducible-poly.html#YhC",
@@ -1783,7 +1783,7 @@
       "url": "http://abstract.ups.edu/aata/section-irreducible-poly.html#YhC",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>x</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Q}[x]",
-      "expected": "⠈⠰⠠⠟⠈⠷⠭⠈⠾",
+      "expected": "⠠⠸⠰⠠⠟⠈⠷⠭⠈⠾",
       "reference": {
         "m-10218": "http://abstract.ups.edu/aata/section-irreducible-poly.html#YhC",
         "m-10296": "http://abstract.ups.edu/aata/section-irreducible-poly.html#Ssq",
@@ -1929,7 +1929,7 @@
       "url": "http://abstract.ups.edu/aata/section-field-of-fractions.html#SgI",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(x)",
-      "expected": "⠈⠰⠠⠟⠷⠭⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠭⠾",
       "reference": {
         "m-10819": "http://abstract.ups.edu/aata/section-field-of-fractions.html#SgI"
       }
@@ -1939,7 +1939,7 @@
       "url": "http://abstract.ups.edu/aata/section-factorization-domains.html#ynR",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Q}[x, y]",
-      "expected": "⠈⠰⠠⠟⠈⠷⠭⠠⠀⠽⠈⠾",
+      "expected": "⠠⠸⠰⠠⠟⠈⠷⠭⠠⠀⠽⠈⠾",
       "reference": {
         "m-10856": "http://abstract.ups.edu/aata/section-factorization-domains.html#ynR"
       }
@@ -1949,7 +1949,7 @@
       "url": "http://abstract.ups.edu/aata/section-factorization-domains.html#KCj",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">[</mo><msqrt><mn>3</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mi>i</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Z}[ \\sqrt{3}\\, i ]",
-      "expected": "⠈⠰⠠⠵⠈⠷⠜⠒⠻⠊⠈⠾",
+      "expected": "⠠⠸⠰⠠⠵⠈⠷⠜⠒⠻⠊⠈⠾",
       "reference": {
         "m-10894": "http://abstract.ups.edu/aata/section-factorization-domains.html#KCj",
         "m-10898": "http://abstract.ups.edu/aata/section-factorization-domains.html#qJs",
@@ -1965,7 +1965,7 @@
       "url": "http://abstract.ups.edu/aata/section-factorization-domains.html#bAu",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>i</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(i)",
-      "expected": "⠈⠰⠠⠟⠷⠊⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠊⠾",
       "reference": {
         "m-11164": "http://abstract.ups.edu/aata/section-factorization-domains.html#bAu",
         "m-15646": "http://abstract.ups.edu/aata/exercises-galois.html#qWn",
@@ -2128,7 +2128,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-domains.html#crs",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">[</mo><msqrt><mn>2</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Z}[ \\sqrt{2}\\, ]",
-      "expected": "⠈⠰⠠⠵⠈⠷⠜⠆⠻⠈⠾",
+      "expected": "⠠⠸⠰⠠⠵⠈⠷⠜⠆⠻⠈⠾",
       "reference": {
         "m-11462": "http://abstract.ups.edu/aata/exercises-domains.html#crs",
         "m-11463": "http://abstract.ups.edu/aata/exercises-domains.html#IyB",
@@ -2140,7 +2140,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-domains.html#UMT",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">[</mo><msqrt><mn>2</mn></msqrt><mi>i</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Z}[ \\sqrt{2} i ]",
-      "expected": "⠈⠰⠠⠵⠈⠷⠜⠆⠻⠊⠈⠾",
+      "expected": "⠠⠸⠰⠠⠵⠈⠷⠜⠆⠻⠊⠈⠾",
       "reference": {
         "m-11465": "http://abstract.ups.edu/aata/exercises-domains.html#UMT"
       }
@@ -2150,7 +2150,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-domains.html#yXL",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">[</mo><msqrt><mn>5</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mi>i</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Z}[\\sqrt{5}\\, i]",
-      "expected": "⠈⠰⠠⠵⠈⠷⠜⠢⠻⠊⠈⠾",
+      "expected": "⠠⠸⠰⠠⠵⠈⠷⠜⠢⠻⠊⠈⠾",
       "reference": {
         "m-11523": "http://abstract.ups.edu/aata/exercises-domains.html#yXL"
       }
@@ -2160,7 +2160,7 @@
       "url": "http://abstract.ups.edu/aata/domains-sage.html#Wvc",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">[</mo><msqrt><mn>3</mn></msqrt><mi>i</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Z}[\\sqrt{3}i]",
-      "expected": "⠈⠰⠠⠵⠈⠷⠜⠒⠻⠊⠈⠾",
+      "expected": "⠠⠸⠰⠠⠵⠈⠷⠜⠒⠻⠊⠈⠾",
       "reference": {
         "m-11578": "http://abstract.ups.edu/aata/domains-sage.html#Wvc"
       }
@@ -2180,7 +2180,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-vect.html#tZk",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>2</mn></msqrt><mo>,</mo><msqrt><mn>3</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q }( \\sqrt{2}, \\sqrt{3}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠆⠻⠠⠀⠜⠒⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠆⠻⠠⠀⠜⠒⠻⠾",
       "reference": {
         "m-12577": "http://abstract.ups.edu/aata/exercises-vect.html#tZk",
         "m-12581": "http://abstract.ups.edu/aata/exercises-vect.html#tZk",
@@ -2223,7 +2223,7 @@
       "url": "http://abstract.ups.edu/aata/vect-sage-exercises.html#MMI",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mroot><mn>2</mn><mn>4</mn></mroot><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Q}[\\sqrt[4]{2}]",
-      "expected": "⠈⠰⠠⠟⠈⠷⠣⠲⠜⠆⠻⠈⠾",
+      "expected": "⠠⠸⠰⠠⠟⠈⠷⠣⠲⠜⠆⠻⠈⠾",
       "reference": {
         "m-12811": "http://abstract.ups.edu/aata/vect-sage-exercises.html#MMI"
       }
@@ -2287,7 +2287,7 @@
       "url": "http://abstract.ups.edu/aata/section-extension-fields.html#Zzd",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">R</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>x</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb R}[x]",
-      "expected": "⠈⠰⠠⠗⠈⠷⠭⠈⠾",
+      "expected": "⠠⠸⠰⠠⠗⠈⠷⠭⠈⠾",
       "reference": {
         "m-13159": "http://abstract.ups.edu/aata/section-extension-fields.html#Zzd"
       }
@@ -2297,7 +2297,7 @@
       "url": "http://abstract.ups.edu/aata/section-extension-fields.html#Zzd",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">R</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>α</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb R}( \\alpha )",
-      "expected": "⠈⠰⠠⠗⠷⠨⠁⠾",
+      "expected": "⠠⠸⠰⠠⠗⠷⠨⠁⠾",
       "reference": {
         "m-13169": "http://abstract.ups.edu/aata/section-extension-fields.html#Zzd"
       }
@@ -2327,7 +2327,7 @@
       "url": "http://abstract.ups.edu/aata/section-extension-fields.html#FGm",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>3</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt{3}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠒⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠒⠻⠾",
       "reference": {
         "m-13272": "http://abstract.ups.edu/aata/section-extension-fields.html#FGm",
         "m-13275": "http://abstract.ups.edu/aata/section-extension-fields.html#FGm",
@@ -2341,7 +2341,7 @@
       "url": "http://abstract.ups.edu/aata/section-extension-fields.html#lNv",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>5</mn><mn>3</mn></mroot><mo>,</mo><msqrt><mn>5</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mi>i</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt[3]{5}, \\sqrt{5} \\, i )",
-      "expected": "⠈⠰⠠⠟⠷⠣⠒⠜⠢⠻⠠⠀⠜⠢⠻⠊⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠒⠜⠢⠻⠠⠀⠜⠢⠻⠊⠾",
       "reference": {
         "m-13287": "http://abstract.ups.edu/aata/section-extension-fields.html#lNv",
         "m-13294": "http://abstract.ups.edu/aata/section-extension-fields.html#lNv",
@@ -2353,7 +2353,7 @@
       "url": "http://abstract.ups.edu/aata/section-extension-fields.html#lNv",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>5</mn><mn>3</mn></mroot><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt[3]{5}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠣⠒⠜⠢⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠒⠜⠢⠻⠾",
       "reference": {
         "m-13295": "http://abstract.ups.edu/aata/section-extension-fields.html#lNv",
         "m-13297": "http://abstract.ups.edu/aata/section-extension-fields.html#lNv"
@@ -2401,7 +2401,7 @@
       "url": "http://abstract.ups.edu/aata/section-splitting-fields.html#RUE",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>2</mn></msqrt><mo>,</mo><mi>i</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt{2}, i )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠆⠻⠠⠀⠊⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠆⠻⠠⠀⠊⠾",
       "reference": {
         "m-13428": "http://abstract.ups.edu/aata/section-splitting-fields.html#RUE",
         "m-13724": "http://abstract.ups.edu/aata/exercises-fields.html#IHW"
@@ -2412,7 +2412,7 @@
       "url": "http://abstract.ups.edu/aata/section-splitting-fields.html#ybN",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>3</mn><mn>3</mn></mroot><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt[3]{3}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠣⠒⠜⠒⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠒⠜⠒⠻⠾",
       "reference": {
         "m-13433": "http://abstract.ups.edu/aata/section-splitting-fields.html#ybN",
         "m-13435": "http://abstract.ups.edu/aata/section-splitting-fields.html#ybN"
@@ -2469,7 +2469,7 @@
       "url": "http://abstract.ups.edu/aata/section-constructions.html#BkO",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb Z}[x,y]",
-      "expected": "⠈⠰⠠⠵⠈⠷⠭⠠⠀⠽⠈⠾",
+      "expected": "⠠⠸⠰⠠⠵⠈⠷⠭⠠⠀⠽⠈⠾",
       "reference": {
         "m-13699": "http://abstract.ups.edu/aata/section-constructions.html#BkO"
       }
@@ -2479,7 +2479,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#wtE",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>3</mn></msqrt><mo>,</mo><msqrt><mn>6</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt{3}, \\sqrt{6}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠒⠻⠠⠀⠜⠖⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠒⠻⠠⠀⠜⠖⠻⠾",
       "reference": {
         "m-13720": "http://abstract.ups.edu/aata/exercises-fields.html#wtE"
       }
@@ -2489,7 +2489,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#cAN",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>2</mn><mn>3</mn></mroot><mo>,</mo><mroot><mn>3</mn><mn>3</mn></mroot><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt[3]{2}, \\sqrt[3]{3}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠣⠒⠜⠆⠻⠠⠀⠣⠒⠜⠒⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠒⠜⠆⠻⠠⠀⠣⠒⠜⠒⠻⠾",
       "reference": {
         "m-13722": "http://abstract.ups.edu/aata/exercises-fields.html#cAN"
       }
@@ -2499,7 +2499,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#oPf",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>3</mn></msqrt><mo>,</mo><msqrt><mn>5</mn></msqrt><mo>,</mo><msqrt><mn>7</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt{3}, \\sqrt{5}, \\sqrt{7}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠒⠻⠠⠀⠜⠢⠻⠠⠀⠜⠶⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠒⠻⠠⠀⠜⠢⠻⠠⠀⠜⠶⠻⠾",
       "reference": {
         "m-13726": "http://abstract.ups.edu/aata/exercises-fields.html#oPf"
       }
@@ -2509,7 +2509,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#UWo",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>2</mn></msqrt><mo>,</mo><mroot><mn>2</mn><mn>3</mn></mroot><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt{2}, \\root 3 \\of{2}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠆⠻⠠⠀⠣⠒⠜⠆⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠆⠻⠠⠀⠣⠒⠜⠆⠻⠾",
       "reference": {
         "m-13728": "http://abstract.ups.edu/aata/exercises-fields.html#UWo"
       }
@@ -2519,7 +2519,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#Bdx",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>8</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt{8}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠦⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠦⠻⠾",
       "reference": {
         "m-13730": "http://abstract.ups.edu/aata/exercises-fields.html#Bdx"
       }
@@ -2529,7 +2529,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#hkG",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>i</mi><mo>,</mo><msqrt><mn>2</mn></msqrt><mo>+</mo><mi>i</mi><mo>,</mo><msqrt><mn>3</mn></msqrt><mo>+</mo><mi>i</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(i, \\sqrt{2} +i, \\sqrt{3} + i )",
-      "expected": "⠈⠰⠠⠟⠷⠊⠠⠀⠜⠆⠻⠬⠊⠠⠀⠜⠒⠻⠬⠊⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠊⠠⠀⠜⠆⠻⠬⠊⠠⠀⠜⠒⠻⠬⠊⠾",
       "reference": {
         "m-13732": "http://abstract.ups.edu/aata/exercises-fields.html#hkG"
       }
@@ -2539,7 +2539,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#NrP",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>5</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q} ( \\sqrt{5}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠢⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠢⠻⠾",
       "reference": {
         "m-13735": "http://abstract.ups.edu/aata/exercises-fields.html#NrP",
         "m-14731": "http://abstract.ups.edu/aata/section-field-automorphisms.html#WHX",
@@ -2551,7 +2551,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#tyY",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>2</mn></msqrt><mo>,</mo><msqrt><mn>6</mn></msqrt><mo>+</mo><msqrt><mn>10</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt{2}, \\sqrt{6} + \\sqrt{10}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠆⠻⠠⠀⠜⠖⠻⠬⠜⠂⠴⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠆⠻⠠⠀⠜⠖⠻⠬⠜⠂⠴⠻⠾",
       "reference": {
         "m-13736": "http://abstract.ups.edu/aata/exercises-fields.html#tyY"
       }
@@ -2561,7 +2561,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#fJO",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>3</mn></msqrt><mo>,</mo><msqrt><mn>7</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\sqrt{3}, \\sqrt{7}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠒⠻⠠⠀⠜⠶⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠒⠻⠠⠀⠜⠶⠻⠾",
       "reference": {
         "m-13749": "http://abstract.ups.edu/aata/exercises-fields.html#fJO",
         "m-13840": "http://abstract.ups.edu/aata/exercises-fields.html#Emy"
@@ -2572,7 +2572,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#fYj",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>3</mn><mn>4</mn></mroot><mo>,</mo><mi>i</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt[4]{3}, i )",
-      "expected": "⠈⠰⠠⠟⠷⠣⠲⠜⠒⠻⠠⠀⠊⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠲⠜⠒⠻⠠⠀⠊⠾",
       "reference": {
         "m-13750": "http://abstract.ups.edu/aata/exercises-fields.html#fYj",
         "m-13752": "http://abstract.ups.edu/aata/exercises-fields.html#zYe",
@@ -2595,7 +2595,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#kIc",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>3</mn></msqrt><mo>,</mo><mroot><mn>3</mn><mn>4</mn></mroot><mo>,</mo><mroot><mn>3</mn><mn>8</mn></mroot><mo>,</mo><mo>…</mo><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\sqrt{3}, \\sqrt[4]{3}, \\sqrt[8]{3}, \\ldots )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠒⠻⠠⠀⠣⠲⠜⠒⠻⠠⠀⠣⠦⠜⠒⠻⠠⠀⠄⠄⠄⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠒⠻⠠⠀⠣⠲⠜⠒⠻⠠⠀⠣⠦⠜⠒⠻⠠⠀⠄⠄⠄⠾",
       "reference": {
         "m-13774": "http://abstract.ups.edu/aata/exercises-fields.html#kIc"
       }
@@ -2605,7 +2605,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#QPl",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msup><mi>π</mi><mn>3</mn></msup><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\pi^3)",
-      "expected": "⠈⠰⠠⠟⠷⠨⠏⠘⠒⠐⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠨⠏⠘⠒⠐⠾",
       "reference": {
         "m-13777": "http://abstract.ups.edu/aata/exercises-fields.html#QPl"
       }
@@ -2615,7 +2615,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#JkM",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>3</mn><mn>4</mn></mroot><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\sqrt[4]{3}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠣⠲⠜⠒⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠲⠜⠒⠻⠾",
       "reference": {
         "m-13785": "http://abstract.ups.edu/aata/exercises-fields.html#JkM"
       }
@@ -2625,7 +2625,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-fields.html#JkM",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>3</mn><mn>4</mn></mroot><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mi>i</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\sqrt[4]{3}\\, i)",
-      "expected": "⠈⠰⠠⠟⠷⠣⠲⠜⠒⠻⠊⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠲⠜⠒⠻⠊⠾",
       "reference": {
         "m-13786": "http://abstract.ups.edu/aata/exercises-fields.html#JkM"
       }
@@ -2809,7 +2809,7 @@
       "url": "http://abstract.ups.edu/aata/finite-sage-exercises.html#blz",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>3</mn></msqrt><mo>,</mo><msqrt><mn>7</mn></msqrt><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\sqrt{3},\\sqrt{7})",
-      "expected": "⠈⠰⠠⠟⠷⠜⠒⠻⠠⠀⠜⠶⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠒⠻⠠⠀⠜⠶⠻⠾",
       "reference": {
         "m-14656": "http://abstract.ups.edu/aata/finite-sage-exercises.html#blz",
         "m-14661": "http://abstract.ups.edu/aata/finite-sage-exercises.html#nzR"
@@ -2831,7 +2831,7 @@
       "url": "http://abstract.ups.edu/aata/section-field-automorphisms.html#WHX",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>3</mn></msqrt><mo>,</mo><msqrt><mn>5</mn></msqrt><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\sqrt{3}, \\sqrt{5}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠜⠒⠻⠠⠀⠜⠢⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠒⠻⠠⠀⠜⠢⠻⠾",
       "reference": {
         "m-14730": "http://abstract.ups.edu/aata/section-field-automorphisms.html#WHX",
         "m-14732": "http://abstract.ups.edu/aata/section-field-automorphisms.html#WHX",
@@ -2859,7 +2859,7 @@
       "url": "http://abstract.ups.edu/aata/section-field-automorphisms.html#iWp",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>ω</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\omega)",
-      "expected": "⠈⠰⠠⠟⠷⠨⠺⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠨⠺⠾",
       "reference": {
         "m-14886": "http://abstract.ups.edu/aata/section-field-automorphisms.html#iWp",
         "m-14888": "http://abstract.ups.edu/aata/section-field-automorphisms.html#iWp",
@@ -2895,7 +2895,7 @@
       "url": "http://abstract.ups.edu/aata/section-fund-theorem-galois-theory.html#brQ",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>2</mn><mn>4</mn></mroot><mo>,</mo><mi>i</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}( \\sqrt[4]{2}, i )",
-      "expected": "⠈⠰⠠⠟⠷⠣⠲⠜⠆⠻⠠⠀⠊⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠲⠜⠆⠻⠠⠀⠊⠾",
       "reference": {
         "m-15275": "http://abstract.ups.edu/aata/section-fund-theorem-galois-theory.html#brQ",
         "m-15293": "http://abstract.ups.edu/aata/section-fund-theorem-galois-theory.html#HyZ",
@@ -2907,7 +2907,7 @@
       "url": "http://abstract.ups.edu/aata/section-fund-theorem-galois-theory.html#brQ",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>2</mn><mn>4</mn></mroot><mstyle scriptlevel=\"0\"><mspace width=\"thinmathspace\" /></mstyle><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\sqrt[4]{2}\\, )",
-      "expected": "⠈⠰⠠⠟⠷⠣⠲⠜⠆⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠲⠜⠆⠻⠾",
       "reference": {
         "m-15285": "http://abstract.ups.edu/aata/section-fund-theorem-galois-theory.html#brQ",
         "m-15290": "http://abstract.ups.edu/aata/section-fund-theorem-galois-theory.html#HyZ"
@@ -2928,7 +2928,7 @@
       "url": "http://abstract.ups.edu/aata/section-galois-applications.html#zUA",
       "input": "<math><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow><mo stretchy=\"false\">(</mo><mi>α</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "\\mathbb Q(\\alpha)",
-      "expected": "⠈⠰⠠⠟⠷⠨⠁⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠨⠁⠾",
       "reference": {
         "m-15539": "http://abstract.ups.edu/aata/section-galois-applications.html#zUA"
       }
@@ -2938,7 +2938,7 @@
       "url": "http://abstract.ups.edu/aata/section-galois-applications.html#cxj",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">C</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>x</mi><mo stretchy=\"false\">]</mo></math>",
       "tex": "{\\mathbb C}[x]",
-      "expected": "⠈⠰⠠⠉⠈⠷⠭⠈⠾",
+      "expected": "⠠⠸⠰⠠⠉⠈⠷⠭⠈⠾",
       "reference": {
         "m-15552": "http://abstract.ups.edu/aata/section-galois-applications.html#cxj",
         "m-15559": "http://abstract.ups.edu/aata/section-galois-applications.html#cLr",
@@ -2990,7 +2990,7 @@
       "url": "http://abstract.ups.edu/aata/galois-sage.html#ESO",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>2</mn><mn>4</mn></mroot><mi>i</mi><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\sqrt[4]{2}i)",
-      "expected": "⠈⠰⠠⠟⠷⠣⠲⠜⠆⠻⠊⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠲⠜⠆⠻⠊⠾",
       "reference": {
         "m-15806": "http://abstract.ups.edu/aata/galois-sage.html#ESO",
         "m-15807": "http://abstract.ups.edu/aata/galois-sage.html#Rhg"
@@ -3001,7 +3001,7 @@
       "url": "http://abstract.ups.edu/aata/galois-sage.html#utJ",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msqrt><mn>2</mn></msqrt><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\sqrt{2})",
-      "expected": "⠈⠰⠠⠟⠷⠜⠆⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠜⠆⠻⠾",
       "reference": {
         "m-15818": "http://abstract.ups.edu/aata/galois-sage.html#utJ"
       }
@@ -3011,7 +3011,7 @@
       "url": "http://abstract.ups.edu/aata/galois-sage.html#rzd",
       "input": "<math><mrow><mrow><mi mathvariant=\"double-struck\">Q</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mroot><mn>2</mn><mn>4</mn></mroot><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb Q}(\\sqrt[4]{2})",
-      "expected": "⠈⠰⠠⠟⠷⠣⠲⠜⠆⠻⠾",
+      "expected": "⠠⠸⠰⠠⠟⠷⠣⠲⠜⠆⠻⠾",
       "reference": {
         "m-15825": "http://abstract.ups.edu/aata/galois-sage.html#rzd",
         "m-15827": "http://abstract.ups.edu/aata/galois-sage.html#rzd",

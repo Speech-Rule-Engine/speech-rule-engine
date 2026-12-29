@@ -516,7 +516,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-vect.html#mgq",
       "input": "<math><mo stretchy=\"false\">(</mo><msup><mrow><mrow><mi mathvariant=\"double-struck\">R</mi></mrow></mrow><mn>2</mn></msup><msup><mo stretchy=\"false\">)</mo><mo>∗</mo></msup></math>",
       "tex": "({\\mathbb R}^2)^*",
-      "expected": "⠷⠈⠰⠠⠗⠘⠆⠐⠾⠘⠈⠼",
+      "expected": "⠷⠠⠸⠰⠠⠗⠘⠆⠐⠾⠘⠈⠼",
       "reference": {
         "m-12772": "http://abstract.ups.edu/aata/exercises-vect.html#mgq"
       }
@@ -526,7 +526,7 @@
       "url": "http://abstract.ups.edu/aata/vect-sage.html#Qri",
       "input": "<math><mo stretchy=\"false\">(</mo><msub><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mn>7</mn></msub><msup><mo stretchy=\"false\">)</mo><mn>6</mn></msup></math>",
       "tex": "({\\mathbb Z}_7)^6",
-      "expected": "⠷⠈⠰⠠⠵⠶⠾⠘⠖",
+      "expected": "⠷⠠⠸⠰⠠⠵⠶⠾⠘⠖",
       "reference": {
         "m-12791": "http://abstract.ups.edu/aata/vect-sage.html#Qri",
         "m-12792": "http://abstract.ups.edu/aata/vect-sage.html#cFA"
