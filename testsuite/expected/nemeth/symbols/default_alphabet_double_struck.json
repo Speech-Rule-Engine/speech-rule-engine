@@ -11,190 +11,190 @@
   "information": "Nemeth Default Alphabet double-struck tests.",
   "tests": {
     "𝔸": {
-      "expected": "⠈⠰⠠⠁"
+      "expected": "⠠⠸⠰⠠⠁"
     },
     "𝔹": {
-      "expected": "⠈⠰⠠⠃"
+      "expected": "⠠⠸⠰⠠⠃"
     },
     "ℂ": {
-      "expected": "⠈⠰⠠⠉"
+      "expected": "⠠⠸⠰⠠⠉"
     },
     "𝔻": {
-      "expected": "⠈⠰⠠⠙"
+      "expected": "⠠⠸⠰⠠⠙"
     },
     "𝔼": {
-      "expected": "⠈⠰⠠⠑"
+      "expected": "⠠⠸⠰⠠⠑"
     },
     "𝔽": {
-      "expected": "⠈⠰⠠⠋"
+      "expected": "⠠⠸⠰⠠⠋"
     },
     "𝔾": {
-      "expected": "⠈⠰⠠⠛"
+      "expected": "⠠⠸⠰⠠⠛"
     },
     "ℍ": {
-      "expected": "⠈⠰⠠⠓"
+      "expected": "⠠⠸⠰⠠⠓"
     },
     "𝕀": {
-      "expected": "⠈⠰⠠⠊"
+      "expected": "⠠⠸⠰⠠⠊"
     },
     "𝕁": {
-      "expected": "⠈⠰⠠⠚"
+      "expected": "⠠⠸⠰⠠⠚"
     },
     "𝕂": {
-      "expected": "⠈⠰⠠⠅"
+      "expected": "⠠⠸⠰⠠⠅"
     },
     "𝕃": {
-      "expected": "⠈⠰⠠⠇"
+      "expected": "⠠⠸⠰⠠⠇"
     },
     "𝕄": {
-      "expected": "⠈⠰⠠⠍"
+      "expected": "⠠⠸⠰⠠⠍"
     },
     "ℕ": {
-      "expected": "⠈⠰⠠⠝"
+      "expected": "⠠⠸⠰⠠⠝"
     },
     "𝕆": {
-      "expected": "⠈⠰⠠⠕"
+      "expected": "⠠⠸⠰⠠⠕"
     },
     "ℙ": {
-      "expected": "⠈⠰⠠⠏"
+      "expected": "⠠⠸⠰⠠⠏"
     },
     "ℚ": {
-      "expected": "⠈⠰⠠⠟"
+      "expected": "⠠⠸⠰⠠⠟"
     },
     "ℝ": {
-      "expected": "⠈⠰⠠⠗"
+      "expected": "⠠⠸⠰⠠⠗"
     },
     "𝕊": {
-      "expected": "⠈⠰⠠⠎"
+      "expected": "⠠⠸⠰⠠⠎"
     },
     "𝕋": {
-      "expected": "⠈⠰⠠⠞"
+      "expected": "⠠⠸⠰⠠⠞"
     },
     "𝕌": {
-      "expected": "⠈⠰⠠⠥"
+      "expected": "⠠⠸⠰⠠⠥"
     },
     "𝕍": {
-      "expected": "⠈⠰⠠⠧"
+      "expected": "⠠⠸⠰⠠⠧"
     },
     "𝕎": {
-      "expected": "⠈⠰⠠⠺"
+      "expected": "⠠⠸⠰⠠⠺"
     },
     "𝕏": {
-      "expected": "⠈⠰⠠⠭"
+      "expected": "⠠⠸⠰⠠⠭"
     },
     "𝕐": {
-      "expected": "⠈⠰⠠⠽"
+      "expected": "⠠⠸⠰⠠⠽"
     },
     "ℤ": {
-      "expected": "⠈⠰⠠⠵"
+      "expected": "⠠⠸⠰⠠⠵"
     },
     "𝕒": {
-      "expected": "⠈⠰⠁"
+      "expected": "⠠⠸⠰⠁"
     },
     "𝕓": {
-      "expected": "⠈⠰⠃"
+      "expected": "⠠⠸⠰⠃"
     },
     "𝕔": {
-      "expected": "⠈⠰⠉"
+      "expected": "⠠⠸⠰⠉"
     },
     "𝕕": {
-      "expected": "⠈⠰⠙"
+      "expected": "⠠⠸⠰⠙"
     },
     "𝕖": {
-      "expected": "⠈⠰⠑"
+      "expected": "⠠⠸⠰⠑"
     },
     "𝕗": {
-      "expected": "⠈⠰⠋"
+      "expected": "⠠⠸⠰⠋"
     },
     "𝕘": {
-      "expected": "⠈⠰⠛"
+      "expected": "⠠⠸⠰⠛"
     },
     "𝕙": {
-      "expected": "⠈⠰⠓"
+      "expected": "⠠⠸⠰⠓"
     },
     "𝕚": {
-      "expected": "⠈⠰⠊"
+      "expected": "⠠⠸⠰⠊"
     },
     "𝕛": {
-      "expected": "⠈⠰⠚"
+      "expected": "⠠⠸⠰⠚"
     },
     "𝕜": {
-      "expected": "⠈⠰⠅"
+      "expected": "⠠⠸⠰⠅"
     },
     "𝕝": {
-      "expected": "⠈⠰⠇"
+      "expected": "⠠⠸⠰⠇"
     },
     "𝕞": {
-      "expected": "⠈⠰⠍"
+      "expected": "⠠⠸⠰⠍"
     },
     "𝕟": {
-      "expected": "⠈⠰⠝"
+      "expected": "⠠⠸⠰⠝"
     },
     "𝕠": {
-      "expected": "⠈⠰⠕"
+      "expected": "⠠⠸⠰⠕"
     },
     "𝕡": {
-      "expected": "⠈⠰⠏"
+      "expected": "⠠⠸⠰⠏"
     },
     "𝕢": {
-      "expected": "⠈⠰⠟"
+      "expected": "⠠⠸⠰⠟"
     },
     "𝕣": {
-      "expected": "⠈⠰⠗"
+      "expected": "⠠⠸⠰⠗"
     },
     "𝕤": {
-      "expected": "⠈⠰⠎"
+      "expected": "⠠⠸⠰⠎"
     },
     "𝕥": {
-      "expected": "⠈⠰⠞"
+      "expected": "⠠⠸⠰⠞"
     },
     "𝕦": {
-      "expected": "⠈⠰⠥"
+      "expected": "⠠⠸⠰⠥"
     },
     "𝕧": {
-      "expected": "⠈⠰⠧"
+      "expected": "⠠⠸⠰⠧"
     },
     "𝕨": {
-      "expected": "⠈⠰⠺"
+      "expected": "⠠⠸⠰⠺"
     },
     "𝕩": {
-      "expected": "⠈⠰⠭"
+      "expected": "⠠⠸⠰⠭"
     },
     "𝕪": {
-      "expected": "⠈⠰⠽"
+      "expected": "⠠⠸⠰⠽"
     },
     "𝕫": {
-      "expected": "⠈⠰⠵"
+      "expected": "⠠⠸⠰⠵"
     },
     "𝟘": {
-      "expected": "⠈⠼⠴"
+      "expected": "⠠⠸⠼⠴"
     },
     "𝟙": {
-      "expected": "⠈⠼⠂"
+      "expected": "⠠⠸⠼⠂"
     },
     "𝟚": {
-      "expected": "⠈⠼⠆"
+      "expected": "⠠⠸⠼⠆"
     },
     "𝟛": {
-      "expected": "⠈⠼⠒"
+      "expected": "⠠⠸⠼⠒"
     },
     "𝟜": {
-      "expected": "⠈⠼⠲"
+      "expected": "⠠⠸⠼⠲"
     },
     "𝟝": {
-      "expected": "⠈⠼⠢"
+      "expected": "⠠⠸⠼⠢"
     },
     "𝟞": {
-      "expected": "⠈⠼⠖"
+      "expected": "⠠⠸⠼⠖"
     },
     "𝟟": {
-      "expected": "⠈⠼⠶"
+      "expected": "⠠⠸⠼⠶"
     },
     "𝟠": {
-      "expected": "⠈⠼⠦"
+      "expected": "⠠⠸⠼⠦"
     },
     "𝟡": {
-      "expected": "⠈⠼⠔"
+      "expected": "⠠⠸⠼⠔"
     }
   }
 }
