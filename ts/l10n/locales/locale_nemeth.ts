@@ -124,8 +124,7 @@ function create(): Locale {
 // TODO: Some font translations:
 // Caligraphic: Currently translated as script. Caligraphic bold as script
 //              bold (vs. bold-script)
-// Double Struck: Currently translated as bold. Double-struck italic is
-//                therefore the same as bold italic.
+// Double-struck italic: Currently translated as bold italic.
 // Oldstyle and Monospace: Currently ignored.
 // Normal: is currently just empty.
 //

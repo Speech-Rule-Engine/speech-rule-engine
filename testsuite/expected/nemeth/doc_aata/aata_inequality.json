@@ -2725,7 +2725,7 @@
       "url": "http://abstract.ups.edu/aata/section-galois-applications.html#cLr",
       "input": "<math><mi>L</mi><mo>≠</mo><mrow><mrow><mi mathvariant=\"double-struck\">C</mi></mrow></mrow></math>",
       "tex": "L \\neq {\\mathbb C}",
-      "expected": "⠠⠇⠀⠌⠨⠅⠀⠈⠰⠠⠉",
+      "expected": "⠠⠇⠀⠌⠨⠅⠀⠠⠸⠰⠠⠉",
       "reference": {
         "m-15587": "http://abstract.ups.edu/aata/section-galois-applications.html#cLr"
       }
@@ -2735,7 +2735,7 @@
       "url": "http://abstract.ups.edu/aata/section-galois-applications.html#cLr",
       "input": "<math><mo data-mjx-texclass=\"ORD\" stretchy=\"false\">|</mo><mi>G</mi><mo stretchy=\"false\">(</mo><mi>L</mi><mrow><mo>/</mo></mrow><mrow><mrow><mi mathvariant=\"double-struck\">C</mi></mrow></mrow><mo stretchy=\"false\">)</mo><mo data-mjx-texclass=\"ORD\" stretchy=\"false\">|</mo><mo>≥</mo><mn>2</mn></math>",
       "tex": "|G(L / {\\mathbb C})| \\geq 2",
-      "expected": "⠳⠠⠛⠷⠠⠇⠸⠌⠈⠰⠠⠉⠾⠳⠀⠨⠂⠱⠀⠼⠆",
+      "expected": "⠳⠠⠛⠷⠠⠇⠸⠌⠠⠸⠰⠠⠉⠾⠳⠀⠨⠂⠱⠀⠼⠆",
       "reference": {
         "m-15588": "http://abstract.ups.edu/aata/section-galois-applications.html#cLr"
       }

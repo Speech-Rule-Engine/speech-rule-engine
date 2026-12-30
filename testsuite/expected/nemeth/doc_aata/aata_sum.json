@@ -225,7 +225,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-sets.html#QzZ",
       "input": "<math><msup><mrow><mrow><mi mathvariant=\"double-struck\">R</mi></mrow></mrow><mn>2</mn></msup><mo>∖</mo><mo fence=\"false\" stretchy=\"false\">{</mo><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo fence=\"false\" stretchy=\"false\">}</mo></math>",
       "tex": "{\\mathbb R}^2 \\setminus \\{ (0,0) \\}",
-      "expected": "⠈⠰⠠⠗⠘⠆⠐⠸⠡⠨⠷⠷⠴⠠⠀⠴⠾⠨⠾",
+      "expected": "⠠⠸⠰⠠⠗⠘⠆⠐⠸⠡⠨⠷⠷⠴⠠⠀⠴⠾⠨⠾",
       "reference": {
         "m-679": "http://abstract.ups.edu/aata/exercises-sets.html#QzZ"
       }
@@ -235,7 +235,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-sets.html#QzZ",
       "input": "<math><msup><mrow><mrow><mi mathvariant=\"double-struck\">R</mi></mrow></mrow><mn>2</mn></msup><mo>∖</mo><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy=\"false\">)</mo></math>",
       "tex": "{\\mathbb R}^2 \\setminus (0,0)",
-      "expected": "⠈⠰⠠⠗⠘⠆⠐⠸⠡⠷⠴⠠⠀⠴⠾",
+      "expected": "⠠⠸⠰⠠⠗⠘⠆⠐⠸⠡⠷⠴⠠⠀⠴⠾",
       "reference": {
         "m-684": "http://abstract.ups.edu/aata/exercises-sets.html#QzZ"
       }
@@ -487,7 +487,7 @@
       "url": "http://abstract.ups.edu/aata/section-groups-define.html#RxB",
       "input": "<math><msub><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow><mi>n</mi></msub><mo>∖</mo><mo fence=\"false\" stretchy=\"false\">{</mo><mn>0</mn><mo fence=\"false\" stretchy=\"false\">}</mo></math>",
       "tex": "{\\mathbb Z}_n \\setminus \\{0 \\}",
-      "expected": "⠈⠰⠠⠵⠰⠝⠐⠸⠡⠨⠷⠴⠨⠾",
+      "expected": "⠠⠸⠰⠠⠵⠰⠝⠐⠸⠡⠨⠷⠴⠨⠾",
       "reference": {
         "m-1444": "http://abstract.ups.edu/aata/section-groups-define.html#RxB"
       }
@@ -507,7 +507,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-groups.html#nBe",
       "input": "<math><mn>18</mn><mo>+</mo><mn>26</mn><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></math>",
       "tex": "18 + 26 \\mathbb Z",
-      "expected": "⠼⠂⠦⠬⠆⠖⠈⠰⠠⠵",
+      "expected": "⠼⠂⠦⠬⠆⠖⠠⠸⠰⠠⠵",
       "reference": {
         "m-1748": "http://abstract.ups.edu/aata/exercises-groups.html#nBe"
       }
@@ -517,7 +517,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-groups.html#nBe",
       "input": "<math><mn>5</mn><mo>+</mo><mn>6</mn><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></math>",
       "tex": "5 + 6 \\mathbb Z",
-      "expected": "⠼⠢⠬⠖⠈⠰⠠⠵",
+      "expected": "⠼⠢⠬⠖⠠⠸⠰⠠⠵",
       "reference": {
         "m-1749": "http://abstract.ups.edu/aata/exercises-groups.html#nBe"
       }
@@ -838,7 +838,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-cosets.html#jPN",
       "input": "<math><mn>1</mn><mo>+</mo><mn>3</mn><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow></math>",
       "tex": "1 + 3 {\\mathbb Z}",
-      "expected": "⠼⠂⠬⠒⠈⠰⠠⠵",
+      "expected": "⠼⠂⠬⠒⠠⠸⠰⠠⠵",
       "reference": {
         "m-3379": "http://abstract.ups.edu/aata/exercises-cosets.html#jPN"
       }
@@ -848,7 +848,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-cosets.html#jPN",
       "input": "<math><mn>2</mn><mo>+</mo><mn>3</mn><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow></math>",
       "tex": "2 + 3 {\\mathbb Z}",
-      "expected": "⠼⠆⠬⠒⠈⠰⠠⠵",
+      "expected": "⠼⠆⠬⠒⠠⠸⠰⠠⠵",
       "reference": {
         "m-3380": "http://abstract.ups.edu/aata/exercises-cosets.html#jPN"
       }
@@ -1094,7 +1094,7 @@
       "url": "http://abstract.ups.edu/aata/section-factor-groups.html#vAP",
       "input": "<math><mi>k</mi><mo>+</mo><mi>n</mi><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow></math>",
       "tex": "k + n{\\mathbb Z}",
-      "expected": "⠅⠬⠝⠈⠰⠠⠵",
+      "expected": "⠅⠬⠝⠠⠸⠰⠠⠵",
       "reference": {
         "m-5494": "http://abstract.ups.edu/aata/section-factor-groups.html#vAP"
       }
@@ -1104,7 +1104,7 @@
       "url": "http://abstract.ups.edu/aata/section-factor-groups.html#vAP",
       "input": "<math><mi>l</mi><mo>+</mo><mi>n</mi><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow></math>",
       "tex": "l + n{\\mathbb Z}",
-      "expected": "⠇⠬⠝⠈⠰⠠⠵",
+      "expected": "⠇⠬⠝⠠⠸⠰⠠⠵",
       "reference": {
         "m-5495": "http://abstract.ups.edu/aata/section-factor-groups.html#vAP"
       }
@@ -1114,7 +1114,7 @@
       "url": "http://abstract.ups.edu/aata/section-factor-groups.html#vAP",
       "input": "<math><mi>k</mi><mo>+</mo><mi>l</mi><mo>+</mo><mi>n</mi><mrow><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow></mrow></math>",
       "tex": "k+l + n{\\mathbb Z}",
-      "expected": "⠅⠬⠇⠬⠝⠈⠰⠠⠵",
+      "expected": "⠅⠬⠇⠬⠝⠠⠸⠰⠠⠵",
       "reference": {
         "m-5496": "http://abstract.ups.edu/aata/section-factor-groups.html#vAP"
       }
@@ -1124,7 +1124,7 @@
       "url": "http://abstract.ups.edu/aata/reading-questions-10.html#mLg",
       "input": "<math><mo stretchy=\"false\">(</mo><mn>3</mn><mo>+</mo><mn>8</mn><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow><mo stretchy=\"false\">)</mo><mo>+</mo><mo stretchy=\"false\">(</mo><mn>7</mn><mo>+</mo><mn>8</mn><mrow><mi mathvariant=\"double-struck\">Z</mi></mrow><mo stretchy=\"false\">)</mo></math>",
       "tex": "(3+8\\mathbb Z)+(7+8\\mathbb Z)",
-      "expected": "⠷⠒⠬⠦⠈⠰⠠⠵⠾⠬⠷⠶⠬⠦⠈⠰⠠⠵⠾",
+      "expected": "⠷⠒⠬⠦⠠⠸⠰⠠⠵⠾⠬⠷⠶⠬⠦⠠⠸⠰⠠⠵⠾",
       "reference": {
         "m-5619": "http://abstract.ups.edu/aata/reading-questions-10.html#mLg"
       }
@@ -1279,7 +1279,7 @@
       "url": "http://abstract.ups.edu/aata/exercises-actions.html#nMM",
       "input": "<math><msup><mrow><mrow><mi mathvariant=\"double-struck\">R</mi></mrow></mrow><mn>2</mn></msup><mo>∖</mo><mo fence=\"false\" stretchy=\"false\">{</mo><mn>0</mn><mo fence=\"false\" stretchy=\"false\">}</mo></math>",
       "tex": "{\\mathbb R}^2 \\setminus \\{ 0 \\}",
-      "expected": "⠈⠰⠠⠗⠘⠆⠐⠸⠡⠨⠷⠴⠨⠾",
+      "expected": "⠠⠸⠰⠠⠗⠘⠆⠐⠸⠡⠨⠷⠴⠨⠾",
       "reference": {
         "m-7887": "http://abstract.ups.edu/aata/exercises-actions.html#nMM"
       }

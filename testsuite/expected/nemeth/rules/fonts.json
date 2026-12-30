@@ -34,7 +34,7 @@
       "expected": "⠸⠠⠁"
     },
     "LatinMathfontsUpper_8": {
-      "expected": "⠈⠰⠠⠁"
+      "expected": "⠠⠸⠰⠠⠁"
     },
     "LatinMathfontsUpper_9": {
       "expected": "⠸⠸⠠⠁"
@@ -97,7 +97,7 @@
       "expected": "⠸⠁"
     },
     "LatinMathfontsSmall_8": {
-      "expected": "⠈⠰⠁"
+      "expected": "⠠⠸⠰⠁"
     },
     "LatinMathfontsSmall_9": {
       "expected": "⠸⠸⠁"
@@ -157,7 +157,7 @@
       "expected": "⠸⠰⠠⠁"
     },
     "LatinMathvariantUpper_7": {
-      "expected": "⠈⠰⠠⠁"
+      "expected": "⠠⠸⠰⠠⠁"
     },
     "LatinMathvariantUpper_8": {
       "expected": "⠸⠸⠰⠠⠁"
@@ -232,7 +232,7 @@
       "expected": "⠸⠰⠁"
     },
     "LatinMathvariantSmall_7": {
-      "expected": "⠈⠰⠁"
+      "expected": "⠠⠸⠰⠁"
     },
     "LatinMathvariantSmall_8": {
       "expected": "⠸⠸⠰⠁"
@@ -295,7 +295,7 @@
       "expected": "⠸⠠⠁"
     },
     "LatinFontVariantsUpper_8": {
-      "expected": "⠈⠰⠠⠁"
+      "expected": "⠠⠸⠰⠠⠁"
     },
     "LatinFontVariantsUpper_9": {
       "expected": "⠸⠸⠠⠁"
@@ -358,7 +358,7 @@
       "expected": "⠸⠁"
     },
     "LatinFontVariantsSmall_8": {
-      "expected": "⠈⠰⠁"
+      "expected": "⠠⠸⠰⠁"
     },
     "LatinFontVariantsSmall_9": {
       "expected": "⠸⠸⠁"
@@ -406,7 +406,7 @@
       "expected": "⠸⠼⠴"
     },
     "DigitsMathfonts_3": {
-      "expected": "⠈⠼⠴"
+      "expected": "⠠⠸⠼⠴"
     },
     "DigitsMathfonts_4": {
       "expected": "⠠⠨⠼⠴"
@@ -439,7 +439,7 @@
       "expected": "⠸⠼⠴"
     },
     "DigitsMathvariant_7": {
-      "expected": "⠈⠼⠴"
+      "expected": "⠠⠸⠼⠴"
     },
     "DigitsMathvariant_8": {
       "expected": "⠸⠸⠼⠴"
@@ -466,7 +466,7 @@
       "expected": "⠸⠼⠴"
     },
     "DigitsFontVariants_3": {
-      "expected": "⠈⠼⠴"
+      "expected": "⠠⠸⠼⠴"
     },
     "DigitsFontVariants_4": {
       "expected": "⠠⠨⠼⠴"
@@ -484,19 +484,19 @@
       "expected": "⠈"
     },
     "SpecialFont_2": {
-      "expected": "⠈"
+      "expected": "⠠⠸"
     },
     "SpecialFont_3": {
-      "expected": "⠈"
+      "expected": "⠠⠸"
     },
     "SpecialFont_4": {
-      "expected": "⠈"
+      "expected": "⠠⠸"
     },
     "SpecialFont_5": {
-      "expected": "⠈"
+      "expected": "⠠⠸"
     },
     "SpecialFont_6": {
-      "expected": "⠈"
+      "expected": "⠠⠸"
     },
     "SpecialFont_7": {
       "expected": "⠸⠨"
