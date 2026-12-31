@@ -7,6 +7,9 @@
 IEMAPS_PKG = $(abspath ../sre-mathmaps-ie)
 
 # Ideally, no changes necessary beyond this point!
+# Rule files are concatenated in glob order, which has to be the same in every
+# locale: a base rule set must be loaded before the actions that extend it.
+export LC_ALL = C
 SRC_DIR = $(abspath ./ts)
 LIB_DIR = $(abspath ./lib)
 SRC = $(SRC_DIR)/**/*.ts
